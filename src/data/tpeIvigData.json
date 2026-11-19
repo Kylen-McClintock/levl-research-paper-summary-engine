@@ -1,0 +1,186 @@
+{
+  "titleBlock": {
+    "headline": "Multi-Omics Analysis Reveals Biomarkers That Contribute to Biological Age Rejuvenation in Response to Single-Blinded Randomized Placebo-Controlled Therapeutic Plasma Exchange",
+    "authors": "Fuentealba, M., Kiprov, D., Schneider, K., Mu, W.-C., Kumaar, P.A., Kasler, H., Burton, J.B., Watson, M., Halaweh, H., King, C.D., Yüksel, Z.S., Roska-Pamaong, C., Schilling, B., Verdin, E. & Furman, D.",
+    "journal": "Aging Cell",
+    "year": 2025,
+    "doi": "10.1111/acel.70103",
+    "pmid": "40424097",
+    "pmcid": "PMC12341816",
+    "nct": "NCT06534450",
+    "summary": "In the first single-blinded, placebo-controlled multi-omic human clinical trial of therapeutic plasma exchange (44 enrolled, 42 completed across 4 arms; NCT06534450), long-term TPE was safe (1 mild albumin allergy in 240 procedures, 0.42%) and decelerated biological age across 35–36 epigenetic clocks at Time Point 2: bi-weekly TPE + 2 g IVIG achieved the largest reduction (-2.61 years average across clocks, FDR = 6.22×10⁻⁵; Systems Age -4.85 years, Immune -9.77 yr, Inflammation -7.18 yr), while monthly TPE alone reduced biological age by -1.32 years (FDR = 0.024)—though effects attenuated by Time Point 3."
+  },
+  "studyOverview": [
+    {
+      "title": "The Question",
+      "content": "Animal plasma-dilution experiments suggest removing pro-aging systemic factors rejuvenates tissues, but can outpatient Therapeutic Plasma Exchange (TPE)—alone or paired with intravenous immunoglobulin (IVIG)—safely reverse epigenetic biological age clocks in healthy older humans compared to a realistic sham apheresis control?"
+    },
+    {
+      "title": "What They Did",
+      "content": "Researchers enrolled 44 nominally healthy adults over age 50 (42 completers) into 4 single-blinded arms (NCT06534450): Bi-weekly TPE + 2 g IVIG (n = 10, 2 sessions in wk 1 then 3 wks off × 3 mo), Bi-weekly TPE alone (n = 11), Monthly TPE alone (n = 11, 1 session/mo × 6), and Sham apheresis (n = 10–11, IV saline behind a dark curtain with water-circulating pump). Blood drawn before sessions 1 (TP1), 4 (TP2), and 6 (TP3) underwent 35–36 epigenetic clocks plus DIA proteomics, spectral flow cytomics, IgG N-glycomics, lipidomics, metabolomics, and iAge."
+    },
+    {
+      "title": "What They Found",
+      "content": "Across 240 TPE procedures, safety was strong (0.42% mild albumin allergy; 2 total trial discontinuations). At TP2 (after 3 sessions), Bi-weekly TPE + IVIG reduced mean biological age across clocks by -2.61 years vs. Sham (FDR = 6.22×10⁻⁵) and Systems Age clocks by -4.85 years (Immune -9.77 yr, Inflammation -7.18 yr, Brain -6.87 yr, Metabolic -6.72 yr, Kidney -6.20 yr), whereas Monthly TPE alone reduced biological age by -1.32 years (FDR = 0.024). By TP3 (pre-session 6), clock differences vs. Sham attenuated to non-significance."
+    }
+  ],
+  "regimenArms": [
+    {
+      "id": "tpe_ivig",
+      "label": "Bi-Weekly TPE + IVIG",
+      "badge": "Most Effective Arm",
+      "sublabel": "1 plasma vol + 5% albumin + 2 g IVIG",
+      "n": "n = 10 (5F / 5M; mean age 66.8 yr)",
+      "schedule": "2 sessions in Week 1 followed by 3 weeks off, repeated for 3 months (6 sessions total; blood sampled pre-session 1, 4, and 6).",
+      "meanClockDelta": -2.61,
+      "fdrVsSham": "FDR = 6.22×10⁻⁵ vs. Sham",
+      "systemsAgeDelta": "-4.85 yr group mean (FDR = 2.93×10⁻³)",
+      "sigClocksCount": "10 individual clocks FDR < 0.05 vs. Sham",
+      "omicsSignature": "Drove 83 of 124 significantly altered multi-omic features across all arms: 95% of cytomic immune cell types shifted with BA rejuvenation (higher CD4+/CD8+ naive T cells and stem cell memory T cells [SMC], lower NK cells & monocytes), 43 plasma proteins (16.02% of measured proteome; enriched in chronic inflammation FDR = 3.11×10⁻⁷, proteostasis FDR = 2.71×10⁻³, senescence FDR = 0.019), and lower CXCL9.",
+      "responderAuc": "AUC = 0.75 from baseline clinical panel",
+      "topClocks": [
+        { "clock": "Immune (SystemsAge)", "delta": -9.77, "sd": 10.33, "vsShamFdr": "FDR = 0.02" },
+        { "clock": "Inflammation (SystemsAge)", "delta": -7.18, "sd": 9.49, "vsShamFdr": "FDR < 0.01" },
+        { "clock": "Brain (SystemsAge)", "delta": -6.87, "sd": 10.75, "vsShamFdr": "FDR < 0.01" },
+        { "clock": "Metabolic (SystemsAge)", "delta": -6.72, "sd": 9.71, "vsShamFdr": "FDR = 0.01" },
+        { "clock": "Kidney (SystemsAge)", "delta": -6.20, "sd": 8.12, "vsShamFdr": "FDR = 0.02" },
+        { "clock": "PC-PhenoAge", "delta": -4.25, "sd": 5.86, "vsShamFdr": "within p = 0.01" },
+        { "clock": "Heart (SystemsAge)", "delta": -3.14, "sd": 6.66, "vsShamFdr": "FDR = 0.05" },
+        { "clock": "PC-GrimAge", "delta": -0.90, "sd": 1.26, "vsShamFdr": "FDR = 0.05" }
+      ]
+    },
+    {
+      "id": "tpe_monthly",
+      "label": "Monthly TPE Alone",
+      "badge": "Best TPE-Only Arm",
+      "sublabel": "1 plasma vol + 5% albumin (no IVIG)",
+      "n": "n = 10–11 (Table 1: 5F / 5M; mean age 61.8 yr)",
+      "schedule": "1 outpatient TPE session per month for 6 months (6 sessions total; blood sampled pre-session 1, 4, and 6).",
+      "meanClockDelta": -1.32,
+      "fdrVsSham": "FDR = 0.024 vs. Sham",
+      "systemsAgeDelta": "-2.55 yr group mean (FDR = 2.93×10⁻²)",
+      "sigClocksCount": "5 individual clocks FDR < 0.05 vs. Sham",
+      "omicsSignature": "Outperformed bi-weekly TPE alone on average biological age reduction—showing that more frequent plasma exchange without IVIG does not automatically yield stronger rejuvenation. Induced minimal immune cell composition shifts (≤3% of proteome correlated with BA).",
+      "responderAuc": "AUC = 0.63 from 13 baseline clinical markers",
+      "topClocks": [
+        { "clock": "Brain (SystemsAge)", "delta": -5.42, "sd": 6.66, "vsShamFdr": "FDR = 0.01" },
+        { "clock": "Immune (SystemsAge)", "delta": -5.39, "sd": 11.42, "vsShamFdr": "FDR = 0.22" },
+        { "clock": "Kidney (SystemsAge)", "delta": -4.33, "sd": 7.57, "vsShamFdr": "FDR = 0.01" },
+        { "clock": "Blood (SystemsAge)", "delta": -3.07, "sd": 4.27, "vsShamFdr": "within p = 0.05" },
+        { "clock": "Inflammation (SystemsAge)", "delta": -2.76, "sd": 5.31, "vsShamFdr": "FDR = 0.02" },
+        { "clock": "PC-PhenoAge", "delta": -2.27, "sd": 2.99, "vsShamFdr": "within p = 0.04" },
+        { "clock": "Heart (SystemsAge)", "delta": -1.31, "sd": 4.97, "vsShamFdr": "n.s." },
+        { "clock": "PC-GrimAge", "delta": -0.80, "sd": 1.73, "vsShamFdr": "n.s." }
+      ]
+    },
+    {
+      "id": "tpe_biweekly",
+      "label": "Bi-Weekly TPE Alone",
+      "badge": "Higher-Frequency TPE",
+      "sublabel": "2×/mo w/o IVIG — rebound correlation",
+      "n": "n = 10–11 (Table 1: 6F / 4M; mean age 64.8 yr)",
+      "schedule": "2 sessions in Week 1 followed by 3 weeks off, repeated for 3 months (no IVIG replacement).",
+      "meanClockDelta": -0.75,
+      "fdrVsSham": "FDR < 0.05 vs. Sham (smaller than Monthly)",
+      "systemsAgeDelta": "Systems Age group n.s. (FDR = 1.0)",
+      "sigClocksCount": "5 individual clocks FDR < 0.05 vs. Sham",
+      "omicsSignature": "Showed significant negative correlation between TP2 improvement and TP3 rebound (permuted Spearman p < 0.048), suggesting compensatory homeostasis after repeated closely spaced plasma dilutions without IVIG.",
+      "responderAuc": "AUC = 0.70 from 12 baseline clinical markers",
+      "topClocks": [
+        { "clock": "PhenoAge (Unadjusted)", "delta": -3.20, "sd": 2.65, "vsShamFdr": "FDR < 0.01" },
+        { "clock": "Immune (SystemsAge)", "delta": -3.10, "sd": 8.19, "vsShamFdr": "n.s." },
+        { "clock": "Stochastic Zhang", "delta": -2.88, "sd": 4.02, "vsShamFdr": "FDR = 0.02" },
+        { "clock": "Inflammation (SystemsAge)", "delta": -2.52, "sd": 4.45, "vsShamFdr": "n.s." },
+        { "clock": "Hannum", "delta": -2.11, "sd": 2.84, "vsShamFdr": "FDR = 0.01" },
+        { "clock": "Kidney (SystemsAge)", "delta": -1.61, "sd": 4.97, "vsShamFdr": "n.s." },
+        { "clock": "cAge", "delta": -1.42, "sd": 1.65, "vsShamFdr": "FDR < 0.01" },
+        { "clock": "Brain (SystemsAge)", "delta": -0.29, "sd": 6.39, "vsShamFdr": "n.s." }
+      ]
+    },
+    {
+      "id": "sham",
+      "label": "Sham Placebo Control",
+      "badge": "Single-Blinded Control",
+      "sublabel": "Simulated apheresis (~250 cc saline)",
+      "n": "n = 11 (3F / 8M; mean age 67.9 yr)",
+      "schedule": "Bilateral IV access behind a dark curtain while Spectra Optia ran a closed water circuit + ~250 cc normal saline IV infusion and simulated rinseback.",
+      "meanClockDelta": 0.0,
+      "fdrVsSham": "Reference Control (zero clocks changed vs. 0, FDR = 1)",
+      "systemsAgeDelta": "SystemsAge +3.19 yr (n.s., FDR = 1)",
+      "sigClocksCount": "0 clocks significantly changed from baseline",
+      "omicsSignature": "No coordinated cytomic, proteomic, or epigenetic age reduction relative to zero—confirming that procedure expectation, venipuncture, and IV saline alone did not drive the TPE + IVIG signal.",
+      "responderAuc": "Control reference arm",
+      "topClocks": [
+        { "clock": "Metabolic (SystemsAge)", "delta": 5.20, "sd": 16.87, "vsShamFdr": "Control Ref" },
+        { "clock": "Brain (SystemsAge)", "delta": 4.44, "sd": 26.11, "vsShamFdr": "Control Ref" },
+        { "clock": "Heart (SystemsAge)", "delta": 3.80, "sd": 12.14, "vsShamFdr": "Control Ref" },
+        { "clock": "Blood (SystemsAge)", "delta": 3.73, "sd": 20.09, "vsShamFdr": "Control Ref" },
+        { "clock": "SystemsAge Overall", "delta": 3.19, "sd": 10.99, "vsShamFdr": "Control Ref" },
+        { "clock": "Inflammation (SystemsAge)", "delta": 0.85, "sd": 6.62, "vsShamFdr": "Control Ref" },
+        { "clock": "PC-GrimAge", "delta": -0.01, "sd": 1.36, "vsShamFdr": "Control Ref" },
+        { "clock": "PC-PhenoAge", "delta": -1.53, "sd": 6.74, "vsShamFdr": "Control Ref" }
+      ]
+    }
+  ],
+  "table3Summary": [
+    { "clock": "Immune (SystemsAge)", "tpeIvig": "-9.77 (10.33)", "monthlyTpe": "-5.39 (11.42)", "biweeklyTpe": "-3.10 (8.19)", "sham": "-13.13 (37.03)", "fdrIvigVsSham": "0.02" },
+    { "clock": "Inflammation (SystemsAge)", "tpeIvig": "-7.18 (9.49)", "monthlyTpe": "-2.76 (5.31)", "biweeklyTpe": "-2.52 (4.45)", "sham": "+0.85 (6.62)", "fdrIvigVsSham": "<0.01" },
+    { "clock": "Brain (SystemsAge)", "tpeIvig": "-6.87 (10.75)", "monthlyTpe": "-5.42 (6.66)", "biweeklyTpe": "-0.29 (6.39)", "sham": "+4.44 (26.11)", "fdrIvigVsSham": "<0.01" },
+    { "clock": "Metabolic (SystemsAge)", "tpeIvig": "-6.72 (9.71)", "monthlyTpe": "-3.06 (5.08)", "biweeklyTpe": "-1.06 (8.60)", "sham": "+5.20 (16.87)", "fdrIvigVsSham": "0.01" },
+    { "clock": "Kidney (SystemsAge)", "tpeIvig": "-6.20 (8.12)", "monthlyTpe": "-4.33 (7.57)", "biweeklyTpe": "-1.61 (4.97)", "sham": "-2.27 (8.07)", "fdrIvigVsSham": "0.02" },
+    { "clock": "PC-PhenoAge", "tpeIvig": "-4.25 (5.86)", "monthlyTpe": "-2.27 (2.99)", "biweeklyTpe": "-1.18 (3.38)", "sham": "-1.53 (6.74)", "fdrIvigVsSham": "1.00 (nom <0.01)" },
+    { "clock": "SystemsAge Composite", "tpeIvig": "-3.75 (7.66)", "monthlyTpe": "-0.98 (4.15)", "biweeklyTpe": "+1.22 (6.39)", "sham": "+3.19 (10.99)", "fdrIvigVsSham": "0.05" },
+    { "clock": "PC-GrimAge", "tpeIvig": "-0.90 (1.26)", "monthlyTpe": "-0.80 (1.73)", "biweeklyTpe": "-0.32 (1.36)", "sham": "-0.01 (1.36)", "fdrIvigVsSham": "0.05" }
+  ],
+  "keyFindings": [
+    {
+      "title": "IVIG Doubled Biological Age Rejuvenation After 3 TPE Sessions",
+      "desc": "At Time Point 2 (pre-session 4), monthly TPE alone lowered mean age acceleration across epigenetic clocks by -1.32 years (FDR = 0.024 vs. Sham), whereas bi-weekly TPE combined with 2 g IVIG doubled the effect to -2.61 years (FDR = 6.22×10⁻⁵) and -4.85 years across Systems Age clocks."
+    },
+    {
+      "title": "Immune Remodeling Drove the TPE + IVIG Molecular Shift",
+      "desc": "TPE + IVIG accounted for 83 of 124 significantly correlated multi-omic changes: 95% of cytomic populations shifted with BA rejuvenation—most notably restoring CD4+/CD8+ naive T cells and rare self-renewing stem cell memory T cells (SMC) while lowering NK cells, monocytes, and CXCL9."
+    },
+    {
+      "title": "Favorable Outpatient Safety Profile Across 240 Procedures",
+      "desc": "Across 240 completed outpatient TPE sessions on Spectra Optia with 5% albumin replacement, only 1 mild allergic reaction to albumin occurred (0.42%), alongside 2 total discontinuations among all 44 enrolled volunteers (1 IVIG-related)."
+    },
+    {
+      "title": "Baseline Clinical Labs Stratified Responders (AUC = 0.75)",
+      "desc": "Elastic-net models built from 57 standard clinical blood markers predicted TPE + IVIG responders with AUC = 0.75 (TPE biweekly 0.70, monthly 0.63); elevated baseline glucose, alkaline phosphatase, bilirubin, sodium, globulin, and lower circulating calcium tracked larger rejuvenation responses."
+    }
+  ],
+  "limitations": [
+    {
+      "title": "Attenuation by Time Point 3 (No Sustained Advantage After 5 Sessions)",
+      "detail": "Crucially, while all active arms outperformed Sham at Time Point 2 (pre-session 4), NO treatment arm maintained statistically significant biological age reductions versus Sham at Time Point 3 (pre-session 6). Bi-weekly TPE showed a significant negative correlation between TP2 gains and TP3 rebound (p < 0.048), pointing to homeostatic compensation that requires pulsing/maintenance-interval research."
+    },
+    {
+      "title": "No IVIG-Only Control Arm to Separate Plasma Dilution from IVIG",
+      "detail": "Because 95% of cytomic immune cell shifts (including naive and stem cell memory T-cell expansion) occurred in TPE + IVIG but NOT in TPE alone, the authors explicitly note that IVIG supplementation alone—or IVIG synergy with plasma dilution—may explain a large fraction of the added epigenetic effect. Future trials need an IVIG-only arm."
+    },
+    {
+      "title": "Small Sample Size, Sequential Enrollment & Baseline Clock Imbalances",
+      "detail": "Only 42 participants completed the trial (~10–11 per arm) with no formal power calculation. Assignment followed a first-come, first-served block order (filling bi-weekly arms before monthly/sham), resulting in significant baseline epigenetic clock differences across arms (FDR < 0.05) and no within-group FDR-corrected significance over time."
+    },
+    {
+      "title": "Biomarker-Only Trial Without Functional Endpoints & Author COI",
+      "detail": "No clinical, cognitive, physical, or symptomatic outcomes were assessed in this short-term feasibility study. Senior authors (D.K., E.V., D.F.) disclose affiliations with Circulate Inc. and Edifice Health, reinforcing the need for independent, adequately powered multicenter RCTs with functional endpoints."
+    }
+  ],
+  "conclusions": [
+    {
+      "title": "First Controlled Multi-Omic Proof-of-Concept for Human Plasma Exchange",
+      "content": "Fuentealba et al. demonstrate that outpatient TPE is well-tolerated (0.42% mild albumin reaction across 240 procedures) and produces measurable multi-omic and epigenetic clock deceleration after 3 sessions—peaking at -2.61 years when paired with 2 g IVIG."
+    },
+    {
+      "title": "Immunosenescence & Systems Age Clocks Show Highest Sensitivity",
+      "content": "Organ- and system-level clocks (Immune -9.77 yr, Inflammation -7.18 yr, Brain -6.87 yr, Kidney -6.20 yr) responded far more strongly than chronological clocks like Horvath, closely tracking naive/stem-cell-memory T-cell restoration and inflammatory protein shifts."
+    },
+    {
+      "title": "Dosing Cadence & Durability Remain Key Open Questions",
+      "content": "Monthly TPE outperformed bi-weekly TPE alone, and benefits attenuated between sessions 4 and 6—indicating that optimal spacing, IVIG attribution, and clinical durability must be solved before routine preventive longevity adoption."
+    }
+  ],
+  "protocolImplications": "Therapeutic plasma exchange plus IVIG is an invasive, costly specialist apheresis procedure that currently remains experimental for healthy aging. While this placebo-controlled feasibility trial confirms short-term safety and epigenetic/immunomic signal after 3 sessions (especially in adults with suboptimal baseline metabolic markers), the attenuation by session 6, lack of an IVIG-only arm, and absence of functional endpoints mean TPE should be viewed as an emerging research modality rather than a proven standard longevity intervention."
+}

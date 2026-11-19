@@ -19,10 +19,22 @@
     "This 2026 Aging Cell review synthesizes cross-species evidence across C. elegans, Drosophila, mice, and human trials for 9 core endogenous metabolites—distinguishing those with proven mammalian lifespan extension (AKG, Taurine, Spermidine) from those with invertebrate lifespan and mammalian healthspan evidence."
   ],
   "studyOverview": [
-    { "label": "Objective", "value": "Synthesize mechanisms, cross-species lifespan data, and clinical translation challenges of declining endogenous longevity metabolites." },
-    { "label": "Design", "value": "Systems-biology review of 9 endogenous metabolites across nutrient-sensing, epigenetic, and mitophagy networks." },
-    { "label": "Scope", "value": "C. elegans, Drosophila, murine lifespan/healthspan cohorts, and human clinical/epidemiological studies." },
-    { "label": "Key Focus", "value": "Cofactor roles in TET/JMJD/Sirtuin epigenetics, AMPK/mTOR/FOXO signaling, and mitochondrial quality control." }
+    {
+      "label": "Objective",
+      "value": "Synthesize mechanisms, cross-species lifespan data, and clinical translation challenges of declining endogenous longevity metabolites."
+    },
+    {
+      "label": "Design",
+      "value": "Systems-biology review of 9 endogenous metabolites across nutrient-sensing, epigenetic, and mitophagy networks."
+    },
+    {
+      "label": "Scope",
+      "value": "C. elegans, Drosophila, murine lifespan/healthspan cohorts, and human clinical/epidemiological studies."
+    },
+    {
+      "label": "Key Focus",
+      "value": "Cofactor roles in TET/JMJD/Sirtuin epigenetics, AMPK/mTOR/FOXO signaling, and mitochondrial quality control."
+    }
   ],
   "scorecardOverview": [
     {
@@ -39,9 +51,18 @@
     }
   ],
   "reviewScope": [
-    { "title": "Mammalian Lifespan Proof", "desc": "Ca-AKG, Taurine & Spermidine in Mice" },
-    { "title": "Human Clinical Trials", "desc": "Healthspan, Muscle, Vascular & Epigenetic Biomarkers" },
-    { "title": "Core Signaling Nodes", "desc": "AMPK, mTORC1, Sirtuins, TET/JMJD & Autophagy" }
+    {
+      "title": "Mammalian Lifespan Proof",
+      "desc": "Ca-AKG, Taurine & Spermidine in Mice"
+    },
+    {
+      "title": "Human Clinical Trials",
+      "desc": "Healthspan, Muscle, Vascular & Epigenetic Biomarkers"
+    },
+    {
+      "title": "Core Signaling Nodes",
+      "desc": "AMPK, mTORC1, Sirtuins, TET/JMJD & Autophagy"
+    }
   ],
   "mechanismDescription": "Endogenous metabolites serve as direct physical links between metabolic flux and the epigenome—acting as obligate cosubstrates (e.g., NAD+ for Sirtuins/PARPs, AKG for TET/JMJD demethylases, SAM/Betaine for methyltransferases) and allosteric switches for AMPK, mTOR, and FOXO.",
   "translationalChallenges": [
@@ -50,10 +71,22 @@
     "Bioavailability, tissue targeting, and dosing windows: Endogenous metabolites undergo rapid gut/hepatic clearance and feedback regulation, requiring optimized precursor selection (e.g., Ca-AKG sustained-release, NMN/NR) and precision dosing."
   ],
   "keyFindings": [
-    { "title": "Multi-Pathway Network Modulators", "desc": "Endogenous metabolites simultaneously modulate AMPK activation, mTORC1 restraint, autophagy/mitophagy, and redox balance—avoiding the single-pathway escape common to synthetic drugs." },
-    { "title": "Direct Epigenetic Cosubstrates", "desc": "AKG serves as the obligate cofactor for TET DNA demethylases and JMJD histone demethylases, NAD+ powers Sirtuin deacetylases, BHB inhibits HDACs, and Betaine supplies SAM for methylation." },
-    { "title": "Mammalian Lifespan vs. Healthspan Hierarchy", "desc": "Ca-AKG (+12% median lifespan and -46% frailty in female mice), Taurine (+10–12% mouse lifespan), and Spermidine (+10% late-life mouse survival) lead mammalian longevity evidence." },
-    { "title": "Evolutionary Conservation", "desc": "Pathways linking TCA intermediates (AKG, OAA), polyamines (Spermidine), and sulfur amino acids (Taurine, H2S) to stress resistance are conserved from nematodes to mammals." }
+    {
+      "title": "Multi-Pathway Network Modulators",
+      "desc": "Endogenous metabolites simultaneously modulate AMPK activation, mTORC1 restraint, autophagy/mitophagy, and redox balance—avoiding the single-pathway escape common to synthetic drugs."
+    },
+    {
+      "title": "Direct Epigenetic Cosubstrates",
+      "desc": "AKG serves as the obligate cofactor for TET DNA demethylases and JMJD histone demethylases, NAD+ powers Sirtuin deacetylases, BHB inhibits HDACs, and Betaine supplies SAM for methylation."
+    },
+    {
+      "title": "Mammalian Lifespan vs. Healthspan Hierarchy",
+      "desc": "Ca-AKG (+12% median lifespan and -46% frailty in female mice), Taurine (+10–12% mouse lifespan), and Spermidine (+10% late-life mouse survival) lead mammalian longevity evidence."
+    },
+    {
+      "title": "Evolutionary Conservation",
+      "desc": "Pathways linking TCA intermediates (AKG, OAA), polyamines (Spermidine), and sulfur amino acids (Taurine, H2S) to stress resistance are conserved from nematodes to mammals."
+    }
   ],
   "findingsCallout": "By acting as direct allosteric modulators and enzymatic cosubstrates, endogenous metabolites physically link the cell's bioenergetic state to its chromatin architecture and lifespan-regulating transcriptional programs.",
   "keyTakeaway": "Replenishing age-depleted endogenous metabolites offers a biocompatible, multi-hallmark strategy to restore youthful epigenetic and nutrient-sensing states—with Ca-AKG, Taurine, and Spermidine demonstrating both lifespan and healthspan extension in mice.",
@@ -135,6 +168,20 @@
     {
       "title": "Precision Dosing & Biomarker Nuances",
       "content": "Human translation requires accounting for rapid pharmacokinetics, sex-specific responses, and longitudinal biomarker dynamics (such as context-dependent human taurine trajectories)."
+    }
+  ],
+  "limitations": [
+    {
+      "title": "Narrative Systems Review Rather Than Quantitative Meta-Analysis",
+      "detail": "Jiang & Han (2026) synthesize 9 endogenous longevity metabolites across model organisms and humans, but the paper is a conceptual and mechanistic review rather than a pre-registered systematic review or meta-analysis with formal risk-of-bias grading."
+    },
+    {
+      "title": "Wide Translational Gap Between Rodent Lifespan & Human Trials",
+      "detail": "Several highlighted metabolites (such as alpha-ketoglutarate and taurine) have reported lifespan extension in inbred mice yet lack replicated NIA ITP confirmation or large-scale human clinical outcome RCTs, whereas compounds with positive human Phase 2 biomarker trials (such as Urolithin A) lack mammalian lifespan data."
+    },
+    {
+      "title": "Pharmacokinetics, Tissue Delivery & Baseline Deficiency Variability",
+      "detail": "Oral supplementation of endogenous metabolites frequently faces first-pass gut/hepatic metabolism, microbiome conversion variability, or cellular transport bottlenecks—meaning blood elevations do not always guarantee restoration of youthful intracellular cofactor pools in target organs."
     }
   ]
 }

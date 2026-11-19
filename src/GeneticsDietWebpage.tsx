@@ -12,6 +12,7 @@ import { Header } from './components/Header';
 import { Footer } from './components/Footer';
 import { StudyScorecard } from './components/StudyScorecard';
 import { ConclusionsSection } from './components/ConclusionsSection';
+import { LimitationsDisclosure } from './components/LimitationsDisclosure';
 
 export const GeneticsDietWebpage: React.FC = () => {
   const [selectedArmId, setSelectedArmId] = useState<string>('cr_20');
@@ -290,6 +291,13 @@ export const GeneticsDietWebpage: React.FC = () => {
             ))}
           </div>
         </section>
+
+        {/* Critical Appraisal & Limitations */}
+        <LimitationsDisclosure
+          paperTitle="Di Francesco et al. (2024)"
+          limitations={geneticsDietData.limitations}
+          accentColor="amber"
+        />
 
         {/* Standardized Conclusions & Related Research */}
         <ConclusionsSection

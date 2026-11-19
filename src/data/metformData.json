@@ -108,5 +108,19 @@
       "content": "While metformin strongly benefits insulin-resistant or prediabetic states and mitigates rapamycin-induced hyperglycemia, human RCTs show it can attenuate mitochondrial and hypertrophic adaptations to exercise in metabolically healthy older adults."
     }
   ],
-  "protocolImplications": "Metformin is an Rx medication guided by metabolic biomarkers (fasting insulin, HbA1c, HOMA-IR, and renal eGFR). Because human RCTs (Konopka et al., 2019; Walton et al., 2019) demonstrated that daily high-dose metformin (1,500–2,000 mg) blunts Complex I respiratory adaptations and skeletal muscle hypertrophy from aerobic and resistance training in insulin-sensitive older adults, clinical longevity protocols generally reserve metformin for individuals with insulin resistance/metabolic syndrome or as a glucose-stabilizing adjunct to intermittent rapamycin therapy."
+  "protocolImplications": "Metformin is an Rx medication guided by metabolic biomarkers (fasting insulin, HbA1c, HOMA-IR, and renal eGFR). Because human RCTs (Konopka et al., 2019; Walton et al., 2019) demonstrated that daily high-dose metformin (1,500–2,000 mg) blunts Complex I respiratory adaptations and skeletal muscle hypertrophy from aerobic and resistance training in insulin-sensitive older adults, clinical longevity protocols generally reserve metformin for individuals with insulin resistance/metabolic syndrome or as a glucose-stabilizing adjunct to intermittent rapamycin therapy.",
+  "limitations": [
+    {
+      "title": "Failure to Replicate Monotherapy Lifespan Extension in NIA ITP UM-HET3 Mice",
+      "detail": "Martin-Montalvo et al. observed a +5.83% mean lifespan increase at 0.1% w/w metformin in inbred male C57BL/6 mice (+4.15% in B6C3F1), yet subsequent multi-site NIA ITP testing (Strong et al., 2016) found 0.1% metformin alone did not significantly extend lifespan in genetically heterogeneous male or female UM-HET3 mice (though metformin + rapamycin extended lifespan by +23%)."
+    },
+    {
+      "title": "Narrow Biphasic Dose Window & High-Dose Nephrotoxicity (-14.4%)",
+      "detail": "Increasing dietary metformin 10-fold from 0.1% to 1.0% w/w reversed survival benefits into a -14.4% lifespan shortening driven by severe renal tubular injury, underscoring strict dose sensitivity and the clinical requirement to monitor eGFR and vitamin B12."
+    },
+    {
+      "title": "Blunting of Exercise Mitochondrial & Hypertrophic Adaptations in Non-Diabetic Humans",
+      "detail": "Subsequent human RCTs (MASTERS and Konopka et al., 2019) showed that 1,700–2,000 mg/day metformin blunted VO2max mitochondrial improvements and skeletal muscle hypertrophy during aerobic and resistance training in healthy older adults, and definitive non-diabetic human geroprotection awaits a large-scale trial such as TAME."
+    }
+  ]
 }

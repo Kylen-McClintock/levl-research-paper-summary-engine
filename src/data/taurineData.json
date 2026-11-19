@@ -133,5 +133,19 @@
       "content": "While EPIC-Norfolk (n = 11,966), primate RCTs, and short-term human metabolic trials strongly support safety and cardiometabolic benefit, dedicated multi-year human aging trials (using 3–6 g/day taurine) are warranted to confirm long-term epigenetic and functional endpoints."
     }
   ],
-  "protocolImplications": "Translational context: Allometric scaling of the effective mouse (1,000 mg/kg/day) and rhesus monkey (250 mg/kg/day) doses corresponds to approximately 3 to 6 grams/day of oral taurine in adult humans—within the European Food Safety Authority (EFSA) established safe upper intake level of 6 g/day (100 mg/kg/day). Furthermore, high-intensity interval and endurance exercise naturally stimulate endogenous taurine and hypotaurine biosynthesis."
+  "protocolImplications": "Translational context: Allometric scaling of the effective mouse (1,000 mg/kg/day) and rhesus monkey (250 mg/kg/day) doses corresponds to approximately 3 to 6 grams/day of oral taurine in adult humans—within the European Food Safety Authority (EFSA) established safe upper intake level of 6 g/day (100 mg/kg/day). Furthermore, high-intensity interval and endurance exercise naturally stimulate endogenous taurine and hypotaurine biosynthesis.",
+  "limitations": [
+    {
+      "title": "No Randomized Human Longevity or Clinical Outcome Trial Yet",
+      "detail": "While Singh et al. demonstrated lifespan extension in C. elegans and C57BL/6J mice and 6-month biomarker improvements in rhesus macaques, the human EPIC-Norfolk evidence (n = 11,966) is purely cross-sectional observational epidemiology. Subsequent longitudinal human analyses have also noted that circulating taurine trajectories with age can be flatter and more variable across cohorts than cross-sectional snapshots suggest."
+    },
+    {
+      "title": "High Preclinical Oral Dose & Single Inbred Mouse Strain",
+      "detail": "The mouse lifespan extension (+10% males, +12% females) used 1,000 mg/kg/day by oral gavage in a single inbred strain (C57BL/6J). Replication in genetically heterogeneous mice (such as the NIA Interventions Testing Program UM-HET3 model) and testing lower human-equivalent dosing remain necessary."
+    },
+    {
+      "title": "Direct Molecular Receptor & Target Mechanism Remains Incomplete",
+      "detail": "Taurine improved multiple downstream aging hallmarks (senescence, mitochondrial tRNA modification, DNA damage, inflammaging), yet a single primary upstream molecular receptor mediating all systemic geroprotective effects was not fully delineated."
+    }
+  ]
 }

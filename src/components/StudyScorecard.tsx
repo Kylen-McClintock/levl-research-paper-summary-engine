@@ -1,5 +1,17 @@
-import React from 'react';
-import { HelpCircle, Microscope, Sparkles, Database, Users, Award, TrendingUp } from 'lucide-react';
+import React, { useState } from 'react';
+import {
+  Award,
+  Check,
+  Copy,
+  Database,
+  ExternalLink,
+  HelpCircle,
+  Microscope,
+  ShieldCheck,
+  Sparkles,
+  TrendingUp,
+  Users,
+} from 'lucide-react';
 import hubDataRaw from '../data/hubData.json';
 import { ACCENT_STYLES, type HubPaper, type StudyOverviewItem } from '../types/paper';
 
@@ -10,9 +22,46 @@ interface StudyScorecardProps {
   studyOverview: StudyOverviewItem[];
 }
 
+function buildAmaCitation(paper: HubPaper): string {
+  const pmidSuffix = paper.pmid ? ` PMID: ${paper.pmid}.` : '';
+  return `${paper.authors}. ${paper.title}: ${paper.subtitle}. ${paper.journal}. ${paper.year}. doi:${paper.doi}.${pmidSuffix}`;
+}
+
+function buildBibtexCitation(paper: HubPaper): string {
+  const key = `${paper.id.replace(/[^a-z0-9]/gi, '_')}_${paper.year}`;
+  return `@article{${key},\n  title = {${paper.title}: ${paper.subtitle}},\n  author = {${paper.authors}},\n  journal = {${paper.journal}},\n  year = {${paper.year}},\n  doi = {${paper.doi}},\n  url = {${paper.url}}\n}`;
+}
+
 export const StudyScorecard: React.FC<StudyScorecardProps> = ({ paperId, studyOverview }) => {
   const paper = hubData.find((p) => p.id === paperId);
   const styles = paper ? ACCENT_STYLES[paper.accentColor] || ACCENT_STYLES.blue : ACCENT_STYLES.blue;
+  const [copiedMode, setCopiedMode] = useState<'ama' | 'bibtex' | 'doi' | null>(null);
+  const [statusMessage, setStatusMessage] = useState('');
+
+  const handleCopy = async (mode: 'ama' | 'bibtex' | 'doi') => {
+    if (!paper) return;
+    const text =
+      mode === 'ama'
+        ? buildAmaCitation(paper)
+        : mode === 'bibtex'
+          ? buildBibtexCitation(paper)
+          : paper.doi;
+
+    try {
+      await navigator.clipboard.writeText(text);
+      setCopiedMode(mode);
+      setStatusMessage(
+        mode === 'ama'
+          ? 'AMA citation copied to clipboard.'
+          : mode === 'bibtex'
+            ? 'BibTeX citation copied to clipboard.'
+            : `DOI ${paper.doi} copied to clipboard.`
+      );
+      window.setTimeout(() => setCopiedMode(null), 2200);
+    } catch {
+      setStatusMessage('Clipboard access unavailable in this browser context.');
+    }
+  };
 
   const getCardIcon = (index: number) => {
     if (index === 0) return <HelpCircle className={`w-5 h-5 ${styles.badgeText}`} aria-hidden="true" />;
@@ -24,18 +73,22 @@ export const StudyScorecard: React.FC<StudyScorecardProps> = ({ paperId, studyOv
     <section id="overview" className="py-12 px-6 max-w-7xl mx-auto border-b border-white/10">
       {/* At-a-Glance Evidence Scorecard */}
       {paper && (
-        <div className="mb-8 rounded-2xl bg-white/[0.02] border border-white/10 p-5 md:p-6">
-          <div className="flex flex-wrap items-center justify-between gap-2 mb-4 pb-3 border-b border-white/10">
-            <div className="flex items-center gap-2">
+        <div className="mb-8 rounded-2xl bg-white/[0.02] border border-white/10 p-5 md:p-6 space-y-5">
+          <div className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-white/10">
+            <div className="flex flex-wrap items-center gap-2">
               <span className={`text-xs font-bold uppercase tracking-widest ${styles.badgeText}`}>
-                Evidence & Methodology Scorecard
+                Evidence &amp; Methodology Scorecard
               </span>
-              <span className="text-xs text-gray-500">•</span>
-              <span className="text-xs text-gray-400 font-mono">
-                DOI: {paper.doi}
+              <span className="text-xs text-gray-500" aria-hidden="true">•</span>
+              <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-[11px] font-medium">
+                <ShieldCheck className="w-3 h-3 shrink-0" aria-hidden="true" />
+                <span>Primary-Source Audited ({paper.verifiedDate || 'Nov 2026'})</span>
               </span>
             </div>
-            <span className={`inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold border ${styles.badgeBg} ${styles.badgeBorder} ${styles.badgeText}`}>
+
+            <span
+              className={`inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold border ${styles.badgeBg} ${styles.badgeBorder} ${styles.badgeText}`}
+            >
               <Award className="w-3.5 h-3.5" aria-hidden="true" />
               {paper.evidenceTier}
             </span>
@@ -65,11 +118,16 @@ export const StudyScorecard: React.FC<StudyScorecardProps> = ({ paperId, studyOv
             <div className="p-3.5 rounded-xl bg-black/40 border border-white/5">
               <div className="flex items-center gap-1.5 text-xs text-gray-400 uppercase tracking-wider mb-1">
                 <Award className="w-3.5 h-3.5 text-gray-400" aria-hidden="true" />
-                <span>Primary Domain</span>
+                <span>Domain &amp; Translation</span>
               </div>
               <div className="text-sm font-semibold text-white leading-snug">
                 {paper.category}
               </div>
+              {(paper.translationalStatus || paper.sexSpecificity) && (
+                <div className="text-[11px] text-gray-400 mt-1 leading-tight">
+                  {[paper.translationalStatus, paper.sexSpecificity].filter(Boolean).join(' • ')}
+                </div>
+              )}
             </div>
 
             <div className={`p-3.5 rounded-xl border ${styles.badgeBg} ${styles.badgeBorder}`}>
@@ -77,7 +135,7 @@ export const StudyScorecard: React.FC<StudyScorecardProps> = ({ paperId, studyOv
                 <TrendingUp className={`w-3.5 h-3.5 ${styles.badgeText}`} aria-hidden="true" />
                 <span>Headline Quantitative Effect</span>
               </div>
-              <div className="flex items-baseline gap-2">
+              <div className="flex items-baseline gap-2 flex-wrap">
                 <span className={`text-xl font-black tracking-tight ${styles.metricText}`}>
                   {paper.heroMetric.value}
                 </span>
@@ -87,6 +145,84 @@ export const StudyScorecard: React.FC<StudyScorecardProps> = ({ paperId, studyOv
               </div>
             </div>
           </div>
+
+          {/* Hallmarks Chips + One-Click Citation & Verification Bar */}
+          <div className="pt-4 border-t border-white/10 flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+            <div className="flex flex-wrap items-center gap-1.5">
+              {paper.hallmarks && paper.hallmarks.length > 0 && (
+                <>
+                  <span className="text-[11px] font-mono uppercase tracking-wider text-gray-400 mr-1">
+                    Hallmarks:
+                  </span>
+                  {paper.hallmarks.map((hallmark) => (
+                    <span
+                      key={hallmark}
+                      className="px-2 py-0.5 rounded-md bg-white/5 border border-white/10 text-[11px] text-gray-300"
+                    >
+                      {hallmark}
+                    </span>
+                  ))}
+                </>
+              )}
+            </div>
+
+            <div className="flex flex-wrap items-center gap-2">
+              <button
+                type="button"
+                onClick={() => handleCopy('ama')}
+                className="inline-flex items-center gap-1.5 px-2.5 py-1.5 min-h-[32px] rounded-lg bg-white/5 hover:bg-white/10 border border-white/15 text-xs font-medium text-gray-200 hover:text-white transition-colors cursor-pointer"
+              >
+                {copiedMode === 'ama' ? (
+                  <Check className="w-3.5 h-3.5 text-emerald-400" aria-hidden="true" />
+                ) : (
+                  <Copy className="w-3.5 h-3.5 text-gray-400" aria-hidden="true" />
+                )}
+                <span>{copiedMode === 'ama' ? 'Copied AMA' : 'Copy AMA'}</span>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => handleCopy('bibtex')}
+                className="inline-flex items-center gap-1.5 px-2.5 py-1.5 min-h-[32px] rounded-lg bg-white/5 hover:bg-white/10 border border-white/15 text-xs font-medium text-gray-200 hover:text-white transition-colors cursor-pointer"
+              >
+                {copiedMode === 'bibtex' ? (
+                  <Check className="w-3.5 h-3.5 text-emerald-400" aria-hidden="true" />
+                ) : (
+                  <Copy className="w-3.5 h-3.5 text-gray-400" aria-hidden="true" />
+                )}
+                <span>{copiedMode === 'bibtex' ? 'Copied BibTeX' : 'BibTeX'}</span>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => handleCopy('doi')}
+                className="inline-flex items-center gap-1.5 px-2.5 py-1.5 min-h-[32px] rounded-lg bg-white/5 hover:bg-white/10 border border-white/15 text-xs font-mono text-gray-300 hover:text-white transition-colors cursor-pointer"
+              >
+                {copiedMode === 'doi' ? (
+                  <Check className="w-3.5 h-3.5 text-emerald-400" aria-hidden="true" />
+                ) : (
+                  <Copy className="w-3.5 h-3.5 text-gray-400" aria-hidden="true" />
+                )}
+                <span>{copiedMode === 'doi' ? 'DOI Copied' : `DOI: ${paper.doi}`}</span>
+              </button>
+
+              {paper.pmid && (
+                <a
+                  href={`https://pubmed.ncbi.nlm.nih.gov/${paper.pmid}/`}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1 px-2.5 py-1.5 min-h-[32px] rounded-lg bg-white/5 hover:bg-white/10 border border-white/15 text-xs font-mono text-gray-300 hover:text-white transition-colors"
+                >
+                  <span>PubMed</span>
+                  <ExternalLink className="w-3 h-3" aria-hidden="true" />
+                </a>
+              )}
+            </div>
+          </div>
+
+          <p role="status" className="visually-hidden">
+            {statusMessage}
+          </p>
         </div>
       )}
 

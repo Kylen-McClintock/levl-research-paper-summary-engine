@@ -139,5 +139,19 @@
       "content": "This study provides direct mechanistic synergy with Widjaja et al. (Nature 2024, Anti-IL-11), which demonstrated that age-related IL-11 signals precisely through the ERK–mTORC1 axis to drive multi-organ senescence and fibrosis."
     }
   ],
-  "protocolImplications": "Translational context: Both rapamycin (sirolimus) and trametinib (Mekinist) are FDA-approved human pharmaceuticals with extensive clinical pharmacology profiles. However, oncology doses of trametinib (2 mg/day in humans) cause significant rash, cardiomyopathy, and ocular toxicity. Gkioni et al. demonstrate that geroprotective efficacy in mammals occurs at ultra-low sub-oncology plasma exposures (~0.1 ng/mL vs. >2 ng/mL for tumor suppression), establishing a roadmap for low-dose combinatorial geroprotector clinical trials."
+  "protocolImplications": "Translational context: Both rapamycin (sirolimus) and trametinib (Mekinist) are FDA-approved human pharmaceuticals with extensive clinical pharmacology profiles. However, oncology doses of trametinib (2 mg/day in humans) cause significant rash, cardiomyopathy, and ocular toxicity. Gkioni et al. demonstrate that geroprotective efficacy in mammals occurs at ultra-low sub-oncology plasma exposures (~0.1 ng/mL vs. >2 ng/mL for tumor suppression), establishing a roadmap for low-dose combinatorial geroprotector clinical trials.",
+  "limitations": [
+    {
+      "title": "Single F1 Hybrid Mouse Strain (C3B6F1) Pending NIA ITP Replication",
+      "detail": "Gkioni et al. conducted a rigorously powered study (n = 876) in genetically uniform C3B6F1 hybrid mice at a single institute (Max Planck Institute for Biology of Ageing). Multi-site replication in genetically heterogeneous UM-HET3 mice will be important to confirm generalizability across diverse tumor spectra."
+    },
+    {
+      "title": "Clinical Oncology Toxicity of Trametinib Requires Ultra-Low-Dose Human Bridging",
+      "detail": "At approved human oncology doses (2 mg/day), the MEK1/2 inhibitor trametinib causes acneiform rash, diarrhea, cardiomyopathy, and serous retinopathy. While geroprotective mouse plasma exposures (~0.1 ng/mL) were >20-fold below oncology levels, no human safety or biomarker trial of micro-dosed trametinib + rapamycin exists yet."
+    },
+    {
+      "title": "Initiation in Early Adulthood (6 Months) vs. Late-Life Translation",
+      "detail": "Combination therapy started at 6 months of age (young adulthood in mice). Whether initiating trametinib + rapamycin late in life (18–20+ months) preserves the full +27.4% to +34.9% additive lifespan extension without impairing tissue regeneration remains an open question."
+    }
+  ]
 }

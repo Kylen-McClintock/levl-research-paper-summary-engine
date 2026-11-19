@@ -39,10 +39,26 @@
     }
   ],
   "multiOmics": [
-    { "title": "Colon DNA Methylation", "desc": "Illumina HumanMethylation450 (450K) BeadChip array on sigmoid colon mucosa biopsies measuring Horvath DNAmAA, DNAmBioAge, and stochastic Epigenetic Mutation Load (EML).", "icon": "Dna" },
-    { "title": "Colon Transcriptomics", "desc": "RNA-seq of colon mucosa (transcriptomeBioAge) identifying focal adhesion, ECM remodeling, and basal transcription shifts.", "icon": "FileText" },
-    { "title": "Blood PhenoAge & Hormones", "desc": "Systemic clinical blood chemistry (Levine PhenoAge / phenoBioAge) paired with circulating endocrine/metabolic hormone profiling (hormoneBioAge).", "icon": "Activity" },
-    { "title": "Plasma Metabolome & Microbiome", "desc": "Plasma metabolomics (metabolomeBioAge) and 16S rRNA fecal metagenomics (microbiomeBioAge) mapping host-microbe co-metabolism.", "icon": "Globe" }
+    {
+      "title": "Colon DNA Methylation",
+      "desc": "Illumina HumanMethylation450 (450K) BeadChip array on sigmoid colon mucosa biopsies measuring Horvath DNAmAA, DNAmBioAge, and stochastic Epigenetic Mutation Load (EML).",
+      "icon": "Dna"
+    },
+    {
+      "title": "Colon Transcriptomics",
+      "desc": "RNA-seq of colon mucosa (transcriptomeBioAge) identifying focal adhesion, ECM remodeling, and basal transcription shifts.",
+      "icon": "FileText"
+    },
+    {
+      "title": "Blood PhenoAge & Hormones",
+      "desc": "Systemic clinical blood chemistry (Levine PhenoAge / phenoBioAge) paired with circulating endocrine/metabolic hormone profiling (hormoneBioAge).",
+      "icon": "Activity"
+    },
+    {
+      "title": "Plasma Metabolome & Microbiome",
+      "desc": "Plasma metabolomics (metabolomeBioAge) and 16S rRNA fecal metagenomics (microbiomeBioAge) mapping host-microbe co-metabolism.",
+      "icon": "Globe"
+    }
   ],
   "clockBenchmarks": [
     {
@@ -51,9 +67,24 @@
       "tissue": "Sigmoid Colon Mucosa Biopsy (Multi-Omic Sub-Cohort)",
       "subtitle": "Stochastic epigenetic drift (log2 epigenetic mutations age acceleration vs. Western Diet)",
       "bars": [
-        { "label": "Western Diet (Control)", "value": 0, "pVal": "Reference", "significant": false },
-        { "label": "Calorie Restriction (CR)", "value": 0, "pVal": "n.s. vs WD (not significant)", "significant": false },
-        { "label": "Endurance Exercise (EX)", "value": -4.91, "pVal": "p = 0.003 vs WD (p = 0.02 vs CR)", "significant": true }
+        {
+          "label": "Western Diet (Control)",
+          "value": 0,
+          "pVal": "Reference",
+          "significant": false
+        },
+        {
+          "label": "Calorie Restriction (CR)",
+          "value": 0,
+          "pVal": "n.s. vs WD (not significant)",
+          "significant": false
+        },
+        {
+          "label": "Endurance Exercise (EX)",
+          "value": -4.91,
+          "pVal": "p = 0.003 vs WD (p = 0.02 vs CR)",
+          "significant": true
+        }
       ],
       "footnote": "In sensitivity analyses (Section 3.3), EX practitioners exhibited a -4.91 yr reduction in colon EML age acceleration vs. WD (p = 0.003) and -4.04 yr vs. CR (p = 0.02), whereas CR vs. WD was not statistically significant."
     },
@@ -63,9 +94,24 @@
       "tissue": "Systemic Venous Blood (Full Cohort, n = 117)",
       "subtitle": "Levine 9-biomarker clinical chemistry & hematological biological age acceleration",
       "bars": [
-        { "label": "Western Diet (Control)", "value": 0, "pVal": "Reference", "significant": false },
-        { "label": "Calorie Restriction (CR)", "value": -2.96, "pVal": "p = 0.003 vs WD", "significant": true },
-        { "label": "Endurance Exercise (EX)", "value": 0, "pVal": "n.s. vs WD (not significant)", "significant": false }
+        {
+          "label": "Western Diet (Control)",
+          "value": 0,
+          "pVal": "Reference",
+          "significant": false
+        },
+        {
+          "label": "Calorie Restriction (CR)",
+          "value": -2.96,
+          "pVal": "p = 0.003 vs WD",
+          "significant": true
+        },
+        {
+          "label": "Endurance Exercise (EX)",
+          "value": 0,
+          "pVal": "n.s. vs WD (not significant)",
+          "significant": false
+        }
       ],
       "footnote": "CR practitioners showed a statistically significant -2.96 yr reduction in clinical blood PhenoAge acceleration vs. WD (p = 0.003), driven by lower CRP, glucose, white blood cell count, and alkaline phosphatase, whereas EX vs. WD did not reach statistical significance."
     },
@@ -75,9 +121,24 @@
       "tissue": "Sigmoid Colon Mucosa Biopsy (Multi-Omic Sub-Cohort)",
       "subtitle": "Pan-tissue CpG methylation age acceleration in intestinal epithelium",
       "bars": [
-        { "label": "Western Diet (Control)", "value": 0, "pVal": "Reference", "significant": false },
-        { "label": "Calorie Restriction (CR)", "value": 0, "pVal": "n.s. vs WD (not significant)", "significant": false },
-        { "label": "Endurance Exercise (EX)", "value": -2.25, "pVal": "p = 0.04 vs WD", "significant": true }
+        {
+          "label": "Western Diet (Control)",
+          "value": 0,
+          "pVal": "Reference",
+          "significant": false
+        },
+        {
+          "label": "Calorie Restriction (CR)",
+          "value": 0,
+          "pVal": "n.s. vs WD (not significant)",
+          "significant": false
+        },
+        {
+          "label": "Endurance Exercise (EX)",
+          "value": -2.25,
+          "pVal": "p = 0.04 vs WD",
+          "significant": true
+        }
       ],
       "footnote": "Endurance athletes demonstrated a significant -2.25 yr reduction in colon mucosa Horvath epigenetic age acceleration compared to sedentary Western Diet controls (p = 0.04), whereas CR vs. WD was not statistically significant."
     }
@@ -120,5 +181,19 @@
     "Do not treat nutrition and exercise as interchangeable: combine caloric/nutritional quality optimization with regular endurance training to capture both systemic metabolic and tissue-epigenetic rejuvenation.",
     "Target the Calorie Restriction axis via nutrient-dense, anti-inflammatory dietary patterns that lower fasting insulin/glucose, hs-CRP, and support metabolic and microbiome health.",
     "Target the Endurance Exercise axis via consistent aerobic conditioning to suppress stochastic epigenetic mutation load (EML) and preserve mucosal tissue integrity."
+  ],
+  "limitations": [
+    {
+      "title": "Small Cross-Sectional Self-Selected Cohort (n = 117 Blood / n = 41 Biopsy)",
+      "detail": "Fiorito et al. compared self-selected long-term CR Society practitioners, master endurance athletes, and Western-diet controls at a single time point. Self-selection bias, genetic predisposition, and unmeasured lifestyle differences (sleep, stress, micronutrient quality) cannot be ruled out without longitudinal randomization."
+    },
+    {
+      "title": "Predominantly Male Cohort & Single Non-Blood Tissue (Sigmoid Colon)",
+      "detail": "The biopsy multi-omic sub-cohort (n = 41) was heavily male and sampled only sigmoid colon mucosa alongside peripheral blood. Whether endurance exercise’s -4.91-year reduction in epigenetic mutation load generalizes equally to women or to post-mitotic tissues (brain, myocardium, skeletal muscle) was not assessed."
+    },
+    {
+      "title": "No Combined CR + Endurance Exercise Arm",
+      "detail": "Because practitioners followed either severe long-term CR or high-volume endurance training separately, the study could not directly test whether combining moderate CR with aerobic exercise produces additive reductions across both blood PhenoAge and tissue epigenetic mutation load."
+    }
   ]
 }

@@ -10,6 +10,27 @@ export type ResearchCategory =
   | 'Metabolic & Mitochondrial'
   | 'Systemic & Epigenetic Rejuvenation';
 
+export type AgingHallmark =
+  | 'Nutrient Sensing'
+  | 'Inflammaging'
+  | 'Cellular Senescence'
+  | 'Mitochondrial & Redox'
+  | 'Epigenetic & Clocks'
+  | 'Stem Cell & Neurogenesis'
+  | 'Proteostasis & Autophagy'
+  | 'Systemic & Vascular';
+
+export const AGING_HALLMARKS: AgingHallmark[] = [
+  'Nutrient Sensing',
+  'Inflammaging',
+  'Cellular Senescence',
+  'Mitochondrial & Redox',
+  'Epigenetic & Clocks',
+  'Stem Cell & Neurogenesis',
+  'Proteostasis & Autophagy',
+  'Systemic & Vascular',
+];
+
 export type AccentColorKey =
   | 'blue'
   | 'fuchsia'
@@ -49,6 +70,10 @@ export interface HubPaper {
   heroMetric: HeroMetric;
   accentColor: AccentColorKey;
   relatedIds: string[];
+  hallmarks?: AgingHallmark[];
+  sexSpecificity?: string;
+  translationalStatus?: string;
+  verifiedDate?: string;
 }
 
 export interface StudyOverviewItem {

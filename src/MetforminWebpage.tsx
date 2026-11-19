@@ -1,6 +1,7 @@
 import { Header } from './components/Header';
 import { StudyScorecard } from './components/StudyScorecard';
 import { ConclusionsSection } from './components/ConclusionsSection';
+import { LimitationsDisclosure } from './components/LimitationsDisclosure';
 import data from './data/metformData.json';
 import { ShieldCheck, Activity, CheckCircle, ArrowRight, BatteryWarning, Shield, TrendingDown, AlertTriangle } from 'lucide-react';
 import { Footer } from './components/Footer';
@@ -250,6 +251,15 @@ export const MetforminWebpage = () => {
           ))}
         </div>
       </section>
+
+      {/* Critical Appraisal & Limitations */}
+      <div className="relative z-10 max-w-7xl mx-auto px-6 py-12 border-t border-white/10">
+        <LimitationsDisclosure
+          paperTitle="Martin-Montalvo et al. (2013)"
+          limitations={data.limitations}
+          accentColor="teal"
+        />
+      </div>
 
       {/* 8. Standardized Conclusions & Cross-Navigation */}
       <ConclusionsSection

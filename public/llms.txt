@@ -1,0 +1,36 @@
+# LEVL Research Hub (https://www.levlhealth.com/research/)
+
+> Peer-reviewed longevity clinical trial and aging biology study breakdowns curated by Longevity Escape Velocity Labs (`https://www.levlhealth.com/#organization`), founded by Kylen McClintock (`https://kylen.vc/#kylen`).
+
+## Indexed Study Breakdowns
+- [Universal Transcriptomic Mortality Clocks](https://www.levlhealth.com/research/universal-transcriptomic-mortality-clocks/): Nature (2026) | Tier 1: Human RCT / Biobank | DOI: 10.1038/s41586-026-10542-3 | PMID: 42203874
+- [Optimal Dietary Patterns for Healthy Aging](https://www.levlhealth.com/research/optimal-dietary-patterns-aging/): Nature Medicine (2025) | Tier 1: Human RCT / Biobank | DOI: 10.1038/s41591-025-03570-5 | PMID: 40128348
+- [Exposome vs. Genetics of Aging & Mortality](https://www.levlhealth.com/research/exposome-vs-genetics-aging/): Nature Medicine (2025) | Tier 1: Human RCT / Biobank | DOI: 10.1038/s41591-024-03483-9 | PMID: 39972219
+- [cGAS–STING & Microglial Inflammaging](https://www.levlhealth.com/research/cgas-sting-inflammaging/): Nature (2023) | Tier 3: Preclinical / Mechanistic | DOI: 10.1038/s41586-023-06373-1 | PMID: 37532932
+- [Muscle-Strengthening & Mortality Meta-Analysis](https://www.levlhealth.com/research/muscle-strengthening-mortality/): Br J Sports Med (2022) | Tier 1: Human RCT / Biobank | DOI: 10.1136/bjsports-2021-105061 | PMID: 35228201
+- [Semaglutide & Mammalian Lifespan](https://www.levlhealth.com/research/semaglutide-lifespan-mice/): Nature (2026) | Tier 2: Mammalian Lifespan | DOI: 10.1038/s41586-026-10940-7 | PMID: 42686906
+- [Shingles Vaccine & Dementia Risk](https://www.levlhealth.com/research/shingles-vaccine-dementia/): Nature (2025) | Tier 1: Human RCT / Biobank | DOI: 10.1038/s41586-025-08800-x | PMID: 40175543
+- [Therapeutic Plasma Exchange + IVIG RCT](https://www.levlhealth.com/research/tpe-ivig-biological-age-rct/): Aging Cell (2025) | Tier 1: Human RCT / Biobank | DOI: 10.1111/acel.70103 | PMID: 40424097
+- [Klotho in Aged Nonhuman Primates](https://www.levlhealth.com/research/klotho-nonhuman-primate-cognition/): Nature Aging (2023) | Tier 3: Preclinical / Mechanistic | DOI: 10.1038/s43587-023-00441-x | PMID: 37400721
+- [Canagliflozin (SGLT2i) & NIA ITP Lifespan](https://www.levlhealth.com/research/canagliflozin-sglt2-itp-lifespan/): JCI Insight (2020) | Tier 2: Mammalian Lifespan | DOI: 10.1172/jci.insight.140019 | PMID: 32990681
+- [Taurine Deficiency & Longevity](https://www.levlhealth.com/research/taurine-deficiency-aging/): Science (2023) | Tier 2: Mammalian Lifespan | DOI: 10.1126/science.abn9257 | PMID: 37289866
+- [Genetics vs. Caloric Restriction & Fasting](https://www.levlhealth.com/research/dietary-restriction-genetic-diversity/): Nature (2024) | Tier 2: Mammalian Lifespan | DOI: 10.1038/s41586-024-08026-3 | PMID: 39385029
+- [VO2max & Long-Term All-Cause Mortality](https://www.levlhealth.com/research/vo2max-cardiorespiratory-mortality/): JAMA Network Open (2018) | Tier 1: Human RCT / Biobank | DOI: 10.1001/jamanetworkopen.2018.3605 | PMID: 30646252
+- [Spermidine & Fasting-Induced Autophagy](https://www.levlhealth.com/research/spermidine-fasting-autophagy/): Nature Cell Biology (2024) | Tier 1: Human RCT / Biobank | DOI: 10.1038/s41556-024-01468-x | PMID: 39117797
+- [GlyNAC RCT: Glutathione & Mitophagy](https://www.levlhealth.com/research/glynac-glutathione-rct/): J. Gerontol. A Biol. Sci. Med. Sci. (2023) | Tier 1: Human RCT / Biobank | DOI: 10.1093/gerona/glac135 | PMID: 35975308
+- [DO-HEALTH: Omega-3, Vitamin D & Exercise](https://www.levlhealth.com/research/do-health-omega3-clocks/): Nature Aging (2025) | Tier 1: Human RCT / Biobank | DOI: 10.1038/s43587-024-00793-y | PMID: 39900648
+- [Trametinib + Rapamycin Synergy](https://www.levlhealth.com/research/trametinib-rapamycin-combination/): Nature Aging (2025) | Tier 2: Mammalian Lifespan | DOI: 10.1038/s43587-025-00876-4 | PMID: 40437307
+- [Nonlinear Multi-Omic Aging Waves](https://www.levlhealth.com/research/nonlinear-multiomic-aging-waves/): Nature Aging (2024) | Tier 1: Human RCT / Biobank | DOI: 10.1038/s43587-024-00692-2 | PMID: 39143318
+- [CALERIE™ RCT: Caloric Restriction & Pace of Aging](https://www.levlhealth.com/research/calerie-dunedinpace-rct/): Nature Aging (2023) | Tier 1: Human RCT / Biobank | DOI: 10.1038/s43587-022-00357-y | PMID: 37118425
+- [Organ-Specific Proteomic Clocks](https://www.levlhealth.com/research/organ-specific-aging-clocks/): Nature Aging (2026) | Tier 1: Human RCT / Biobank | DOI: 10.1038/s43587-025-01016-8 | PMID: 41299092
+- [Caloric Restriction vs. Exercise](https://www.levlhealth.com/research/diet-vs-exercise-aging/): Aging Cell (2025) | Tier 1: Human RCT / Biobank | DOI: 10.1111/acel.14442 | PMID: 39692728
+- [IL-11 Inhibition & Lifespan](https://www.levlhealth.com/research/il-11-lifespan-extension/): Nature (2024) | Tier 2: Mammalian Lifespan | DOI: 10.1038/s41586-024-07701-9 | PMID: 39020175
+- [Endogenous Longevity Metabolites](https://www.levlhealth.com/research/endogenous-metabolites-longevity/): Aging Cell (2026) | Tier 2: Mammalian Lifespan | DOI: 10.1111/acel.70371 | PMID: 41527327
+- [CAR T-Cell Senolytics](https://www.levlhealth.com/research/car-t-senolytics/): Nature Aging (2024) | Tier 3: Preclinical / Mechanistic | DOI: 10.1038/s43587-023-00560-5 | PMID: 38267706
+- [PF4 Systemic Rejuvenation](https://www.levlhealth.com/research/pf4-systemic-rejuvenation/): Nature / Nature Aging / Nat. Commun. (2023) | Tier 3: Preclinical / Mechanistic | DOI: 10.1038/s41586-023-06436-3 | PMID: 37587343
+- [Epigenetic Reprogramming](https://www.levlhealth.com/research/epigenetic-reprogramming/): Cell (with Nature 2020) (2023) | Tier 3: Preclinical / Mechanistic | DOI: 10.1016/j.cell.2022.12.027 | PMID: 36638792
+- [Rapamycin & mTOR Inhibition](https://www.levlhealth.com/research/rapamycin-mtor/): Nature (2009) | Tier 2: Mammalian Lifespan | DOI: 10.1038/nature08221 | PMID: 19587680
+- [Urolithin A & Mitophagy](https://www.levlhealth.com/research/urolithin-a-mitophagy/): Nature Medicine (2016) | Tier 1: Human RCT / Biobank | DOI: 10.1038/nm.4132 | PMID: 27400265
+- [NAD+ & Nuclear-Mitochondrial Sync](https://www.levlhealth.com/research/nad-communication/): Cell (2013) | Tier 3: Preclinical / Mechanistic | DOI: 10.1016/j.cell.2013.11.037 | PMID: 24360282
+- [Dasatinib + Quercetin Senolytics](https://www.levlhealth.com/research/dq-senolytics/): Nature Medicine (2018) | Tier 2: Mammalian Lifespan | DOI: 10.1038/s41591-018-0092-9 | PMID: 29988130
+- [Metformin & Metabolic Hormesis](https://www.levlhealth.com/research/metformin-tame/): Nature Communications (2013) | Tier 2: Mammalian Lifespan | DOI: 10.1038/ncomms3192 | PMID: 23900241

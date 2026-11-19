@@ -1,6 +1,7 @@
 import { Header } from './components/Header';
 import { StudyScorecard } from './components/StudyScorecard';
 import { ConclusionsSection } from './components/ConclusionsSection';
+import { LimitationsDisclosure } from './components/LimitationsDisclosure';
 import data from './data/senolyticsData.json';
 import { ShieldCheck, Target, Activity, CheckCircle, Skull, Zap, Play, Pause, FlaskConical, ArrowRight } from 'lucide-react';
 import { Footer } from './components/Footer';
@@ -225,6 +226,15 @@ export const SenolyticsWebpage = () => {
           ))}
         </div>
       </section>
+
+      {/* Critical Appraisal & Limitations */}
+      <div className="relative z-10 max-w-7xl mx-auto px-6 py-12 border-t border-white/10">
+        <LimitationsDisclosure
+          paperTitle="Xu et al. (2018)"
+          limitations={data.limitations}
+          accentColor="slate"
+        />
+      </div>
 
       {/* 7. Standardized Conclusions & Cross-Navigation */}
       <ConclusionsSection

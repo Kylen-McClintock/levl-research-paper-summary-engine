@@ -1,0 +1,147 @@
+{
+  "titleBlock": {
+    "headline": "Universal Transcriptomic Hallmarks of Mammalian Ageing & Mortality Across 11,165 Samples and 20 NIA ITP Interventions",
+    "authors": "Tyshkovskiy, A., Kholdina, D., Davitadze, M., Molière, A., Moldakozhayev, A., Tongu, Y., Kasahara, T., Glubokov, D., Eames, A., Kats, L.M., Vladimirova, A., Ying, K., Liu, H., Zhang, B., Khasanova, U., Moqri, M., Van Raamsdonk, J.M., Harrison, D.E., Strong, R., Abe, T., Dmitriev, S.E. & Gladyshev, V.N.",
+    "journal": "Nature",
+    "year": "2026",
+    "doi": "10.1038/s41586-026-10542-3",
+    "pmid": "42203874",
+    "pmcid": "PMC13233323",
+    "summary": "Integrating 11,165 bulk and single-cell transcriptomes across 4 mammalian species (mouse, rat, macaque, human) and >25 tissues—including newly sequenced livers from UM-HET3 mice across 20 NIA Interventions Testing Program (ITP) regimens—Tyshkovskiy, Gladyshev et al. construct interpretable multi-species transcriptomic clocks of chronological age (r = 0.952) and Gompertz-expected mortality (r ≥ 0.91). Decomposed into 23 rodent and 14 universal pathway modules, the mortality clocks prospectively predict human time-to-death in the Framingham Heart Study (n = 3,698) on par with 2nd-generation DNA methylation clocks, pinpoint CDKN1A, LGALS3, and GPNMB as conserved plasma mortality biomarkers in >50,000 UK Biobank participants, and resolve subsystem-specific effects of caloric restriction, Klotho deficiency, chronic disease, parabiosis, and embryonic 'ground zero' rejuvenation."
+  },
+  "studyOverview": [
+    {
+      "title": "The Question",
+      "content": "DNA methylation clocks accurately track age, yet CpG sites are mechanistically opaque and poorly suited for single-cell or cross-species intervention screening. Can gene expression profiles across mammals define universal, mechanistically interpretable biomarkers of expected mortality—and resolve which cellular subsystems each chronic disease or longevity intervention actually modulates?"
+    },
+    {
+      "title": "What They Did",
+      "content": "Generated liver RNA-seq from 182 genetically heterogeneous UM-HET3 mice across 20 NIA ITP interventions (e.g., rapamycin, canagliflozin, 17-α-estradiol, acarbose+rapamycin, captopril, NR, mitoQ), integrated 11,165 transcriptomes across 4 mammals (3,876 mouse, 663 rat, 2,623 macaque, 4,003 human) + 79 rodent interventions via Gompertz expected hazard fits, applied WGCNA to build 23 rodent & 14 multi-species module clocks, validated prospective human mortality in Framingham Heart Study (n = 3,698 RNA-seq / n = 1,790 DNAm) and UK Biobank plasma proteomics (n > 50,000), and mapped single-cell Tabula Muris Senis, Klotho-KO, parabiosis, and embryogenesis."
+    },
+    {
+      "title": "What They Found",
+      "content": "Relative multi-species clocks matched pan-mammalian DNA methylation accuracy (r = 0.952 vs. 0.953) and generalized to unseen species (LOSO r = 0.66–0.84) and 94–98% of single cell types. Unlike chronological clocks, Gompertz mortality clocks distinguished both lifespan-shortening (n = 18) and lifespan-extending (n = 25) interventions (Padj < 3×10⁻⁶), matched DunedinPACE/PhenoAge/YingDamAge for human FHS time-to-death, identified CDKN1A, LGALS3, and GPNMB as cross-species mortality proteins in >50,000 UKB adults, and exposed orthogonal module aging (chronic disease/LPS → inflammation/IFN; CR & Klotho-KO → mitochondria/PPAR/mTOR)."
+    }
+  ],
+  "scaleMetrics": [
+    { "label": "Total Integrated Mammalian Transcriptomes", "value": "11,165", "pct": 100, "detail": "Mouse (3,876) • Rat (663) • Crab-eating Macaque (2,623, >30 tissues) • Human (4,003: blood, brain, muscle, skin)" },
+    { "label": "Universal Chronological Clock Accuracy (LOFO)", "value": "r = 0.952", "pct": 95.2, "detail": "Matches pan-mammalian DNAm clock (r = 0.953); within-species r ≥ 0.94; unseen-species LOSO r = 0.66–0.84." },
+    { "label": "Universal Expected Mortality Clock (LOFO)", "value": "r ≥ 0.91", "pct": 91.0, "detail": "Trained on Gompertz log hazard; rodent relative mortality clock achieves median r = 0.94–0.95 (LODO r = 0.81–0.85)." },
+    { "label": "Single-Cell Metacell Coverage (Tabula Muris Senis)", "value": "98% / 94%", "pct": 96.0, "detail": "48/49 cell types age significantly on chronological clock & 46/49 on mortality clock (~100 cells/metacell → r = 0.90)." },
+    { "label": "UK Biobank Plasma Proteomics Validation", "value": "n > 50,000", "pct": 98.0, "detail": "GPNMB (n = 50,117), CDKN1A (n = 51,276), and LGALS3 (n = 51,647) predict mortality, CVD, cirrhosis, CKD, T2D & depression." }
+  ],
+  "moduleExplorerTabs": [
+    {
+      "id": "itp-mortality",
+      "label": "20 ITP Regimens & Mortality Clocks",
+      "badge": "Padj < 3×10⁻⁶",
+      "sublabel": "Why Mortality Clocks Beat Chronological Clocks",
+      "headline": "Chronological Clocks Miss Longevity Drugs; Gompertz Mortality Clocks Catch Both Directions",
+      "summary": "Sequencing 182 UM-HET3 livers across 20 NIA ITP interventions (rapamycin, canagliflozin, captopril, 17-α-estradiol, rapamycin+acarbose, NR, mitoQ, etc.) plus 79 aggregated rodent interventions revealed a fundamental biomarker principle.",
+      "highlights": [
+        { "title": "Chronological vs. Mortality Divergence", "detail": "Pure chronological clocks detected lifespan-shortening stress (progeria, HFD) but failed to robustly detect lifespan-extending therapies. Gompertz mortality clocks separated BOTH lifespan-shortening (n = 18) and lifespan-extending (n = 25) interventions (Padj < 3×10⁻⁶)—even outperforming dedicated maximum-lifespan clocks." },
+        { "title": "Sex-Concordant Core Longevity Pathways", "detail": "Despite sex-dimorphic drug survival (e.g., 17-α-estradiol, canagliflozin), transcriptomic mortality signatures were highly concordant between males and females: pro-longevity upregulation of Gpx1, Fmo3, Nmrk1, OxPhos, and xenobiotic/fatty-acid metabolism vs. pro-mortality interferon, interleukin, p53, and complement/coagulation activation." },
+        { "title": "Relative Within-Dataset Centering", "detail": "Centering each sample against matched controls within dataset/tissue boosted rodent accuracy to median R² = 0.92 (r = 0.96) and slashed batch effects across unseen datasets (LODO r = 0.85, MAE 4 months; unseen tissue LOTO median r = 0.863–0.878)." }
+      ]
+    },
+    {
+      "id": "modular-aging",
+      "label": "Modular Subsystem Clocks",
+      "badge": "23 Rodent • 14 Universal",
+      "sublabel": "Pathway-Specific Perturbation Maps",
+      "headline": "Different Diseases and Interventions Age or Rejuvenate Orthogonal Cellular Modules",
+      "summary": "WGCNA network decomposition distilled aging into 28 rodent and 15 multi-species co-regulated gene modules, yielding 23 rodent and 14 universal module-specific clocks (all module genes combined: r = 0.88–0.90).",
+      "highlights": [
+        { "title": "Chronic Diseases & LPS Target Immune Modules", "detail": "Across 9 rodent disease models (Alzheimer's 5xFAD, CKD, diabetic nephropathy, ischemic stroke, NASH) and brain LPS injection, composite tAge accelerated—driven predominantly by interferon and inflammatory/innate immunity module clocks." },
+        { "title": "Caloric Restriction & Klotho-KO Target Metabolic Modules", "detail": "CR decelerated liver mortality tAge primarily in haem/ROS, lipid/PPAR, and cholesterol/mTOR modules. Conversely, progeroid Klotho-KO mice accelerated kidney/muscle tAge via mitochondrial respiration, OxPhos/TCA, mTOR, and NRF2/proteasome collapse—while inflammatory modules actually went DOWN." },
+        { "title": "Cancer's Paradoxical Dual Signature (HCC)", "detail": "Hepatocellular carcinoma (HCC) livers scored YOUNGER on composite tAge due to youthful cell-cycle, dedifferentiation, and ECM/EMT modules (Col1a1/3a1, Cdk1), while simultaneously scoring OLDER on inflammation and amino-acid/xenobiotic metabolism modules." }
+      ]
+    },
+    {
+      "id": "human-validation",
+      "label": "Human FHS & UKB Validation",
+      "badge": "n = 3,698 FHS • >50k UKB",
+      "sublabel": "Prospective Time-to-Death & DNAm Link",
+      "headline": "Transcriptomic Mortality Clocks Match 2nd-Generation Epigenetic Clocks in Human Blood",
+      "summary": "Tested prospectively in the Framingham Heart Study (n = 3,698 RNA-seq; n = 1,790 DNAm; n = 996 matched) and UK Biobank plasma proteomics (>50,000 adults), plus diseased human organ tissues (Crohn's, UC, CKD, heart failure, AD).",
+      "highlights": [
+        { "title": "Matches DunedinPACE, YingDamAge & PhenoAge", "detail": "Adjusted for age and sex in FHS, universal composite, multi-module, chromatin-modification, inflammation, and OxPhos/haem mortality clocks significantly predicted time-to-death—performing comparably to DunedinPACE, YingDamAge, and PhenoAge while outperforming published chronological RNA clocks (Peters, RNAAgeCalc)." },
+        { "title": "Chromatin Module Bridges RNA & DNA Methylation", "detail": "Age- and sex-adjusted acceleration correlated across transcriptomic and DNAm clocks—strongest for the chromatin-modification transcriptomic module clock, revealing a direct mechanistic link between transcriptional regulation and epigenetic methylation clocks." },
+        { "title": "CDKN1A, LGALS3 & GPNMB Validated at Protein Level", "detail": "In >50,000 UK Biobank participants, plasma GPNMB, CDKN1A (p21), and LGALS3 (galectin-3) significantly predicted all-cause mortality plus cardiac arrest, heart failure, cirrhosis, diabetes, kidney failure, atherosclerosis, depression, obesity, and hypertension (with LGALS3 and S100A6 predicting FHS CVD/CHF/stroke)." }
+      ]
+    },
+    {
+      "id": "rejuvenation-reset",
+      "label": "Single-Cell, HPB & Ground Zero",
+      "badge": "Rejuvenation & E10 Reset",
+      "sublabel": "In Vitro Stress, iPSCs, Parabiosis & Embryogenesis",
+      "headline": "Transcriptomic Clocks Capture Dynamic Damage & Embryonic Reset Missed by DNAm",
+      "summary": "Unlike human DNAm clocks (which fail to shift after 20 Gy γ-irradiation or hTERT immortalization), transcriptomic clocks dynamically track acute cellular stress and systemic rejuvenation.",
+      "highlights": [
+        { "title": "Acute Damage vs. hTERT & iPSC Reprogramming", "detail": "Primary fibroblast culturing, oligomycin, 2-DG (targeting metabolic modules), and 20 Gy γ-irradiation (mouse & naked mole rat) rapidly elevated tAge; hTERT immortalization abolished culture tAge rise, and OSKM iPSC reprogramming reset tAge—led by the ECM/EMT module." },
+        { "title": "Persistent Rejuvenation After Heterochronic Parabiosis", "detail": "Old (20 mo) mice paired with young (3 mo) partners showed significant liver mortality tAge reduction immediately and 2 months post-detachment (driven by Nrep upregulation and Cdkn1a/Vcam1 downregulation; r = 0.50 overlap with CR)." },
+        { "title": "Embryonic Transcriptomic 'Ground Zero' at ~E10", "detail": "Mouse embryogenesis exhibited a U-shaped tAge trajectory plunging to a rejuvenation minimum around E10 (95% CI E8.5–E15), confirmed across all 3 intraembryonic germ layers (E6.5–E8.5 optimal-transport scRNA-seq)—while extraembryonic endoderm showed a marginal increase (Padj = 0.06–0.1)." }
+      ]
+    }
+  ],
+  "biomarkerTable": [
+    { "gene": "CDKN1A (p21)", "direction": "↑ Pro-Mortality", "biology": "p53 cell-cycle arrest & senescence effector", "validation": "Top shared marker across 4 species, 49 cell types, Klotho-KO, chronic diseases, parabiosis/embryo reset & UKB plasma mortality (n = 51,276)." },
+    { "gene": "LGALS3 (Galectin-3)", "direction": "↑ Pro-Mortality", "biology": "Macrophage activation, fibrosis & chronic inflammation", "validation": "Conserved across cell types, chronic diseases, CR/HPB/E10 rejuvenation, FHS blood mortality/CVD/CHF & UKB plasma multimorbidity (n = 51,647)." },
+    { "gene": "GPNMB", "direction": "↑ Pro-Mortality", "biology": "Senescence- and inflammation-associated glycoprotein", "validation": "Top positive elastic-net mortality clock weight across rodents & primates; validated in UKB plasma mortality & multi-organ disease (n = 50,117)." },
+    { "gene": "CST7 & EDA2R", "direction": "↑ Pro-Mortality", "biology": "Lysosomal cathepsin inhibitor (neurodegeneration) & TNF-family inflammation receptor", "validation": "Among top conserved positive clock weights across rodents, macaques, humans, and in vitro damage models." },
+    { "gene": "GPX1", "direction": "↓ Anti-Mortality", "biology": "Glutathione peroxidase 1 (oxidative stress defense)", "validation": "Top ITP gene positively associated with maximum lifespan and negatively associated with chronological age and expected mortality." },
+    { "gene": "NREP, COL1A1 & COL3A1", "direction": "↓ Anti-Mortality", "biology": "Regeneration, differentiation & ECM/wound healing", "validation": "Top negative mortality weights across mammals; Nrep was the #1 driver of heterochronic parabiosis rejuvenation in old livers." },
+    { "gene": "FMO3 & NMRK1", "direction": "↓ Anti-Mortality", "biology": "mTOR/inflammation restraint & NAD+ salvage biosynthesis", "validation": "Top pro-longevity genes positively associated with age-adjusted maximum lifespan across the 4,539-sample rodent meta-dataset." }
+  ],
+  "keyFindings": [
+    {
+      "title": "Universal 4-Species Clock Matches Pan-Mammalian DNAm Accuracy (r = 0.952)",
+      "desc": "Trained on 11,165 transcriptomes across mice, rats, macaques, and humans, relative clocks generalize to unseen tissues (LOTO r = 0.87), unseen datasets (LODO r = 0.85), unseen species (LOSO r = 0.66–0.84), and 94–98% of single cell types."
+    },
+    {
+      "title": "Mortality Clocks Discriminate Both Pro- and Anti-Longevity ITP Drugs",
+      "desc": "Unlike chronological clocks that miss longevity interventions, Gompertz expected-mortality clocks separated lifespan-extending (n = 25) and lifespan-shortening (n = 18) models at Padj < 3×10⁻⁶."
+    },
+    {
+      "title": "23 Rodent & 14 Universal Module Clocks Decompose Aging by Pathway",
+      "desc": "Chronic diseases and LPS accelerate inflammatory/interferon modules, whereas CR and Klotho-KO modulate mitochondrial/PPAR/mTOR/NRF2 modules—proving composite clocks can mask opposing subsystem shifts (as in HCC tumors)."
+    },
+    {
+      "title": "Prospective Human Mortality Validation & Open-Source TACO Tool",
+      "desc": "Matched 2nd-generation DNAm clocks (DunedinPACE, PhenoAge, YingDamAge) in Framingham Heart Study blood (n = 3,698), validated plasma CDKN1A/LGALS3/GPNMB in >50,000 UKB adults, and released the free TACO web app & tAge R package."
+    }
+  ],
+  "limitations": [
+    {
+      "title": "Relative Clocks Require Internally Matched Reference Control Groups",
+      "detail": "To eliminate cross-platform RNA-seq/microarray batch effects, the highest-accuracy relative clocks center each sample against matched controls within the same dataset and tissue—meaning absolute single-patient clinical scoring requires standardized reference panels or paired baseline sampling."
+    },
+    {
+      "title": "Human Meta-Dataset Spanned 4 Tissues & Prospective Mortality Used Blood Only",
+      "detail": "While rodent (26 tissues) and macaque (>30 tissues) atlases were broad, human training data covered 4 tissues (blood, brain, skeletal muscle, skin) and prospective Framingham Heart Study time-to-death validation relied exclusively on whole-blood RNA-seq."
+    },
+    {
+      "title": "Small Per-Intervention ITP Replicates & No A Priori Power Calculations",
+      "detail": "Newly sequenced UM-HET3 ITP liver profiles used n = 3 animals per sex per intervention (n = 7 for canagliflozin; 21 PCA outliers removed from 182 samples), and Klotho-KO snRNA-seq profiled 1 control vs. 1 knockout mouse per organ—relying on meta-analytic pooling for power."
+    },
+    {
+      "title": "Gompertz Hazard Labels Are Population-Level Estimates, Not Individual Lifespans",
+      "detail": "Because animals are euthanized to harvest organ RNA, training mortality targets were inferred from cohort-level Gompertz survival fits rather than observed individual survival times (with prospective individual-level mortality validated in human FHS and UKB)."
+    }
+  ],
+  "conclusions": [
+    {
+      "title": "Aging Has a Conserved, Modular Transcriptomic Architecture Across Mammals",
+      "content": "Upward drift in innate immunity, interferon, p53/senescence (CDKN1A, LGALS3, GPNMB) and downward drift in OxPhos, mitochondrial translation, and regenerative ECM (NREP, COL1A1) form a universal mammalian mortality axis conserved down to single cells."
+    },
+    {
+      "title": "Subsystem Module Clocks Are Essential for Precision Geroprotection",
+      "content": "Because caloric restriction, Klotho deficiency, chronic disease, and tumors push immune, metabolic, chromatin, and ECM modules in distinct—even opposite—directions, tracking pathway-resolved clocks prevents blind spots of single-number age scores."
+    },
+    {
+      "title": "Transcriptomics & DNA Methylation Are Complementary, Not Redundant",
+      "content": "While chromatin-modification gene expression closely mirrors epigenetic clock acceleration in human blood, transcriptomic clocks capture dynamic functional stress (γ-irradiation, metabolic toxins, hTERT, acute parabiosis) that static DNAm marks miss."
+    }
+  ],
+  "protocolImplications": "Translational context: Tyshkovskiy et al. release open-source tools (TACO web app & tAge R package) alongside three clinically measurable plasma proteins—CDKN1A (p21), LGALS3 (Galectin-3, already an FDA-cleared clinical biomarker for heart failure/fibrosis risk), and GPNMB—that prospectively track human mortality and multimorbidity across >50,000 UK Biobank adults. Combining inflammatory/fibrotic blood tracking (Galectin-3, hs-CRP) with metabolic/mitochondrial function and epigenetic clocks (DunedinPACE) mirrors the paper's modular aging framework."
+}

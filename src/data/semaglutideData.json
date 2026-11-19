@@ -1,0 +1,154 @@
+{
+  "titleBlock": {
+    "headline": "Late-life semaglutide treatment slows ageing and extends lifespan in female mice",
+    "authors": "Feng, Y., Barthez, M., Wang, Y., Chen, Y., Qiu, H., Wang, C.-L., Heydari, K., Delcroix, M., Rasmussen, L.J., Bohr, V.A. & Chen, D.",
+    "journal": "Nature",
+    "year": 2026,
+    "doi": "10.1038/s41586-026-10940-7",
+    "pmid": "42686906",
+    "pmcid": "PMC13558073",
+    "summary": "Initiating daily subcutaneous semaglutide (10 nmol/kg) at 20 months of age in female C57BL/6 mice extended median lifespan by +12.4% (742 to 834 days, log-rank p = 5.7×10⁻⁶), attenuated stem cell, inflammatory, senescent, mitochondrial, and proteostatic hallmarks of aging, upregulated NAD+/sirtuins and FOXO-regulated Oser1, and surpassed matched 24% caloric restriction in exploratory drive, spatial memory, and glucose tolerance."
+  },
+  "studyOverview": [
+    {
+      "title": "The Question",
+      "content": "GLP-1 receptor agonists show broad cardioprotective, renoprotective, and neuroprotective benefits in humans beyond glycemic and weight control. Can late-life pharmacological GLP-1R activation act as a true geroprotector that slows mammalian aging and extends lifespan—and how do its effects compare directly against matched caloric restriction?"
+    },
+    {
+      "title": "What They Did",
+      "content": "Researchers treated 20-month-old female C57BL/6 mice (NIA aged colony) with daily subcutaneous semaglutide (10 nmol/kg) or saline vehicle across three cohorts: a lifelong survival cohort (n = 40 semaglutide, n = 39 vehicle), a 3-month multi-organ mechanistic cohort (physiology, HSC/NSC flow cytometry & immunostaining, liver RNA-seq, NAD+/sirtuins/IGF-1), and a 5-month longitudinal direct comparison against matched 24% caloric restriction (n = 10/group)."
+    },
+    {
+      "title": "What They Found",
+      "content": "Late-life semaglutide reduced food intake by 24% via gradual appetite suppression, lowered fat mass percentage while preserving relative lean mass, and extended median lifespan from 742 to 834 days (+92 days, +12.4%, p = 5.7×10⁻⁶). It rejuvenated aged HSCs and hippocampal neurogenesis, restored liver/muscle NAD+ and sirtuins, induced Oser1, and outperformed matched 24% CR by improving spatial memory, open-field exploratory drive, and glucose tolerance above baseline."
+    }
+  ],
+  "lifespanComparison": [
+    {
+      "group": "Saline Vehicle Control",
+      "medianDays": 742,
+      "n": 39,
+      "deltaDays": 0,
+      "deltaPct": "Baseline",
+      "remainingFrom20MoDays": 134,
+      "note": "Control median lifespan (742 days) fell squarely within published historical ranges for aged female C57BL/6 mice."
+    },
+    {
+      "group": "Late-Life Semaglutide (10 nmol/kg/day s.c.)",
+      "medianDays": 834,
+      "n": 40,
+      "deltaDays": 92,
+      "deltaPct": "+12.4% Overall Median (p = 5.7×10⁻⁶)",
+      "remainingFrom20MoDays": 226,
+      "note": "Initiated at 20 months (~608 days); delayed age at death across multiple non-tumor deterioration endpoints without altering endpoint category proportions."
+    }
+  ],
+  "headToHeadArms": [
+    {
+      "id": "semaglutide",
+      "label": "Late-Life Semaglutide",
+      "badge": "10 nmol/kg/day s.c.",
+      "sublabel": "Appetite suppression (-24% intake)",
+      "feedingPattern": "Gradual food consumption across the 24-hour cycle driven by central GLP-1R appetite suppression—no hunger-driven anticipatory foraging spikes or daytime metabolic depression.",
+      "bodyComposition": "Predominant white adipose tissue (vWAT) fat loss with reduced % fat mass and increased % lean mass; ANCOVA body-weight-adjusted O₂ consumption, CO₂ output, RER, and energy expenditure remained intact.",
+      "physicalFunction": "Preserved baseline function and prevented age-related decline in rotarod latency, inverted-screen hang time (both significant after body-weight ANCOVA), and treadmill exhaustion distance/time.",
+      "cognitionAndMetabolism": "Improved ABOVE baseline and beat matched 24% CR in Barnes maze spatial memory, open-field center exploratory duration, and i.p. glucose tolerance (with elevated liver & vWAT p-AKT insulin signaling).",
+      "hallmarksSummary": "Lowered myeloid-biased CD150high HSCs, boosted dentate gyrus BrdU+/DCX+ neurogenesis, lowered liver/muscle cytokines, CD68+IL-6+ & CD11b+CCR2high macrophages, p16/p21, SA-β-gal, γ-H2AX, UPRmt/UPRER, raised NAD+/NADH, Sirt1–7, Oser1, and lowered plasma IGF-1."
+    },
+    {
+      "id": "matched_cr",
+      "label": "Matched 24% Caloric Restriction",
+      "badge": "24% Restricted Chow",
+      "sublabel": "Hunger-driven gorging + fasting",
+      "feedingPattern": "Mice rapidly consumed their daily food allotment upon delivery and entered a prolonged fasting window, producing sharp late-light-cycle anticipatory foraging activity and wide respiratory exchange ratio (RER) swings.",
+      "bodyComposition": "Achieved comparable total body weight loss and fat percentage reduction to semaglutide over the 5-month longitudinal study, accompanied by lower daytime weight-adjusted CO₂ production and downward trends in daytime energy expenditure.",
+      "physicalFunction": "Produced trajectories comparable to semaglutide in preserving total locomotor activity (open-field & elevated plus maze), rotarod coordination, inverted screen hang time, and treadmill endurance relative to aging controls.",
+      "cognitionAndMetabolism": "Generally maintained exploratory drive, Barnes maze spatial memory, and glucose tolerance near baseline levels—attenuating decline, whereas semaglutide pushed all three domains significantly above baseline.",
+      "hallmarksSummary": "Liver RNA-seq comparison showed strong shared overlap with semaglutide: both suppressed age-upregulated inflammatory and lipid metabolism genes while inducing adaptive immunity, insulin-response, and proteostasis pathways."
+    },
+    {
+      "id": "vehicle_ctrl",
+      "label": "Saline Vehicle Control",
+      "badge": "Ad Libitum Chow",
+      "sublabel": "Progressive physiological decay",
+      "feedingPattern": "Ad libitum access to standard LabDiet 5053 chow with normal body weight maintenance after 20 months of age.",
+      "bodyComposition": "Maintained higher adiposity percentage and lower relative lean percentage compared with both semaglutide and matched 24% CR cohorts.",
+      "physicalFunction": "Exhibited steady longitudinal declines over 2–4 months in open-field and elevated plus maze locomotion, rotarod coordination, inverted screen muscle grip/endurance, and treadmill exhaustion time.",
+      "cognitionAndMetabolism": "Progressive decline in Barnes maze spatial memory retention, exploratory drive, and glucose clearance (higher GTT AUC), culminating in a 742-day median lifespan.",
+      "hallmarksSummary": "Displayed classical late-life aging signatures: expanded myeloid-biased HSC pools with smaller CFU colonies, diminished hippocampal neurogenesis, elevated p16/p21/SA-β-gal, γ-H2AX, ER/mitochondrial stress, and declining NAD+/sirtuins."
+    }
+  ],
+  "molecularPathways": [
+    {
+      "axis": "Stem Cell Rejuvenation (HSC & NSC)",
+      "direction": "Rejuvenated",
+      "details": "Reduced phenotypically expanded LSK & CD150+CD48− HSC numbers while maintaining bone marrow cellularity (larger CFU colony size) and reversing myeloid bias (lower CD150high HSCs & myeloid PBMCs); increased hippocampal dentate gyrus BrdU+ proliferating cells and DCX+ newborn neurons."
+    },
+    {
+      "axis": "Inflammaging & Cellular Senescence",
+      "direction": "Suppressed",
+      "details": "Lowered liver & muscle inflammatory cytokines, CD68+IL-6+ cells, and pro-inflammatory CCR2highCD11b+ macrophages; reduced p16/p21 mRNA (liver, vWAT, spleen) and SA-β-gal staining (kidney & spleen)."
+    },
+    {
+      "axis": "Genomic Stability, Mitochondria & Proteostasis",
+      "direction": "Restored",
+      "details": "Reduced γ-H2AX DNA damage foci (liver, spleen), upregulated muscle mitochondrial & vWAT oxidative-stress genes, raised muscle ATP, lowered HSC MitoSOX ROS, and suppressed UPRmt (HSP60/chaperones) and liver UPRER (p-eIF2α, GRP78)."
+    },
+    {
+      "axis": "Conserved Longevity Regulators",
+      "direction": "Activated",
+      "details": "Elevated liver & muscle NAD+ and NAD+/NADH ratios, upregulated Sirt1–7 (including dentate gyrus SIRT7), reduced plasma IGF-1, activated FOXO/SIRT1 transcriptional networks, and induced FOXO target gene Oser1."
+    }
+  ],
+  "keyFindings": [
+    {
+      "title": "Late-Life Survival Extension (+12.4% Overall Median)",
+      "desc": "Starting daily subcutaneous semaglutide (10 nmol/kg) at 20 months of age—equivalent to ~60+ human years—extended median lifespan in female C57BL/6 mice from 742 to 834 days (+92 days, log-rank p = 5.7×10⁻⁶), delaying death across non-tumor age-related deterioration categories."
+    },
+    {
+      "title": "Beyond Caloric Restriction in Cognition & Glucose Control",
+      "desc": "In a direct 5-month longitudinal head-to-head trial against matched 24% caloric restriction (n = 10/group), semaglutide matched CR on body composition and motor preservation while surpassing CR—improving above baseline—in Barnes maze spatial memory, open-field exploratory drive, and glucose tolerance."
+    },
+    {
+      "title": "Distinct Feeding Physiology Without Metabolic Slowdown",
+      "desc": "Unlike CR mice—which binged their daily ration, fasted, showed anticipatory light-cycle foraging, and lowered daytime CO₂ output—semaglutide mice reduced intake by 24% evenly across the day via appetite suppression while maintaining body-weight-adjusted energy expenditure."
+    },
+    {
+      "title": "Systemic Multi-Hallmark & NAD+/Sirtuin/Oser1 Reprogramming",
+      "desc": "Three months of late-life semaglutide simultaneously attenuated 6+ hallmarks of aging (HSC myeloid skewing, NSC loss, inflammaging, p16/p21/SA-β-gal senescence, γ-H2AX damage, and UPRmt/ER stress) while raising NAD+/NADH, inducing Sirt1–7 and FOXO-regulated Oser1, and lowering plasma IGF-1."
+    }
+  ],
+  "limitations": [
+    {
+      "title": "Single Sex & Inbred Strain (Female C57BL/6 Only)",
+      "detail": "The authors explicitly tested only female C57BL/6 mice (starting at 20 months) to avoid confounding cage-mate aggression and wounding common in group-housed aged males. Independent replication in male mice and genetically heterogeneous UM-HET3 mice (such as via the NIA ITP) is required to determine whether GLP-1R lifespan extension is sex- or strain-dependent."
+    },
+    {
+      "title": "Daily Subcutaneous Rodent Dosing vs. Weekly Human Pharmacokinetics",
+      "detail": "Mice received daily subcutaneous 10 nmol/kg injections producing a sustained ~24% calorie reduction on normal chow. Human semaglutide regimens use weekly dosing in metabolically heterogeneous populations, where GI tolerability, lean-mass preservation in frail older adults, and long-term adherence require dedicated clinical study."
+    },
+    {
+      "title": "Preclinical Mouse Lifespan vs. Human Longevity Endpoints",
+      "detail": "While large human clinical trials such as SELECT (Lincoff et al., NEJM 2023; N = 17,604 non-diabetic adults with CVD and overweight/obesity) demonstrated a 20% reduction in major adverse cardiovascular events and a 19% reduction in all-cause mortality, no prospective clinical trial has yet tested whether GLP-1R agonists slow biological aging or extend lifespan in healthy, normal-weight older adults."
+    },
+    {
+      "title": "Weight-Dependent vs. Direct GLP-1R Mechanisms Not Fully Decoupled",
+      "detail": "Although semaglutide outperformed matched 24% CR on exploratory drive, spatial memory, and glucose tolerance—proving benefits beyond calorie math alone—the study did not include pair-fed weight-clamped or tissue-specific Glp1r knockout cohorts to dissect central brain versus peripheral organ receptor signaling."
+    }
+  ],
+  "conclusions": [
+    {
+      "title": "First Direct Mammalian Lifespan Proof for a GLP-1R Agonist",
+      "content": "Late-life semaglutide initiated at 20 months extended female C57BL/6 median lifespan by +12.4% (742 to 834 days, p = 5.7×10⁻⁶), establishing pharmacological GLP-1R activation as a bona fide late-life geroprotective intervention in mammals."
+    },
+    {
+      "title": "Caloric Restriction Mimetic—Plus Reversal Above Baseline",
+      "content": "Semaglutide phenocopied CR's transcriptomic and nutrient-sensing signature (elevated NAD+/sirtuins, lower IGF-1, Oser1 induction) while surpassing matched 24% CR in improving spatial memory, exploratory drive, and glucose tolerance above baseline."
+    },
+    {
+      "title": "Translational Bridge to Human Cardiometabolic & Brain Aging",
+      "content": "Together with human trials showing broad cardiovascular, renal, and mortality reductions (e.g., SELECT), these findings provide a mechanistic geroscience framework for GLP-1 medicines—while underscoring the need for trials in non-obese older adults monitoring muscle mass and frailty."
+    }
+  ],
+  "protocolImplications": "Late-life GLP-1R activation engages conserved longevity pathways (NAD+/sirtuins, FOXO/Oser1, IGF-1 restraint, and reduced inflammaging) while outperforming matched calorie restriction on cognitive and glycemic trajectories in aged female mice. Clinically, GLP-1 medicines remain prescription therapies for type 2 diabetes, obesity, and cardiovascular risk reduction (supported by SELECT, N = 17,604); in older adults, any GLP-1 protocol must prioritize resistance training and adequate dietary protein intake to safeguard lean skeletal muscle mass and bone density."
+}

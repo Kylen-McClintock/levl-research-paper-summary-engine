@@ -69,8 +69,8 @@
     {
       "tier": "Ad Libitum Control",
       "achievedCR": "~0% CR (n = 69)",
-      "d12Mo": 0.0,
-      "d24Mo": 0.0,
+      "d12Mo": 0,
+      "d24Mo": 0,
       "paceReduction": "0% (Reference)",
       "mortalityEquivalent": "Baseline Risk",
       "note": "Participants maintained habitual caloric intake over 24 months."
@@ -106,7 +106,7 @@
       "tier": "20% CR Effect-of-Treatment-on-Treated (TOT)",
       "achievedCR": "20% DLW CR (Instrumental Variables)",
       "d12Mo": -0.43,
-      "d24Mo": -0.40,
+      "d24Mo": -0.4,
       "paceReduction": "d = -0.43 (12 mo) / -0.40 (24 mo)",
       "mortalityEquivalent": "Largest TOT Effect (p < 0.005)",
       "note": "Instrumental variable TOT estimate of the biological effect of achieving a full 20% caloric restriction (p < 0.005)."
@@ -144,5 +144,19 @@
       "content": "Following CALERIE (2023) and DO-HEALTH (2025), DunedinPACE has emerged as the premier responsive epigenetic biomarker for 12-to-36-month human clinical longevity trials."
     }
   ],
-  "protocolImplications": "Translational takeaway: In non-obese adults (BMI 22–27.9 kg/m²), a sustainable 10–15% reduction in caloric intake—paired with adequate micronutrient density and resistance exercise to protect lean mass and bone mineral density—slows the DunedinPACE rate of aging within 12 months. When evaluating short-term (6–24 month) longevity protocols, clinicians and individuals should track dynamic rate biomarkers (DunedinPACE, fasting insulin, hs-CRP, T3, leptin) alongside cumulative multi-year clocks."
+  "protocolImplications": "Translational takeaway: In non-obese adults (BMI 22–27.9 kg/m²), a sustainable 10–15% reduction in caloric intake—paired with adequate micronutrient density and resistance exercise to protect lean mass and bone mineral density—slows the DunedinPACE rate of aging within 12 months. When evaluating short-term (6–24 month) longevity protocols, clinicians and individuals should track dynamic rate biomarkers (DunedinPACE, fasting insulin, hs-CRP, T3, leptin) alongside cumulative multi-year clocks.",
+  "limitations": [
+    {
+      "title": "Actual Achieved Caloric Restriction (~12%) Fell Below 25% Target",
+      "detail": "Despite intensive behavioral coaching to achieve 25% CR over 24 months, doubly labeled water confirmed participants averaged ~11.9% sustained caloric restriction—highlighting real-world adherence barriers to long-term CR even in highly motivated healthy volunteers."
+    },
+    {
+      "title": "Divergence Between Dynamic Speedometer (DunedinPACE) and Static Clocks",
+      "detail": "CR slowed DunedinPACE by 2–3% (d = -0.25 to -0.29), but showed no statistically significant reduction on 2nd-generation cumulative mortality clocks (PC-PhenoAge or PC-GrimAge) over 24 months, leaving open whether a 2-year intervention translates to true long-term mortality reduction."
+    },
+    {
+      "title": "Lean Mass, Bone Mineral Density & Non-Obese Young Selection",
+      "detail": "CALERIE™ enrolled healthy, non-obese adults aged 21–50 (BMI 22.0–27.9 kg/m²). Alongside cardiometabolic benefits, sustained CR caused measurable reductions in lean muscle mass and trabecular bone mineral density at the hip/spine—raising caution against unbuffered CR in older adults (>65 yr) at risk of sarcopenia or osteopenia."
+    }
+  ]
 }

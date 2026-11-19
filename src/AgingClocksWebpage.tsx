@@ -20,6 +20,7 @@ import { LineChart } from './components/LineChart';
 import { Footer } from './components/Footer';
 import { StudyScorecard } from './components/StudyScorecard';
 import { ConclusionsSection } from './components/ConclusionsSection';
+import { LimitationsDisclosure } from './components/LimitationsDisclosure';
 
 export const AgingClocksWebpage = () => {
   const [selectedOrganId, setSelectedOrganId] = useState<string>('brain');
@@ -532,6 +533,15 @@ export const AgingClocksWebpage = () => {
           ))}
         </div>
       </section>
+
+      {/* Critical Appraisal & Limitations */}
+      <div className="relative z-10 max-w-7xl mx-auto px-6 py-12 border-t border-white/10">
+        <LimitationsDisclosure
+          paperTitle="Wang, Xiao, Liu et al. (2026)"
+          limitations={data.limitations}
+          accentColor="blue"
+        />
+      </div>
 
       {/* Standardized Conclusions & Related Research */}
       <ConclusionsSection

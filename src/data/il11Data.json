@@ -18,10 +18,22 @@
     "Late-life monthly administration of a neutralizing anti-IL-11 antibody (X203, started at 75 weeks of age, ~55 human years) extended mouse median lifespan by 22.5% in males (130.3 to 159.6 weeks) and 25.0% in females (117.1 to 146.4 weeks; +28.7% pooled, p < 0.0001), while germline Il11-/- deletion extended pooled median lifespan by 24.9% (120.9 to 151.0 weeks, p < 0.0001) and slashed age-related cancer deaths."
   ],
   "studyOverview": [
-    { "label": "Objective", "value": "Test whether genetic deletion or late-life pharmacological neutralization of IL-11 signaling extends mammalian healthspan and lifespan." },
-    { "label": "Design", "value": "Germline Il11ra1/Il11 KO cohorts + late-life monthly anti-IL-11 mAb (X203, 40 mg/kg) from 75 weeks of age in male and female C57BL/6J mice." },
-    { "label": "Lifespan Result", "value": "+22.5% median lifespan in males, +25.0% in females (+28.7% pooled, p < 0.0001) with anti-IL-11 mAb; +24.9% pooled in Il11-/- knockout mice." },
-    { "label": "Healthspan Result", "value": "Reversed sarcopenia & frailty, prevented brown-to-white fat conversion, preserved telomeres/mitochondria, and reduced macroscopic tumors (~16% vs >60% at autopsy)." }
+    {
+      "label": "Objective",
+      "value": "Test whether genetic deletion or late-life pharmacological neutralization of IL-11 signaling extends mammalian healthspan and lifespan."
+    },
+    {
+      "label": "Design",
+      "value": "Germline Il11ra1/Il11 KO cohorts + late-life monthly anti-IL-11 mAb (X203, 40 mg/kg) from 75 weeks of age in male and female C57BL/6J mice."
+    },
+    {
+      "label": "Lifespan Result",
+      "value": "+22.5% median lifespan in males, +25.0% in females (+28.7% pooled, p < 0.0001) with anti-IL-11 mAb; +24.9% pooled in Il11-/- knockout mice."
+    },
+    {
+      "label": "Healthspan Result",
+      "value": "Reversed sarcopenia & frailty, prevented brown-to-white fat conversion, preserved telomeres/mitochondria, and reduced macroscopic tumors (~16% vs >60% at autopsy)."
+    }
   ],
   "scorecardOverview": [
     {
@@ -39,16 +51,40 @@
   ],
   "mechanismDescription": "Age-induced IL-11 upregulation acts as a master feed-forward switch: binding to IL-11RA/gp130 activates MEK/ERK1/2, which phosphorylates and inactivates LKB1/AMPK, releasing the brake on mTORC1 and canonical JAK/STAT3 inflammaging.",
   "pathwaySteps": [
-    { "step": "1. Age-Induced Upregulation", "desc": "Senescent and damaged cells in liver, fat, and muscle chronically secrete IL-11 after middle age." },
-    { "step": "2. IL-11RA / gp130 Engagement", "desc": "Autocrine and paracrine binding to IL-11RA/gp130 triggers non-canonical MEK/ERK and canonical JAK/STAT3." },
-    { "step": "3. ERK–AMPK–mTORC1 Axis", "desc": "ERK1/2 inactivates LKB1/AMPK, causing persistent mTORC1 hyperactivation and impaired autophagy." },
-    { "step": "4. Multimorbidity & Frailty", "desc": "Drives p16/p21 senescence amplification, tissue fibrosis, visceral adiposity, sarcopenia, and tumorigenesis." }
+    {
+      "step": "1. Age-Induced Upregulation",
+      "desc": "Senescent and damaged cells in liver, fat, and muscle chronically secrete IL-11 after middle age."
+    },
+    {
+      "step": "2. IL-11RA / gp130 Engagement",
+      "desc": "Autocrine and paracrine binding to IL-11RA/gp130 triggers non-canonical MEK/ERK and canonical JAK/STAT3."
+    },
+    {
+      "step": "3. ERK–AMPK–mTORC1 Axis",
+      "desc": "ERK1/2 inactivates LKB1/AMPK, causing persistent mTORC1 hyperactivation and impaired autophagy."
+    },
+    {
+      "step": "4. Multimorbidity & Frailty",
+      "desc": "Drives p16/p21 senescence amplification, tissue fibrosis, visceral adiposity, sarcopenia, and tumorigenesis."
+    }
   ],
   "keyFindings": [
-    { "title": "Sex-Robust Lifespan Extension", "desc": "Unlike many longevity drugs that show strong sex dimorphism, monthly anti-IL-11 therapy from 75 weeks of age extended median lifespan by 22.5% in males (130.3 to 159.6 weeks) and 25.0% in females (117.1 to 146.4 weeks; +28.7% pooled, p < 0.0001), while germline Il11-/- deletion extended pooled median lifespan by 24.9% (p < 0.0001)." },
-    { "title": "Reversal of Sarcopenia & Frailty", "desc": "Treated aged mice showed 2.5-fold smaller visceral white adipose (vWAT) lipid droplet area, significantly lower clinical frailty index scores, preserved four-limb grip strength, and reduced skeletal muscle and cardiac fibrosis." },
-    { "title": "Metabolic & Thermogenic Rejuvenation", "desc": "Anti-IL-11 prevented age-related visceral fat expansion, restored uncoupling protein 1 (UCP1) thermogenesis and 'beiging' in subcutaneous adipose tissue, and normalized glucose tolerance." },
-    { "title": "Suppression of Senescence & Tumors", "desc": "Neutralizing IL-11 broke the autocrine SASP amplification loop (lowering p16Ink4a, p21Cip1, and serum IL-6) and reduced macroscopic tumors at gross necropsy from >60% in IgG controls to ~16%." }
+    {
+      "title": "Sex-Robust Lifespan Extension",
+      "desc": "Unlike many longevity drugs that show strong sex dimorphism, monthly anti-IL-11 therapy from 75 weeks of age extended median lifespan by 22.5% in males (130.3 to 159.6 weeks) and 25.0% in females (117.1 to 146.4 weeks; +28.7% pooled, p < 0.0001), while germline Il11-/- deletion extended pooled median lifespan by 24.9% (p < 0.0001)."
+    },
+    {
+      "title": "Reversal of Sarcopenia & Frailty",
+      "desc": "Treated aged mice showed 2.5-fold smaller visceral white adipose (vWAT) lipid droplet area, significantly lower clinical frailty index scores, preserved four-limb grip strength, and reduced skeletal muscle and cardiac fibrosis."
+    },
+    {
+      "title": "Metabolic & Thermogenic Rejuvenation",
+      "desc": "Anti-IL-11 prevented age-related visceral fat expansion, restored uncoupling protein 1 (UCP1) thermogenesis and 'beiging' in subcutaneous adipose tissue, and normalized glucose tolerance."
+    },
+    {
+      "title": "Suppression of Senescence & Tumors",
+      "desc": "Neutralizing IL-11 broke the autocrine SASP amplification loop (lowering p16Ink4a, p21Cip1, and serum IL-6) and reduced macroscopic tumors at gross necropsy from >60% in IgG controls to ~16%."
+    }
   ],
   "conclusions": [
     "IL-11 is a fundamental, targetable upstream driver of the ERK–AMPK–mTORC1 aging cascade in mammals.",
@@ -72,5 +108,19 @@
   "protocolRecommendations": [
     "Humanized anti-IL-11/IL-11RA monoclonal antibodies (such as BI 765423 and LASN01) are currently in human clinical trials for idiopathic pulmonary fibrosis and fibro-inflammatory diseases, representing a major translational candidate to watch.",
     "Because IL-11 exerts its pro-aging effects by inhibiting LKB1/AMPK and hyperactivating ERK/mTORC1, accessible interventions that directly activate AMPK and restrain mTORC1 (aerobic exercise, caloric moderation, and senomorphic polyphenols) target the exact downstream node."
+  ],
+  "limitations": [
+    {
+      "title": "Single Inbred Strain (C57BL/6J) & Pending Multi-Site Replication",
+      "detail": "Widjaja et al. demonstrated striking +22.5% (♂) and +25.0% (♀) median lifespan extensions with monthly anti-IL-11 mAb X203 starting at 75 weeks, but strictly in inbred C57BL/6J mice housed at one facility. Independent replication in genetically heterogeneous UM-HET3 mice (e.g., via NIA ITP) has not yet been reported."
+    },
+    {
+      "title": "Human Safety, Wound Healing & Reproductive/Platelet Biology",
+      "detail": "IL-11 plays physiological roles in megakaryopoiesis (recombinant IL-11 is used clinically for thrombocytopenia), mucosal/tissue remodeling, and female fertility (Il11ra1-/- mice are infertile). Long-term human clinical trials must verify that chronic IL-11 neutralization avoids platelet deficits, impaired mucosal healing, or unexpected immune effects."
+    },
+    {
+      "title": "Biologic Delivery Burden & Early Clinical Development Stage",
+      "detail": "Anti-IL-11 antibodies (such as LASN01 / BI 765423) are injectable biologics currently in Phase 1/2 safety and fibrotic disease trials (e.g., pulmonary fibrosis); human efficacy for multimorbidity or biological aging remains several years away."
+    }
   ]
 }

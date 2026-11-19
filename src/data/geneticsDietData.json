@@ -30,7 +30,7 @@
       "protocol": "Unrestricted Access to Standard Chow",
       "medianMonths": 25.4,
       "max90Months": 35.1,
-      "lifespanGainPct": 0.0,
+      "lifespanGainPct": 0,
       "netCalorieReduction": "0% (Baseline Intake)",
       "bodyComposition": "Progressive mid-to-late-life adiposity gain; preserved lean mass until late senescence.",
       "metabolicEffect": "Baseline fasting glucose and respiratory quotient (RQ).",
@@ -41,7 +41,7 @@
       "id": "if_1d",
       "label": "1-Day/Week Fasting (1D IF)",
       "protocol": "24-Hour Complete Fast Every Wednesday (Ad Libitum 6 Days)",
-      "medianMonths": 28.0,
+      "medianMonths": 28,
       "max90Months": 37.8,
       "lifespanGainPct": 10.2,
       "netCalorieReduction": "~0% (Complete compensatory hyperphagia on refeeding days)",
@@ -103,7 +103,7 @@
     },
     {
       "factor": "Stochastic, Micro-Environmental & Residual Factors",
-      "variancePct": 69.0,
+      "variancePct": 69,
       "description": "Individual resilience trajectories best captured longitudinally by hematological (RDW), immune (lymphocyte %), and stress-weight-retention biomarkers."
     }
   ],
@@ -139,5 +139,19 @@
       "content": "Two inexpensive metrics on any standard human Complete Blood Count (CBC)—low RDW and preserved lymphocyte percentage—emerged as more powerful predictors of longevity than fasting glucose or body weight."
     }
   ],
-  "protocolImplications": "Translational takeaway: When implementing caloric restriction or intermittent fasting in humans, 'more weight loss' does not equal 'more longevity.' Moderate caloric restriction (10–20%, as validated in CALERIE™) or 1-day/week time-restricted/intermittent fasting captures longevity benefits while preserving lean skeletal muscle and immune competence. Track standard CBC resilience markers—specifically Red Cell Distribution Width (RDW < 12.5%) and Absolute/Percent Lymphocytes—alongside DEXA appendicular lean mass."
+  "protocolImplications": "Translational takeaway: When implementing caloric restriction or intermittent fasting in humans, 'more weight loss' does not equal 'more longevity.' Moderate caloric restriction (10–20%, as validated in CALERIE™) or 1-day/week time-restricted/intermittent fasting captures longevity benefits while preserving lean skeletal muscle and immune competence. Track standard CBC resilience markers—specifically Red Cell Distribution Width (RDW < 12.5%) and Absolute/Percent Lymphocytes—alongside DEXA appendicular lean mass.",
+  "limitations": [
+    {
+      "title": "Female-Only Diversity Outbred Cohort",
+      "detail": "All n = 960 Diversity Outbred mice in Di Francesco et al. were female to avoid aggressive fighting and cage injury in group-housed outbred males. Because dietary restriction and fasting responses exhibit well-documented sex dimorphism in mammals, male-specific resilience and immune trade-offs were not directly measured here."
+    },
+    {
+      "title": "Pathogen-Free Barrier Housing Masks Real-World Infection Trade-Offs",
+      "detail": "Severe 40% caloric restriction produced the longest median lifespan (+36.3%) in specific-pathogen-free (SPF) laboratory housing despite reducing lean body mass, body temperature, and peripheral immune-cell proportions. In free-living humans exposed to respiratory pathogens, trauma, and cold stress, 40% CR carries substantial infectious and osteoporotic risk."
+    },
+    {
+      "title": "Rodent Energy-Flux Scaling vs. Human Fasting Windows",
+      "detail": "Because mice have a ~7-fold higher mass-specific metabolic rate than humans, a 24-hour or 48-hour murine fast imposes far greater glycogen depletion and catabolic stress than an equivalent clock duration in humans; 1D/2D mouse IF does not map 1:1 onto human 16:8 time-restricted eating."
+    }
+  ]
 }

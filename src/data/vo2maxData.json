@@ -31,7 +31,7 @@
       "sampleSize": "n = 29,181 (23.9%)",
       "hrVsElite": 5.04,
       "ciVsElite": "4.10 – 6.20",
-      "survivalVsLowHR": 1.00,
+      "survivalVsLowHR": 1,
       "exampleMet50Yr": "<8.2 METs (♂) / <7.0 METs (♀) at Age 50–59",
       "clinicalNote": "Highest all-cause mortality risk across all age decades. Being in the bottom quartile of VO2max carries a 1.95x higher mortality risk than merely reaching the 50th–74th percentile (Above Average)."
     },
@@ -73,24 +73,74 @@
       "tier": "Elite Fitness",
       "percentile": "≥97.7th Percentile (Top 2.3% — ≥2 SD Above Mean)",
       "sampleSize": "n = 3,570 (2.9%)",
-      "hrVsElite": 1.00,
+      "hrVsElite": 1,
       "ciVsElite": "Reference (Lowest Mortality)",
-      "survivalVsLowHR": 0.20,
+      "survivalVsLowHR": 0.2,
       "exampleMet50Yr": "≥14.0 METs / ~49+ mL/kg/min (♂) | ≥13.0 METs / ~45.5+ mL/kg/min (♀) at Age 50–59",
       "clinicalNote": "Achieved an additional 23% mortality reduction even beyond High fitness (HR 0.77 vs. High, p = 0.02; HR 0.20 vs. Low, p < 0.001), disproving the 'extreme endurance toxicity' hypothesis."
     }
   ],
   "comorbidityComparison": [
-    { "riskFactor": "Low vs. Elite VO2max (<25th vs. ≥97.7th)", "hazardRatio": 5.04, "ci": "4.10 – 6.20", "category": "Cardiorespiratory Fitness" },
-    { "riskFactor": "Low vs. High VO2max (<25th vs. 75th–97.6th)", "hazardRatio": 3.90, "ci": "3.67 – 4.14", "category": "Cardiorespiratory Fitness" },
-    { "riskFactor": "End-Stage Renal Disease (ESRD)", "hazardRatio": 2.78, "ci": "2.53 – 3.05", "category": "Clinical Comorbidity" },
-    { "riskFactor": "Low vs. Above Average VO2max (<25th vs. 50th–74th)", "hazardRatio": 1.95, "ci": "1.86 – 2.04", "category": "Cardiorespiratory Fitness" },
-    { "riskFactor": "Low vs. Below Average VO2max (<25th vs. 25th–49th)", "hazardRatio": 1.84, "ci": "1.76 – 1.95", "category": "Cardiorespiratory Fitness" },
-    { "riskFactor": "Below Average vs. Above Average VO2max", "hazardRatio": 1.41, "ci": "1.34 – 1.49", "category": "Cardiorespiratory Fitness" },
-    { "riskFactor": "Active Cigarette Smoking", "hazardRatio": 1.41, "ci": "1.36 – 1.46", "category": "Clinical Comorbidity" },
-    { "riskFactor": "Type 2 Diabetes Mellitus", "hazardRatio": 1.40, "ci": "1.34 – 1.46", "category": "Clinical Comorbidity" },
-    { "riskFactor": "Coronary Artery Disease (CAD)", "hazardRatio": 1.29, "ci": "1.24 – 1.35", "category": "Clinical Comorbidity" },
-    { "riskFactor": "Hypertension", "hazardRatio": 1.21, "ci": "1.16 – 1.25", "category": "Clinical Comorbidity" }
+    {
+      "riskFactor": "Low vs. Elite VO2max (<25th vs. ≥97.7th)",
+      "hazardRatio": 5.04,
+      "ci": "4.10 – 6.20",
+      "category": "Cardiorespiratory Fitness"
+    },
+    {
+      "riskFactor": "Low vs. High VO2max (<25th vs. 75th–97.6th)",
+      "hazardRatio": 3.9,
+      "ci": "3.67 – 4.14",
+      "category": "Cardiorespiratory Fitness"
+    },
+    {
+      "riskFactor": "End-Stage Renal Disease (ESRD)",
+      "hazardRatio": 2.78,
+      "ci": "2.53 – 3.05",
+      "category": "Clinical Comorbidity"
+    },
+    {
+      "riskFactor": "Low vs. Above Average VO2max (<25th vs. 50th–74th)",
+      "hazardRatio": 1.95,
+      "ci": "1.86 – 2.04",
+      "category": "Cardiorespiratory Fitness"
+    },
+    {
+      "riskFactor": "Low vs. Below Average VO2max (<25th vs. 25th–49th)",
+      "hazardRatio": 1.84,
+      "ci": "1.76 – 1.95",
+      "category": "Cardiorespiratory Fitness"
+    },
+    {
+      "riskFactor": "Below Average vs. Above Average VO2max",
+      "hazardRatio": 1.41,
+      "ci": "1.34 – 1.49",
+      "category": "Cardiorespiratory Fitness"
+    },
+    {
+      "riskFactor": "Active Cigarette Smoking",
+      "hazardRatio": 1.41,
+      "ci": "1.36 – 1.46",
+      "category": "Clinical Comorbidity"
+    },
+    {
+      "riskFactor": "Type 2 Diabetes Mellitus",
+      "hazardRatio": 1.4,
+      "ci": "1.34 – 1.46",
+      "category": "Clinical Comorbidity"
+    },
+    {
+      "riskFactor": "Coronary Artery Disease (CAD)",
+      "hazardRatio": 1.29,
+      "ci": "1.24 – 1.35",
+      "category": "Clinical Comorbidity"
+    },
+    {
+      "riskFactor": "Hypertension",
+      "hazardRatio": 1.21,
+      "ci": "1.16 – 1.25",
+      "category": "Clinical Comorbidity"
+    }
   ],
   "keyFindings": [
     {
@@ -124,5 +174,19 @@
       "content": "Physiologically, raising peak METs into the High/Elite tier requires combining aerobic base volume (Zone 2 mitochondrial biogenesis and capillary density) with high-output intervals (4×4 min at 90–95% HRmax to expand cardiac stroke volume)."
     }
   ],
-  "protocolImplications": "Translational takeaway: Quantify your VO2max annually via cardiopulmonary exercise testing (CPET) or validated submaximal/field protocols (1 MET ≈ 3.5 mL O2/kg/min). Target at minimum the ≥75th percentile (High) and ideally the ≥97.7th percentile (Elite) for your age and sex (~14.0+ METs / 49+ mL/kg/min for men in their 50s; ~13.0+ METs / 45.5+ mL/kg/min for women in their 50s) using a polarized training structure: 3–4 hours/week of Zone 2 aerobic base paired with 1–2 weekly sessions of peak aerobic intervals (e.g., Norwegian 4×4 protocol)."
+  "protocolImplications": "Translational takeaway: Quantify your VO2max annually via cardiopulmonary exercise testing (CPET) or validated submaximal/field protocols (1 MET ≈ 3.5 mL O2/kg/min). Target at minimum the ≥75th percentile (High) and ideally the ≥97.7th percentile (Elite) for your age and sex (~14.0+ METs / 49+ mL/kg/min for men in their 50s; ~13.0+ METs / 45.5+ mL/kg/min for women in their 50s) using a polarized training structure: 3–4 hours/week of Zone 2 aerobic base paired with 1–2 weekly sessions of peak aerobic intervals (e.g., Norwegian 4×4 protocol).",
+  "limitations": [
+    {
+      "title": "Retrospective Clinical Referral Cohort & Observational Confounding",
+      "detail": "Mandsager et al. analyzed 122,007 adults referred for clinical exercise treadmill testing at a single tertiary center (Cleveland Clinic). Although extensively adjusted for age, sex, BMI, hypertension, diabetes, CAD, and medications, observational cohorts cannot exclude reverse causation (subclinical frailty lowering treadmill performance) or unmeasured socioeconomic and dietary confounders."
+    },
+    {
+      "title": "Estimated Peak METs Rather Than Direct Respiratory Gas-Exchange VO2max",
+      "detail": "Cardiorespiratory fitness was quantified via treadmill speed/incline-derived peak METs (Bruce/modified Bruce protocols) rather than direct breath-by-breath cardiopulmonary exercise testing (CPET) O2 consumption, which can slightly overestimate true VO2max if patients grip handrails."
+    },
+    {
+      "title": "Single-Timepoint Assessment Without Longitudinal Training Tracking",
+      "detail": "Fitness was captured at a single baseline test without tracking how subsequent training changes, lifelong exercise volume, or myocardial fibrosis markers (such as coronary calcium or atrial fibrillation incidence in endurance athletes) evolved over the 8.4-year median follow-up."
+    }
+  ]
 }

@@ -13,6 +13,7 @@ import { Header } from './components/Header';
 import { Footer } from './components/Footer';
 import { StudyScorecard } from './components/StudyScorecard';
 import { ConclusionsSection } from './components/ConclusionsSection';
+import { LimitationsDisclosure } from './components/LimitationsDisclosure';
 
 export const TaurineWebpage: React.FC = () => {
   const [selectedSpeciesId, setSelectedSpeciesId] = useState<string>('mice');
@@ -248,6 +249,13 @@ export const TaurineWebpage: React.FC = () => {
             ))}
           </div>
         </section>
+
+        {/* Critical Appraisal & Limitations */}
+        <LimitationsDisclosure
+          paperTitle="Singh et al. (2023)"
+          limitations={taurineData.limitations}
+          accentColor="rose"
+        />
 
         {/* Standardized Conclusions & Related Research */}
         <ConclusionsSection

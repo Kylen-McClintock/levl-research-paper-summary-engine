@@ -5,6 +5,7 @@ import { Target, Activity, ShieldCheck, CheckCircle, Flame, Leaf } from 'lucide-
 import { Footer } from './components/Footer';
 import { StudyScorecard } from './components/StudyScorecard';
 import { ConclusionsSection } from './components/ConclusionsSection';
+import { LimitationsDisclosure } from './components/LimitationsDisclosure';
 
 export const RapamycinWebpage = () => {
   const [metricView, setMetricView] = useState<'remaining' | 'overall'>('remaining');
@@ -319,6 +320,15 @@ export const RapamycinWebpage = () => {
           </div>
         </div>
       </section>
+
+      {/* Critical Appraisal & Limitations */}
+      <div className="relative z-10 max-w-7xl mx-auto px-6 py-12 border-t border-white/10">
+        <LimitationsDisclosure
+          paperTitle="Harrison et al. (2009)"
+          limitations={data.limitations}
+          accentColor="orange"
+        />
+      </div>
 
       {/* Standardized Conclusions & Related Research */}
       <div className="relative z-10">

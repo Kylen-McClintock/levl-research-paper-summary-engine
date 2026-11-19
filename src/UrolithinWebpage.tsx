@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Header } from './components/Header';
 import { StudyScorecard } from './components/StudyScorecard';
 import { ConclusionsSection } from './components/ConclusionsSection';
+import { LimitationsDisclosure } from './components/LimitationsDisclosure';
 import data from './data/urolithinData.json';
 import { ShieldCheck, Activity, CheckCircle, ArrowRight, Database, BatteryCharging, Apple, FlaskConical, Users } from 'lucide-react';
 import { Footer } from './components/Footer';
@@ -286,6 +287,15 @@ export const UrolithinWebpage = () => {
           ))}
         </div>
       </section>
+
+      {/* Critical Appraisal & Limitations */}
+      <div className="relative z-10 max-w-7xl mx-auto px-6 py-12 border-t border-white/10">
+        <LimitationsDisclosure
+          paperTitle="Ryu et al. (2016)"
+          limitations={data.limitations}
+          accentColor="cyan"
+        />
+      </div>
 
       {/* 7. Standardized Conclusions & Cross-Navigation */}
       <ConclusionsSection

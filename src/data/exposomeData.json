@@ -1,0 +1,157 @@
+{
+  "titleBlock": {
+    "headline": "Exposome vs. Genetics of Aging & Mortality: Environment Explains 17 pp vs. <2 pp for Polygenic Risk in 492,567 Adults",
+    "authors": "Argentieri, M.A., Amin, N., Nevado-Holgado, A.J., Sproviero, W., Collister, J.A., Keestra, S.M., Kuilman, M.M., Ginos, B.N.R., Ghanbari, M., Doherty, A., Hunter, D.J., Alvergne, A. & van Duijn, C.M.",
+    "journal": "Nature Medicine",
+    "year": "2025",
+    "doi": "10.1038/s41591-024-03483-9",
+    "pmid": "39972219",
+    "pmcid": "PMC11922759",
+    "summary": "Conducting the largest systematic exposome-wide association study (XWAS) of human mortality (N = 492,567 UK Biobank adults; 31,716 deaths over 12.5 years) integrated with a 204-protein plasma aging clock (n = 45,441) and 22 disease polygenic risk scores (PRS), Argentieri et al. identified 25 independent aging exposures (23 modifiable). Relative to age and sex, the exposome explained +17 percentage points (16–19 pp) of additional mortality variation compared with <2 pp (2–3 pp) for PRS—while exposing a stark divide between environment-driven organ diseases (lung, heart, liver) and genome-driven conditions (dementia, breast/prostate/colorectal cancer)."
+  },
+  "studyOverview": [
+    {
+      "title": "The Question",
+      "content": "How much of premature human mortality, biological aging, and chronic multimorbidity is driven by the external environment ('exposome') versus inherited polygenic risk, and which specific exposures genuinely accelerate biological aging rather than reflecting reverse causation or socioeconomic confounding?"
+    },
+    {
+      "title": "What They Did",
+      "content": "Screened 164 external exposures across England discovery (n = 218,446) and replication (n = 218,445) UK Biobank cohorts, stripped out reverse causation (4-yr lag & baseline poor-health interaction) and residual confounding (exposure PheWAS), required concordant shifts on a validated 204-protein plasma aging clock (n = 45,441), resolved multicollinearity via 7-cluster Cox models, and validated stepwise Age/Sex + PRS + Exposome models in held-out Scotland/Wales participants (n = 55,676)."
+    },
+    {
+      "title": "What They Found",
+      "content": "Exactly 25 independent exposures (23 potentially modifiable + 2 non-modifiable: ethnicity and height at age 10) tracked both mortality and proteomic aging. Adding the exposome to age and sex raised mortality R² by +16–19 pp (+17 pp headline; full model R² = 66%), whereas adding 22 disease PRS added only ~2 pp (<1 pp on top of exposome, unchanged even when adding APOE and FOXO3)."
+    }
+  ],
+  "xwasFunnel": [
+    { "stage": "01. External Exposures Screened", "count": 164, "pct": 100, "note": "Non-genetic baseline variables common to both sexes (medication/treatment proxies excluded)." },
+    { "stage": "02. Replicated in Mortality XWAS", "count": 110, "pct": 67.1, "note": "FDR < 0.05 in both England discovery (n = 218,446) and replication (n = 218,445); highly concordant across sexes." },
+    { "stage": "03. Reverse-Causation Filtered", "count": 95, "pct": 57.9, "note": "Removed 15 exposures driven by prevalent baseline illness or deaths within the first 4 years of follow-up." },
+    { "stage": "04. Exposure-PheWAS Filtered", "count": 85, "pct": 51.8, "note": "Removed 10 severely confounded proxies (e.g., household vehicle count HR 0.39 driven by income/disability)." },
+    { "stage": "05. Proteomic Aging Clock Concordant", "count": 28, "pct": 17.1, "note": "FDR < 0.05 & same direction on 204-protein aging clock (n = 45,441); 57 exposures dropped (incl. self-reported diet & pollution)." },
+    { "stage": "06. Cluster-Independent Aging Drivers", "count": 25, "pct": 15.2, "note": "Survived 7-cluster VIF & multivariable Cox modeling: 23 potentially modifiable + 2 non-modifiable exposures." }
+  ],
+  "varianceBars": [
+    {
+      "label": "Polygenic Risk Scores (22 Diseases) Added to Age & Sex",
+      "ppGain": 2,
+      "rangeLabel": "<2 pp (2–3 pp vs. Age/Sex; <1 pp over Exposome)",
+      "detail": "Even adding canonical longevity/neurodegeneration variants APOE (rs429358, rs7412) and FOXO3 (rs2802292) produced virtually zero additional mortality R².",
+      "tone": "indigo"
+    },
+    {
+      "label": "Objective Accelerometer Physical Activity Bonus (n = 103,672)",
+      "ppGain": 3,
+      "rangeLabel": "+3 pp beyond self-reported IPAQ",
+      "detail": "Demonstrates that baseline self-report underestimates the true protective variance of physical activity on mortality.",
+      "tone": "cyan"
+    },
+    {
+      "label": "Exposome (25 Independent Factors) Added to Age & Sex",
+      "ppGain": 17,
+      "rangeLabel": "+17 pp (+16–19 pp vs. Age/Sex; +14–17 pp over PRS)",
+      "detail": "Individually modest factors compound additively to drive 66% total mortality R² in the full model (31× higher than prior 2.1% environment-wide studies).",
+      "tone": "blue"
+    }
+  ],
+  "architectureTabs": [
+    {
+      "id": "exposome-dominant",
+      "label": "Exposome-Dominated Diseases",
+      "badge": "5.5–49.4% Variance",
+      "sublabel": "Lung, Heart, Liver, Kidney & Autoimmune",
+      "summary": "Environmental and lifestyle exposures explained far more disease incidence variation (5.5% to 49.4%) than polygenic risk scores across major cardiopulmonary, hepatic, renal, and inflammatory conditions.",
+      "conditions": [
+        { "name": "Lung Cancer & COPD / Emphysema", "driver": "Exposome Dominant", "note": "Smoking status, pack-years, and deprivation drove the largest environmental R² contributions in the entire biobank." },
+        { "name": "Chronic Liver & Chronic Kidney Disease", "driver": "Exposome Dominant", "note": "Strongly shaped by metabolic risk factors, socioeconomic deprivation, smoking, sleep, and early-life adiposity." },
+        { "name": "Ischemic Heart & Cerebrovascular Disease", "driver": "Age/Sex + Exposome", "note": "Age and sex led overall risk, while the exposome accounted for the majority of remaining non-demographic variance." },
+        { "name": "Rheumatoid Arthritis", "driver": "Exposome Dominant", "note": "Environmental triggers (smoking, deprivation, systemic inflammaging) substantially outweighed common polygenic risk." }
+      ]
+    },
+    {
+      "id": "prs-dominant",
+      "label": "Genetics / PRS-Dominated Diseases",
+      "badge": "10.3–26.2% Variance",
+      "sublabel": "Dementia, AD, Macular Degeneration & Selected Cancers",
+      "summary": "Polygenic risk scores explained a greater proportion of incidence variation (10.3% to 26.2%) than the measured baseline exposome for neurodegenerative disorders and hormone-/epithelium-linked malignancies.",
+      "conditions": [
+        { "name": "Alzheimer's Disease & All-Cause Dementia", "driver": "PRS Dominant", "note": "Inherited architecture (including APOE & polygenic burden) dominated incident risk relative to baseline self-reported exposures." },
+        { "name": "Breast & Prostate Cancers", "driver": "PRS Dominant", "note": "Sex-specific analyses confirmed inherited polygenic risk outweighed baseline environmental factors (note: current smoking showed a known inverse prostate diagnosis link unchanged by PSA adjustment)." },
+        { "name": "Colorectal & Ovarian Cancers", "driver": "PRS Dominant", "note": "Higher polygenic share of explained variation; overall model R² remained <50% alongside pancreatic cancer and leukemia." },
+        { "name": "Age-Related Macular Degeneration (AMD)", "driver": "PRS Dominant", "note": "Strong inherited complement/retinal risk architecture; notably, brain cancer showed zero FDR-significant exposome links." }
+      ]
+    },
+    {
+      "id": "top-exposures",
+      "label": "Top 25 Aging & Multimorbidity Drivers",
+      "badge": "Avg. 22 Biomarkers • 15 Diseases",
+      "sublabel": "Modifiable Factors, Early-Life Imprints & Surprises",
+      "summary": "Each of the 25 verified exposures tracked an average of 22 of 25 blood aging biomarkers and 15 of 25 incident chronic diseases—acting as shared upstream catalysts of multimorbidity.",
+      "conditions": [
+        { "name": "Strongest Protective (Cluster HRs < 0.80)", "driver": "Protective Factors", "note": "Higher household income, being employed, self-reported physical activity (IPAQ), living with a partner (vs. alone/non-partner), and Asian/Black/other ethnicity (vs. white, even after SES adjustment)." },
+        { "name": "Strongest Detrimental (Cluster HRs > 1.40)", "driver": "Risk Accelerators", "note": "Current smoking (linked to 21/25 diseases & 25/25 biomarkers), renting council/public housing vs. home ownership (19 diseases), and frequent tiredness/unenthusiasm (19 diseases)." },
+        { "name": "Early-Life Developmental Imprints", "driver": "Life-Course Aging", "note": "Maternal smoking around birth, being relatively plumper at age 10 (17 diseases & 23 biomarkers), and being taller at age 10 all accelerated adult proteomic aging and premature mortality." },
+        { "name": "Why 57 Exposures Failed Proteomic Concordance", "driver": "Methodological Insight", "note": "Self-reported diet (red meat, fiber, salt, alcohol, multivitamins), air pollution, greenspace, and loneliness tracked mortality in XWAS but did NOT align with the 204-protein aging clock—likely reflecting self-report imprecision, reverse causation, or non-proteomic pathways." }
+      ]
+    }
+  ],
+  "cohortArchitectureTable": [
+    { "cohort": "UKB England Discovery", "n": "n = 218,446", "role": "Serial mortality XWAS across 164 external exposures (Cox, age timescale)" },
+    { "cohort": "UKB England Replication", "n": "n = 218,445", "role": "Independent FDR < 0.05 replication (110/164 exposures replicated)" },
+    { "cohort": "UKB England Pooled Analytic", "n": "n = 436,891", "role": "31,716 deaths (74.5% premature <75 yr; 5.4% F vs. 9.4% M); PheWAS, 7-cluster Cox, 25 biomarkers & 25 diseases" },
+    { "cohort": "UKB Proteomic Age Clock Subset", "n": "n = 45,441", "role": "204-protein GBM aging clock (r = 0.94 UKB; validated r = 0.92 China & r = 0.94 Finland)" },
+    { "cohort": "UKB Scotland & Wales Holdout", "n": "n = 55,676", "role": "Strictly held-out external validation of stepwise Age/Sex + PRS + Exposome Cox R² and C-index" },
+    { "cohort": "UKB Accelerometer Sub-Cohort", "n": "n = 103,672", "role": "Sensitivity test proving objective movement adds +3 pp mortality R² over self-reported IPAQ" }
+  ],
+  "keyFindings": [
+    {
+      "title": "Exposome Outweighed Polygenic Risk by ~8–10× for Mortality",
+      "desc": "Adding 25 exposures to age and sex boosted mortality R² by +17 pp (16–19 pp; full model 66%), versus <2 pp (2–3 pp) for 22 disease PRS (<1 pp on top of exposome)."
+    },
+    {
+      "title": "23 of 25 Proteomic-Verified Aging Drivers Are Potentially Modifiable",
+      "desc": "Smoking, physical activity, sleep hours, gym attendance, living with a partner, socioeconomic stability, tiredness/well-being, and early-life obesity/maternal smoking drove both proteomic age gap and survival."
+    },
+    {
+      "title": "Multimorbidity Shares Common Upstream Environmental Roots",
+      "desc": "On average, each surviving exposure affected 22 of 25 blood biomarkers and 15 of 25 chronic diseases—led by smoking (21 diseases) and housing/income/tiredness (19 diseases)."
+    },
+    {
+      "title": "Precision Prevention Requires Splitting Exposome vs. Genomic Diseases",
+      "desc": "Cardiopulmonary, liver, kidney, and rheumatoid diseases are overwhelmingly environment-driven (5.5–49.4%), whereas dementia and breast/prostate/colorectal cancers carry major polygenic variance (10.3–26.2%)."
+    }
+  ],
+  "limitations": [
+    {
+      "title": "Observational Associations Cannot Prove Direct Causality",
+      "detail": "Despite a rigorous 6-stage pipeline removing reverse causation (4-year mortality lag, baseline poor-health interaction) and PheWAS-confounded variables, observational biobank associations require randomized interventions or causal inference designs to establish causality."
+    },
+    {
+      "title": "Single-Timepoint Baseline Exposures & Healthy-Volunteer Bias",
+      "detail": "All exposures were measured once at UK Biobank baseline, missing life-course trajectories, and UKB volunteers are healthier and more affluent than the general UK population (with 74.5% of observed deaths occurring before age 75). Thus, exposome variance estimates are conservative lower bounds."
+    },
+    {
+      "title": "Linear-Only Screening & Missing Rare Monogenic Variants",
+      "detail": "Continuous and ordinal exposures were modeled linearly (potentially missing U-shaped relationships such as sleep duration or alcohol), gene×environment interactions were omitted to avoid false positives, and PRS exclude high-penetrance rare mutations (e.g., BRCA1/2, APP) and were partly trained in European cohorts."
+    },
+    {
+      "title": "Cross-Cohort Harmonization Roadblock & 3,000-Protein Clock Coverage",
+      "detail": "When attempting external validation in the Rotterdam Study, many exposures could not be replicated due to non-overlapping questionnaires—highlighting the need for blood-based exposome biomarkers. Likewise, the proteomic clock drew from ~3,000 Olink plasma proteins and may miss tissue-specific dietary or pollution effects."
+    }
+  ],
+  "conclusions": [
+    {
+      "title": "Longevity Is Largely Environmental, Not Genetically Predetermined",
+      "content": "Even after incorporating 22 major disease PRS plus APOE and FOXO3 variants, inherited common genetics explained <2 percentage points of premature mortality variance beyond age and sex—whereas 25 environmental exposures explained +17 percentage points."
+    },
+    {
+      "title": "Small Individual Exposures Compound Into Massive Population Impact",
+      "content": "While few single behaviors explained huge mortality variance alone, aggregating 23 modifiable lifestyle, social, sleep, and socioeconomic factors elevated total explained mortality variance to 66%."
+    },
+    {
+      "title": "Pair Universal Exposome Optimization With Genetically Guided Screening",
+      "content": "Targeting smoking cessation, objective daily movement, restorative sleep, metabolic health, and social connection simultaneously prevents cardiopulmonary, hepatic, and renal multimorbidity—while polygenic risk scores remain uniquely valuable for early targeted screening of dementia and breast, prostate, and colorectal cancers."
+    }
+  ],
+  "protocolImplications": "Translational takeaway: Prioritize high-leverage, proteomic-age-validated modifiable pillars—zero smoking, objective daily physical activity (+3 pp additional variance captured by wearables over self-report), consistent restorative sleep, metabolic/body-composition control from early life onward, and strong partner/social support—while deploying polygenic risk scores strategically for high-heritability screening targets (Alzheimer's/dementia, breast, prostate, colorectal cancer, and macular degeneration)."
+}

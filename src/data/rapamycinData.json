@@ -18,10 +18,22 @@
     "Due to formulation delays, microencapsulated rapamycin (14 ppm in chow) was not started until mice were already 600 days old (~60 human years). Remarkably, late-life treatment extended remaining life expectancy from 600 days by +38% in females and +28% in males, and increased overall maximum lifespan (90th percentile) by +14% in females and +9% in males across all three independent test sites."
   ],
   "studyOverview": [
-    { "label": "Objective", "value": "Test whether pharmacological mTORC1 inhibition extends mammalian lifespan across three independent NIA Interventions Testing Program (ITP) laboratories." },
-    { "label": "The Intervention", "value": "Enteric-coated microencapsulated Rapamycin (eRapa, 14 ppm) initiated at 600 days of age (~60 human years) in n = 1,901 UM-HET3 mice." },
-    { "label": "Remaining Life Expectancy", "value": "+38% in females (from 600 days) and +28% in males (comparable to late-life D+Q senolytics at +36%)." },
-    { "label": "Maximum Lifespan (90th Pct)", "value": "+14% in females (1,094 -> 1,245 days) and +9% in males (1,078 -> 1,179 days), replicated at all 3 sites." }
+    {
+      "label": "Objective",
+      "value": "Test whether pharmacological mTORC1 inhibition extends mammalian lifespan across three independent NIA Interventions Testing Program (ITP) laboratories."
+    },
+    {
+      "label": "The Intervention",
+      "value": "Enteric-coated microencapsulated Rapamycin (eRapa, 14 ppm) initiated at 600 days of age (~60 human years) in n = 1,901 UM-HET3 mice."
+    },
+    {
+      "label": "Remaining Life Expectancy",
+      "value": "+38% in females (from 600 days) and +28% in males (comparable to late-life D+Q senolytics at +36%)."
+    },
+    {
+      "label": "Maximum Lifespan (90th Pct)",
+      "value": "+14% in females (1,094 -> 1,245 days) and +9% in males (1,078 -> 1,179 days), replicated at all 3 sites."
+    }
   ],
   "scorecardOverview": [
     {
@@ -61,10 +73,22 @@
     }
   },
   "keyFindings": [
-    { "title": "Late-Life Efficacy (Started at 600 Days)", "desc": "Initiating rapamycin at 600 days of age (~60 human years) still captured the majority of the longevity benefit—extending remaining life expectancy by 38% in females and 28% in males." },
-    { "title": "True Maximum Lifespan Extension", "desc": "Evaluating the 90th percentile survival age (Wang/Allison test), rapamycin increased overall maximum lifespan from 1,094 to 1,245 days (+14%) in females and from 1,078 to 1,179 days (+9%) in males (p < 0.0001)." },
-    { "title": "Gold-Standard 3-Site Reproducibility", "desc": "Statistically significant survival extension was independently achieved in both sexes at all three NIA ITP centers (TJL, UM, UTHSCSA) in genetically heterogeneous four-way cross (UM-HET3) mice." },
-    { "title": "mTORC1 vs. mTORC2 Selectivity", "desc": "Follow-up work showed that rapamycin's longevity benefits come from acute mTORC1 inhibition, whereas chronic unpulsed exposure secondarily disrupts mTORC2 (causing insulin resistance and dyslipidemia)." }
+    {
+      "title": "Late-Life Efficacy (Started at 600 Days)",
+      "desc": "Initiating rapamycin at 600 days of age (~60 human years) still captured the majority of the longevity benefit—extending remaining life expectancy by 38% in females and 28% in males."
+    },
+    {
+      "title": "True Maximum Lifespan Extension",
+      "desc": "Evaluating the 90th percentile survival age (Wang/Allison test), rapamycin increased overall maximum lifespan from 1,094 to 1,245 days (+14%) in females and from 1,078 to 1,179 days (+9%) in males (p < 0.0001)."
+    },
+    {
+      "title": "Gold-Standard 3-Site Reproducibility",
+      "desc": "Statistically significant survival extension was independently achieved in both sexes at all three NIA ITP centers (TJL, UM, UTHSCSA) in genetically heterogeneous four-way cross (UM-HET3) mice."
+    },
+    {
+      "title": "mTORC1 vs. mTORC2 Selectivity",
+      "desc": "Follow-up work showed that rapamycin's longevity benefits come from acute mTORC1 inhibition, whereas chronic unpulsed exposure secondarily disrupts mTORC2 (causing insulin resistance and dyslipidemia)."
+    }
   ],
   "conclusions": [
     "Pharmacological inhibition of mTORC1 extends both median and maximum lifespan in genetically heterogeneous mammals, even when started at 600 days of age.",
@@ -89,5 +113,19 @@
     "Sirolimus (Rapamycin) is a prescription-only FDA-approved medication; human longevity trials (such as Mannick et al. with low-dose/intermittent mTOR inhibition and the PEARL trial) investigate weekly pulsed regimens to target mTORC1 while sparing mTORC2.",
     "Notice the metric distinction when comparing papers: Rapamycin's +14% (F) / +9% (M) figure is total lifespan from birth, whereas its remaining life expectancy from treatment onset at 600 days is +38% (F) / +28% (M) (directly comparable to D+Q's +36% post-treatment survival).",
     "Physiological protocols that transiently suppress mTORC1 and activate AMPK/ULK1 autophagy—including periodic fasting, caloric moderation (Fiorito et al., 2025), and endurance exercise—engage the same nutrient-sensing switch without pharmacological immunosuppression."
+  ],
+  "limitations": [
+    {
+      "title": "Late-Life Metabolic & Immunological Trade-Offs (mTORC2 Off-Target Inhibition)",
+      "detail": "Chronic daily rapamycin inhibits not only mTORC1 but also mTORC2 over time, inducing glucose intolerance, dyslipidemia, testicular degeneration, cataracts, and impaired wound healing in rodents—motivating ongoing investigation into intermittent weekly human dosing and selective mTORC1 rapalogs."
+    },
+    {
+      "title": "Pathogen-Free SPF Housing vs. Human Infectious Risk",
+      "detail": "All 1,901 UM-HET3 mice lived in barrier-protected specific-pathogen-free (SPF) colonies across the 3 NIA ITP sites. Because rapamycin is clinically classified as an immunosuppressant at transplant doses (causing oral aphthous ulcers and higher infection susceptibility), real-world human immune-competence trade-offs require careful dose optimization."
+    },
+    {
+      "title": "Overall Maximum Lifespan (+14% ♀ / +9% ♂) vs. Remaining Survival (+38% / +28%)",
+      "detail": "Headline figures must distinguish remaining life expectancy measured from 600-day treatment onset (+38% females, +28% males) from overall lifespan extension from birth (+14% females, +9% males at the 90th percentile), and human lifespan efficacy remains unproven pending ongoing clinical trials."
+    }
   ]
 }

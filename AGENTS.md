@@ -58,16 +58,21 @@ Every entry in `hubData.json` must conform to the `HubPaper` interface in [`src/
     "label": "Specific Endpoint Label"
   },
   "accentColor": "cyan | green | purple | pink | emerald | indigo | orange | yellow | slate | teal | blue",
-  "relatedIds": ["related-id-1", "related-id-2", "related-id-3"]
+  "relatedIds": ["related-id-1", "related-id-2", "related-id-3"],
+  "hallmarks": ["Nutrient Sensing", "Inflammaging"],
+  "sexSpecificity": "Both sexes | Males only | Female mice only | Stronger in women",
+  "translationalStatus": "Human Lifestyle / OTC | FDA-Approved Rx (Off-Label) | Clinical Trials (Phase 1/2) | Preclinical / Investigational",
+  "verifiedDate": "Nov 2026"
 }
 ```
 
 ### Step 2: Structure `src/data/<paper>Data.json`
 Every paper JSON data file must include:
-- `titleBlock`: `{ headline, authors, journal, year, doi, pmid }`
+- `titleBlock`: `{ headline, authors, journal, year, doi, pmid, pmcid? }`
 - `studyOverview`: `StudyOverviewItem[]` (3 items: `"The Question"`, `"What They Did"`, `"What They Found"`)
 - Domain-specific interactive sections (e.g., dose comparators, pathway cascades, organ/clock explorers)
 - `keyFindings`: `{ title, desc }[]`
+- `limitations`: `{ title, detail }[]` (3–4 primary-text-audited critical appraisal & translational caveats)
 - `conclusions`: `ConclusionItem[]` (3 structured takeaways with `{ title, content }`)
 - `protocolImplications`: `string` (evidence-grounded translational and clinical context)
 
@@ -75,11 +80,13 @@ Every paper JSON data file must include:
 Every paper webpage must render:
 1. `<Header />` from [`src/components/Header.tsx`](file:///Users/kylenmcclintock/Documents/AntiGravity%20Projects/LEVL%20Research%20Paper%20Summaries/src/components/Header.tsx) (automatically provides the sticky reading progress bar, `"← All Studies"` back-navigation, Evidence Tier badge, and clickable `PMID` + `DOI` links).
 2. **Hero Section** with clickable Journal/DOI pill, PMID pill, balanced `<h1>` heading, executive summary card, and author/DOI attribution.
-3. `<StudyScorecard paperId="<id>" studyOverview={data.studyOverview} />` from [`src/components/StudyScorecard.tsx`](file:///Users/kylenmcclintock/Documents/AntiGravity%20Projects/LEVL%20Research%20Paper%20Summaries/src/components/StudyScorecard.tsx) immediately below the Hero Cover.
-4. **Interactive Visual & Mechanistic Sections** (comparators, pathway diagrams, data tables).
+3. `<StudyScorecard paperId="<id>" studyOverview={data.studyOverview} />` from [`src/components/StudyScorecard.tsx`](file:///Users/kylenmcclintock/Documents/AntiGravity%20Projects/LEVL%20Research%20Paper%20Summaries/src/components/StudyScorecard.tsx) immediately below the Hero Cover (automatically provides the Primary-Source Audited badge, Hallmarks chips, and one-click AMA/BibTeX/DOI copy buttons).
+4. **Interactive Visual & Mechanistic Sections** using [`AccessibleTabs`](file:///Users/kylenmcclintock/Documents/AntiGravity%20Projects/LEVL%20Research%20Paper%20Summaries/src/components/AccessibleTabs.tsx) and keyboard-scrollable `.levl-table-region` tables.
 5. **Key Findings Grid** (`data.keyFindings`).
-6. `<ConclusionsSection paperId="<id>" conclusions={data.conclusions} protocolImplications={data.protocolImplications} />` from [`src/components/ConclusionsSection.tsx`](file:///Users/kylenmcclintock/Documents/AntiGravity%20Projects/LEVL%20Research%20Paper%20Summaries/src/components/ConclusionsSection.tsx) (renders Key Takeaways, Translational Protocol Context, and 3 Related Research cards).
-7. `<Footer />` from [`src/components/Footer.tsx`](file:///Users/kylenmcclintock/Documents/AntiGravity%20Projects/LEVL%20Research%20Paper%20Summaries/src/components/Footer.tsx).
+6. `<LimitationsDisclosure paperTitle="..." limitations={data.limitations} accentColor="..." />` from [`src/components/LimitationsDisclosure.tsx`](file:///Users/kylenmcclintock/Documents/AntiGravity%20Projects/LEVL%20Research%20Paper%20Summaries/src/components/LimitationsDisclosure.tsx).
+7. `<ConclusionsSection paperId="<id>" conclusions={data.conclusions} protocolImplications={data.protocolImplications} />` from [`src/components/ConclusionsSection.tsx`](file:///Users/kylenmcclintock/Documents/AntiGravity%20Projects/LEVL%20Research%20Paper%20Summaries/src/components/ConclusionsSection.tsx) (renders Key Takeaways, Translational Protocol Context, and 3 Related Research cards).
+8. `<Footer />` from [`src/components/Footer.tsx`](file:///Users/kylenmcclintock/Documents/AntiGravity%20Projects/LEVL%20Research%20Paper%20Summaries/src/components/Footer.tsx).
+9. Register the route as a `React.lazy(...)` entry in [`src/Router.tsx`](file:///Users/kylenmcclintock/Documents/AntiGravity%20Projects/LEVL%20Research%20Paper%20Summaries/src/Router.tsx).
 
 ---
 
@@ -92,5 +99,5 @@ Every paper webpage must render:
 3. **Accessible SVG Charts:**
    - Use unitless `viewBox` coordinates with `vectorEffect="non-scaling-stroke"` in `<polyline>` / `<path>` elements (never pass `%` strings into SVG `<polyline points>`).
    - Provide a screen-reader `<table className="sr-only">` fallback for data charts (see [`src/components/LineChart.tsx`](file:///Users/kylenmcclintock/Documents/AntiGravity%20Projects/LEVL%20Research%20Paper%20Summaries/src/components/LineChart.tsx)).
-4. **Build Verification:**
-   - Always run `npm run build` (`tsc -b && vite build`) after adding or modifying any paper to verify zero TypeScript or bundling errors.
+4. **Build & Data Integrity Verification:**
+   - Always run `npm run build` (`node scripts/verify-data.mjs && tsc -b && vite build && node scripts/prerender-seo.mjs`) after adding or modifying any paper to verify data integrity, zero TypeScript/bundling errors, and synced static HTML, `llms.txt`, and `sitemap.xml`.

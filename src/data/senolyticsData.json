@@ -98,5 +98,19 @@
       "content": "Because senolytics permanently eliminate target senescent cells within 48 hours and new senescent cells take weeks to form, brief intermittent pulses achieve durable rejuvenation."
     }
   ],
-  "protocolImplications": "Dasatinib is an FDA-approved prescription tyrosine kinase inhibitor (carrying risks of myelosuppression, pleural effusion, and platelet dysfunction with chronic use) and should never be used off-label without clinical trial or specialist physician oversight. This study directly catalyzed over 20 human Phase 1/2 clinical trials of intermittent D+Q and high-dose Fisetin (20 mg/kg pulsed dosing) across idiopathic pulmonary fibrosis (Justice et al., 2019), diabetic kidney disease (Hickson et al., 2019), skeletal fragility, and early Alzheimer's disease (Gonzales et al., 2023)."
+  "protocolImplications": "Dasatinib is an FDA-approved prescription tyrosine kinase inhibitor (carrying risks of myelosuppression, pleural effusion, and platelet dysfunction with chronic use) and should never be used off-label without clinical trial or specialist physician oversight. This study directly catalyzed over 20 human Phase 1/2 clinical trials of intermittent D+Q and high-dose Fisetin (20 mg/kg pulsed dosing) across idiopathic pulmonary fibrosis (Justice et al., 2019), diabetic kidney disease (Hickson et al., 2019), skeletal fragility, and early Alzheimer's disease (Gonzales et al., 2023).",
+  "limitations": [
+    {
+      "title": "Post-Treatment Remaining Survival (+36%) Rather Than Overall Lifespan From Birth",
+      "detail": "Xu et al. initiated biweekly oral D+Q (5 mg/kg + 50 mg/kg) very late in life (24–27 months old in C57BL/6 mice). The +36% survival gain (mortality hazard ratio 0.65) reflects remaining post-treatment survival rather than +36% overall lifespan from birth, and NIA ITP testing of fisetin and related senolytic regimens has yet to replicate broad whole-life extension."
+    },
+    {
+      "title": "Prescription Oncology Drug Toxicity of Dasatinib",
+      "detail": "Dasatinib is a potent BCR-ABL/Src-family tyrosine kinase inhibitor carrying well-documented risks of cytopenias, pleural effusion, pulmonary hypertension, and bleeding with repeated use. Although intermittent hit-and-run dosing aims to minimize exposure, D+Q is unsuitable for unsupervised off-label self-administration."
+    },
+    {
+      "title": "Early Human D+Q Pilot Trials Remain Small, Open-Label & Mixed",
+      "detail": "Translational Phase 1/2 trials in idiopathic pulmonary fibrosis, diabetic kidney disease, skeletal aging, and early Alzheimer’s disease demonstrated target engagement and safety signals, but randomized controlled Phase 2/3 efficacy for broad age-related frailty remains unestablished (e.g., neutral primary outcomes in recent postmenopausal bone resorption subgroups)."
+    }
+  ]
 }

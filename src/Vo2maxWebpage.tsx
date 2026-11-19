@@ -12,6 +12,7 @@ import { Header } from './components/Header';
 import { Footer } from './components/Footer';
 import { StudyScorecard } from './components/StudyScorecard';
 import { ConclusionsSection } from './components/ConclusionsSection';
+import { LimitationsDisclosure } from './components/LimitationsDisclosure';
 
 export const Vo2maxWebpage: React.FC = () => {
   const [selectedTierId, setSelectedTierId] = useState<string>('elite');
@@ -284,6 +285,13 @@ export const Vo2maxWebpage: React.FC = () => {
             ))}
           </div>
         </section>
+
+        {/* Critical Appraisal & Limitations */}
+        <LimitationsDisclosure
+          paperTitle="Mandsager et al. (2018)"
+          limitations={vo2maxData.limitations}
+          accentColor="blue"
+        />
 
         {/* Standardized Conclusions & Related Research */}
         <ConclusionsSection

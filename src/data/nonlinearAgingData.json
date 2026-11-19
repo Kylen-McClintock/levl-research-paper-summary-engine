@@ -24,10 +24,26 @@
     }
   ],
   "scaleMetrics": [
-    { "value": "81.03%", "label": "Nonlinear vs. 6.6% Linear Age-Associated Molecules", "detail": "9,106 nonlinear features vs. only 749 linear features out of 11,305 significant age-associated molecules/microbes." },
-    { "value": "135,239", "label": "Multi-Omic Biological Features Profiled", "detail": "Spanning 10 distinct molecular & microbial layers (RNA, proteins, metabolites, lipids, cytokines, clinical labs, gut/skin/oral/nasal microbiomes)." },
-    { "value": "5,405", "label": "Longitudinal Human Biospecimens", "detail": "1,440 blood, 1,116 skin, 1,001 oral, 926 stool, and 922 nasal samples (246.5 billion total data points)." },
-    { "value": "44 & 60", "label": "Primary Systemic Molecular Crest Ages", "detail": "Wave 1 (~44 yr) occurs equally in men and women (not just perimenopause); Wave 2 (~60 yr) marks immune, renal & glycemic inflection." }
+    {
+      "value": "81.03%",
+      "label": "Nonlinear vs. 6.6% Linear Age-Associated Molecules",
+      "detail": "9,106 nonlinear features vs. only 749 linear features out of 11,305 significant age-associated molecules/microbes."
+    },
+    {
+      "value": "135,239",
+      "label": "Multi-Omic Biological Features Profiled",
+      "detail": "Spanning 10 distinct molecular & microbial layers (RNA, proteins, metabolites, lipids, cytokines, clinical labs, gut/skin/oral/nasal microbiomes)."
+    },
+    {
+      "value": "5,405",
+      "label": "Longitudinal Human Biospecimens",
+      "detail": "1,440 blood, 1,116 skin, 1,001 oral, 926 stool, and 922 nasal samples (246.5 billion total data points)."
+    },
+    {
+      "value": "44 & 60",
+      "label": "Primary Systemic Molecular Crest Ages",
+      "detail": "Wave 1 (~44 yr) occurs equally in men and women (not just perimenopause); Wave 2 (~60 yr) marks immune, renal & glycemic inflection."
+    }
   ],
   "waves": [
     {
@@ -35,7 +51,12 @@
       "age": "Age ~44 Crest",
       "subtitle": "Mid-Adulthood Metabolic, Lipid, Alcohol/Caffeine & Structural Matrix Shift",
       "sexDistribution": "Identified after adjusting for sex, BMI, insulin resistance & ethnicity in DE-SWAN (confirming it is not driven solely by female perimenopause)",
-      "dominantOmics": ["Plasma Lipidomics", "Metabolomics", "Proteomics", "Skin/Muscle ECM"],
+      "dominantOmics": [
+        "Plasma Lipidomics",
+        "Metabolomics",
+        "Proteomics",
+        "Skin/Muscle ECM"
+      ],
       "keyPathways": [
         {
           "pathway": "Lipid & Unsaturated Fatty Acid Metabolism",
@@ -68,7 +89,12 @@
       "age": "Age ~60 Crest",
       "subtitle": "Late-Adulthood Immune Senescence, Renal Decline, Glycemic & Oxidative Inflection",
       "sexDistribution": "Confirmed in Both Men & Women via Sex-Stratified Clustering (~Age 55–60 Inflection) & DE-SWAN",
-      "dominantOmics": ["Transcriptomics", "Cytokines & Immune", "Clinical Chemistry", "Proteomics & Microbiome"],
+      "dominantOmics": [
+        "Transcriptomics",
+        "Cytokines & Immune",
+        "Clinical Chemistry",
+        "Proteomics & Microbiome"
+      ],
       "keyPathways": [
         {
           "pathway": "Immune Regulation & Inflammaging",
@@ -152,5 +178,19 @@
       "content": "This 246.5-billion-datapoint atlas provides the molecular explanation for why human musculoskeletal injuries, dyslipidemia, and alcohol intolerance spike in the mid-40s while infections, CKD, T2D, and CVD accelerate rapidly after 60."
     }
   ],
-  "protocolImplications": "Translational takeaway: Age-stage-specific preventive protocols should be timed to precede the two major molecular waves. Entering the late 30s/early 40s (Pre-Wave 1): prioritize apoB/lipid optimization, resistance training to preserve muscle/skin ECM, and reductions in alcohol and late-day caffeine intake as hepatic clearance shifts. Entering the mid-50s (Pre-Wave 2): intensify glycemic sensitivity protocols (VO2max/zone-2 + resistance training), monitor renal filtration (Cystatin C / eGFR / BUN), and support immune resilience and DNA repair."
+  "protocolImplications": "Translational takeaway: Age-stage-specific preventive protocols should be timed to precede the two major molecular waves. Entering the late 30s/early 40s (Pre-Wave 1): prioritize apoB/lipid optimization, resistance training to preserve muscle/skin ECM, and reductions in alcohol and late-day caffeine intake as hepatic clearance shifts. Entering the mid-50s (Pre-Wave 2): intensify glycemic sensitivity protocols (VO2max/zone-2 + resistance training), monitor renal filtration (Cystatin C / eGFR / BUN), and support immune resilience and DNA repair.",
+  "limitations": [
+    {
+      "title": "Small, Geographically Concentrated Cohort (n = 108 California Adults)",
+      "detail": "Shen et al. profiled 5,405 dense longitudinal samples, but they came from only 108 participants living in California (aged 25–75 yr) with a median follow-up of 1.7 years (max 6.8 years). Therefore, the age-44 and age-60 inflection crests rely heavily on cross-sectional age-sliding windows stitched across individuals rather than tracking the same people across decades."
+    },
+    {
+      "title": "Potential Lifestyle & Behavioral Confounding Around Ages 44 and 60",
+      "detail": "Observed molecular shifts in alcohol/caffeine metabolism, lipid transport, and muscle/ECM pathways around ages 44 and 60 cannot cleanly separate intrinsic biological aging programs from midlife behavioral transitions (career stress, sleep disruption, changing alcohol intake, retirement, or perimenopause in subsets)."
+    },
+    {
+      "title": "Sparse Representation Above Age 70",
+      "detail": "Because the cohort capped at age 75 with fewer participants in the oldest decade, potential third nonlinear aging waves in the late 70s or 80s (documented in larger plasma proteomics cohorts) could not be statistically resolved."
+    }
+  ]
 }

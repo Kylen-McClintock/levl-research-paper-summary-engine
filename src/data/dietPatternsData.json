@@ -1,0 +1,287 @@
+{
+  "titleBlock": {
+    "headline": "Optimal Dietary Patterns for Healthy Aging: 30-Year Comparison of 8 Diets in 105,015 US Adults",
+    "authors": "Tessier, A.-J., Wang, F., Korat, A.A., Eliassen, A.H., Chavarro, J., Grodstein, F., Li, J., Liang, L., Willett, W.C., Sun, Q., Stampfer, M.J., Hu, F.B. & Guasch-Ferré, M.",
+    "journal": "Nature Medicine",
+    "year": "2025",
+    "doi": "10.1038/s41591-025-03570-5",
+    "pmid": "40128348",
+    "pmcid": "PMC12092270",
+    "summary": "Following 105,015 health professionals (70,091 women in NHS; 34,924 men in HPFS) over 30 years (1986–2016), only 9,771 (9.3%) achieved multidimensional healthy aging—reaching age 70 free of 11 major chronic diseases with intact cognitive, physical, and mental health. Higher long-term adherence to all eight healthy dietary patterns boosted healthy aging odds (Q5 vs. Q1 OR 1.45–1.86), led by the Alternative Healthy Eating Index (AHEI: OR 1.86 at age 70; OR 2.24 at age 75), whereas the highest quintile of ultraprocessed food (UPF) intake cut healthy aging odds by 32%."
+  },
+  "studyOverview": [
+    {
+      "title": "The Question",
+      "content": "Which long-term midlife dietary pattern best promotes holistic healthy aging—simultaneously preserving cognitive function, physical mobility, mental health, and freedom from 11 major chronic diseases into the eighth decade—and how do plant-forward vs. strict plant-based indices and ultraprocessed foods compare?"
+    },
+    {
+      "title": "What They Did",
+      "content": "Evaluated repeated validated >130-item food frequency questionnaires (every 4 years from 1986 to 2010, imposing a 6-year lag before 2016 outcome ascertainment) across N = 105,015 baseline disease-free US adults (mean age 53 ± 8 yr; 66% women), scoring 8 energy-adjusted dietary patterns (AHEI, aMED, DASH, MIND, hPDI, PHDI, rEDIH, rEDIP) plus NOVA ultraprocessed food (% energy) against composite healthy aging at ages 70 and 75."
+    },
+    {
+      "title": "What They Found",
+      "content": "All 8 healthy dietary patterns significantly raised odds of healthy aging (all P < 0.0001), ranked AHEI > rEDIH > aMED > DASH > PHDI > MIND > rEDIP > hPDI. Top-quintile AHEI delivered an 86% higher odds at age 70 (OR 1.86; 95% CI 1.71–2.01) and 2.24× odds at age 75 (95% CI 2.01–2.50), while strictly plant-only scoring (hPDI) ranked lowest (OR 1.45; 95% CI 1.35–1.57) and top-quintile UPF intake lowered healthy aging odds by 32% (95% CI 27–37%)."
+    }
+  ],
+  "healthyAgingDomains": [
+    {
+      "id": "composite",
+      "label": "Composite Healthy Aging (All 5 Criteria)",
+      "achievedCount": 9771,
+      "achievedPct": 9.3,
+      "cohortSplit": "7,602 (10.8%) women in NHS • 2,169 (6.2%) men in HPFS",
+      "topDiet": "AHEI-2010",
+      "topOr": "OR 1.86 (95% CI 1.71–2.01)",
+      "lowestDiet": "hPDI (OR 1.45, 95% CI 1.35–1.57)",
+      "age75Note": "At an age-75 threshold, AHEI reached OR 2.24 (95% CI 2.01–2.50)—more than doubling healthy aging odds.",
+      "definition": "Simultaneous survival to age ≥70 free of all 11 major chronic diseases, with intact cognitive, physical, and mental health."
+    },
+    {
+      "id": "survival70",
+      "label": "Surviving to Age ≥70 Years",
+      "achievedCount": 39769,
+      "achievedPct": 37.9,
+      "cohortSplit": "39,769 of 105,015 participants reached age 70 by 2016",
+      "topDiet": "PHDI (Planetary Health Diet Index)",
+      "topOr": "OR 2.17 (95% CI 2.05–2.30)",
+      "lowestDiet": "hPDI (OR 1.33, 95% CI 1.26–1.41)",
+      "age75Note": "Deceased participants were explicitly retained as 'usual agers' to avoid survivorship selection bias.",
+      "definition": "Vital status verified via state registries, National Death Index, and next-of-kin follow-up through 2016."
+    },
+    {
+      "id": "cognitive",
+      "label": "Intact Cognitive Function",
+      "achievedCount": 35555,
+      "achievedPct": 33.9,
+      "cohortSplit": "35,555 participants met intact cognitive criteria",
+      "topDiet": "PHDI (Planetary Health Diet Index)",
+      "topOr": "OR 1.65 (95% CI 1.57–1.74)",
+      "lowestDiet": "hPDI (OR 1.22, 95% CI 1.15–1.28)",
+      "age75Note": "Added unsaturated fats (PUFAs), fruits, berries, leafy greens, and whole grains strongly tracked with cognitive preservation.",
+      "definition": "≤1 subjective cognitive concern on the validated 7-item (NHS, 2014) or 6-item (HPFS, 2016) Subjective Cognitive Decline scale."
+    },
+    {
+      "id": "physical",
+      "label": "Intact Physical Function",
+      "achievedCount": 29543,
+      "achievedPct": 28.1,
+      "cohortSplit": "29,543 participants maintained high mobility",
+      "topDiet": "AHEI-2010",
+      "topOr": "OR 2.30 (95% CI 2.16–2.44)",
+      "lowestDiet": "rEDIP (OR 1.38, 95% CI 1.30–1.46)",
+      "age75Note": "Largest single-domain effect size across the entire study (2.30× higher odds for top-quintile AHEI).",
+      "definition": "SF-36 10-item physical subscale: zero limitations in moderate daily tasks (stairs, walking >1 mile, bathing) and minimal limits in vigorous lifting/running."
+    },
+    {
+      "id": "mental",
+      "label": "Intact Mental Health",
+      "achievedCount": 27842,
+      "achievedPct": 26.5,
+      "cohortSplit": "27,842 participants remained free of depressive symptoms",
+      "topDiet": "AHEI-2010",
+      "topOr": "OR 2.03 (95% CI 1.92–2.15)",
+      "lowestDiet": "hPDI (OR 1.37, 95% CI 1.30–1.45)",
+      "age75Note": "Anti-inflammatory and low-glycemic whole-food patterns robustly preserved late-life mood independent of baseline depression history.",
+      "definition": "Score ≤1 on the 15-item Geriatric Depression Scale (GDS-15; median threshold across both cohorts)."
+    },
+    {
+      "id": "diseaseFree",
+      "label": "Free of 11 Major Chronic Diseases",
+      "achievedCount": 23908,
+      "achievedPct": 22.8,
+      "cohortSplit": "23,908 avoided all 11 physician-confirmed diagnoses",
+      "topDiet": "rEDIH (Reversed Hyperinsulinemic Diet)",
+      "topOr": "OR 1.75 (95% CI 1.65–1.87)",
+      "lowestDiet": "hPDI (OR 1.32, 95% CI 1.25–1.40)",
+      "age75Note": "Highlights chronic postprandial hyperinsulinemia as the primary dietary accelerator of chronic cardiometabolic and neoplastic morbidity.",
+      "definition": "Physician-verified absence of cancer (non-melanoma skin excluded), T2D, MI, CAD, CHF, stroke, kidney failure, COPD, Parkinson's, MS, and ALS."
+    }
+  ],
+  "dietaryPatterns": [
+    {
+      "id": "ahei",
+      "rank": 1,
+      "name": "AHEI-2010",
+      "fullName": "Alternative Healthy Eating Index",
+      "scale": "0–110 (11 components)",
+      "q1Score": "41.5 ± 4.2",
+      "q5Score": "68.6 ± 4.6",
+      "q1HealthyPct": 5.6,
+      "q5HealthyPct": 13.7,
+      "headlineOr": "OR 1.86 (70 yr) • OR 2.24 (75 yr)",
+      "bestDomains": "Overall Healthy Aging (#1), Physical Function (OR 2.30), Mental Health (OR 2.03)",
+      "emphasis": "Fruits, vegetables, whole grains, nuts/legumes, long-chain omega-3s & PUFAs; penalizes trans fats, sodium, sugar-sweetened beverages, and red/processed meats."
+    },
+    {
+      "id": "redih",
+      "rank": 2,
+      "name": "rEDIH",
+      "fullName": "Reversed Empirical Dietary Index for Hyperinsulinemia",
+      "scale": "18 biomarker-weighted factors (reversed)",
+      "q1Score": "-0.6 ± 0.2",
+      "q5Score": "0.0 ± 0.1",
+      "q1HealthyPct": 5.5,
+      "q5HealthyPct": 13.5,
+      "headlineOr": "#2 Overall • Disease-Free #1 (OR 1.75)",
+      "bestDomains": "Free of 11 Major Chronic Diseases (OR 1.75); consistent across both sexes (no sex interaction)",
+      "emphasis": "Empirically weighted against fasting C-peptide (insulinemic potential): emphasizes coffee, leafy greens, whole fruits, and high-fat dairy/wine while minimizing refined grains, French fries, sugary drinks, and red/processed meat."
+    },
+    {
+      "id": "amed",
+      "rank": 3,
+      "name": "aMED",
+      "fullName": "Alternative Mediterranean Diet",
+      "scale": "0–9 (9 components)",
+      "q1Score": "2.2 ± 0.6",
+      "q5Score": "6.3 ± 0.6",
+      "q1HealthyPct": 6.4,
+      "q5HealthyPct": 12.5,
+      "headlineOr": "#3 Overall (~+62% odds in Discussion)",
+      "bestDomains": "Balanced cardiometabolic & functional protection across all 5 domains",
+      "emphasis": "High MUFA:SFA ratio (olive oil), fish, vegetables, legumes, fruits, nuts, whole grains, moderate alcohol, and low red/processed meat."
+    },
+    {
+      "id": "dash",
+      "rank": 4,
+      "name": "DASH",
+      "fullName": "Dietary Approaches to Stop Hypertension",
+      "scale": "8–40 (8 components)",
+      "q1Score": "18.1 ± 1.8",
+      "q5Score": "29.5 ± 1.7",
+      "q1HealthyPct": 7.7,
+      "q5HealthyPct": 10.2,
+      "headlineOr": "#4 Overall (significantly outperformed hPDI)",
+      "bestDomains": "Vascular aging, hypertension control & physical preservation",
+      "emphasis": "High fruits, vegetables, nuts/legumes, whole grains, and low-fat dairy; strictly minimizes sodium, sweetened beverages, and red/processed meat."
+    },
+    {
+      "id": "phdi",
+      "rank": 5,
+      "name": "PHDI",
+      "fullName": "Planetary Health Diet Index (EAT-Lancet)",
+      "scale": "0–140 (15 components)",
+      "q1Score": "65.2 ± 5.1",
+      "q5Score": "93.4 ± 5.1",
+      "q1HealthyPct": 5.8,
+      "q5HealthyPct": 13.6,
+      "headlineOr": "#5 Overall • Cognitive #1 (OR 1.65) & Age-70 #1 (OR 2.17)",
+      "bestDomains": "Intact Cognitive Health (OR 1.65) and Surviving to Age 70 (OR 2.17)",
+      "emphasis": "Plant-forward sustainability matrix emphasizing soy/non-soy legumes, nuts, unsaturated plant oils, whole grains, fruits/vegetables, and moderate fish/poultry/dairy with minimal red meat."
+    },
+    {
+      "id": "mind",
+      "rank": 6,
+      "name": "MIND",
+      "fullName": "Mediterranean-DASH for Neurodegenerative Delay",
+      "scale": "0–15 (15 components)",
+      "q1Score": "6.0 ± 0.6",
+      "q5Score": "9.6 ± 0.6",
+      "q1HealthyPct": 5.3,
+      "q5HealthyPct": 13.0,
+      "headlineOr": "#6 Overall (P < 0.0001 across all domains)",
+      "bestDomains": "Strong neuroprotective & functional profile (berries + leafy greens)",
+      "emphasis": "10 brain-protective foods (leafy greens, berries, nuts, olive oil, fish, beans, poultry, whole grains) while penalizing butter, cheese, pastries, fried foods, and red meat."
+    },
+    {
+      "id": "redip",
+      "rank": 7,
+      "name": "rEDIP",
+      "fullName": "Reversed Empirical Dietary Inflammatory Pattern",
+      "scale": "18 biomarker-weighted factors (reversed)",
+      "q1Score": "-0.3 ± 0.2",
+      "q5Score": "0.4 ± 0.2",
+      "q1HealthyPct": 5.5,
+      "q5HealthyPct": 13.1,
+      "headlineOr": "#7 Overall (Physical Function OR 1.38)",
+      "bestDomains": "Suppresses chronic CRP/IL-6/TNFα-R2 inflammation; sex-consistent",
+      "emphasis": "Derived from plasma inflammatory markers; favors leafy greens, dark yellow vegetables, tea/coffee, and limits refined carbohydrates, sugary drinks, and red/processed meats."
+    },
+    {
+      "id": "hpdi",
+      "rank": 8,
+      "name": "hPDI",
+      "fullName": "Healthful Plant-Based Diet Index",
+      "scale": "18–90 (18 components)",
+      "q1Score": "47.0 ± 2.4",
+      "q5Score": "62.8 ± 2.9",
+      "q1HealthyPct": 8.0,
+      "q5HealthyPct": 11.2,
+      "headlineOr": "OR 1.45 (95% CI 1.35–1.57) — Lowest of 8",
+      "bestDomains": "Significant across all domains, but statistically outperformed by AHEI, aMED, DASH, PHDI & rEDIH",
+      "emphasis": "Uniquely assigns negative weights to ALL animal foods—including fish and low-fat dairy—suggesting moderate healthy animal foods add value for late-life physical and cognitive resilience."
+    }
+  ],
+  "foodAndSubgroupRows": [
+    {
+      "category": "Strongly Protective Food Groups",
+      "finding": "Fruits (overall & berries), vegetables (leafy greens & dark yellow), whole grains, added unsaturated fats (PUFAs), nuts, legumes, and low-fat dairy",
+      "detail": "Consistently linked to higher odds across all 5 healthy aging domains (FDR < 0.05; 90th vs. 10th percentile). Added PUFAs stood out for age-70 survival, physical mobility, and cognition."
+    },
+    {
+      "category": "Detrimental Food Groups & UPFs",
+      "finding": "Trans fats, sodium, sugar-sweetened beverages, total/red/processed meats, liquor, and NOVA Ultraprocessed Foods (-32% odds, 95% CI 27–37%)",
+      "detail": "Highest-quintile UPF intake lowered odds of overall healthy aging AND every single domain individually (cognition, physical, mental, disease-free, and age-70 survival)."
+    },
+    {
+      "category": "Sex Interaction (Women > Men)",
+      "finding": "Significant in both sexes, but stronger in women for AHEI (P = 0.022), MIND (P = 0.001), hPDI (P = 0.002), PHDI (P = 0.0008), aMED & DASH",
+      "detail": "Only rEDIH and rEDIP showed completely uniform effect sizes across women and men (no sex interaction)."
+    },
+    {
+      "category": "High-Risk Lifestyle Subgroups",
+      "finding": "Stronger relative dietary protection in smokers (P int 0.047 to <0.0001), BMI > 25 kg/m² (P int 0.042 to <0.0001), and lower physical activity (P int 0.038 to <0.0001)",
+      "detail": "High diet quality partially buffers metabolic and oxidative risk in overweight, less active, or smoking adults—with zero interaction by ancestry (European vs. non-European)."
+    }
+  ],
+  "keyFindings": [
+    {
+      "title": "Only 9.3% Achieved True Healthy Aging",
+      "desc": "Across 105,015 health professionals followed for 30 years, 37.9% reached age 70, yet only 9.3% (9,771) did so free of 11 chronic diseases with intact cognition, mobility, and mental health."
+    },
+    {
+      "title": "AHEI-2010 Led at Both Age 70 and Age 75",
+      "desc": "Top-quintile AHEI boosted healthy aging odds by +86% at age 70 (OR 1.86, 13.7% vs. 5.6% unadjusted) and +124% at age 75 (OR 2.24, 95% CI 2.01–2.50)."
+    },
+    {
+      "title": "Plant-Rich Plus Moderate Healthy Animal Foods Beat Strict Plant-Only Scoring",
+      "desc": "Because hPDI penalizes fish and low-fat dairy, it ranked 8th of 8 (OR 1.45), significantly below AHEI, aMED, DASH, PHDI, and rEDIH."
+    },
+    {
+      "title": "Ultraprocessed Foods Eroded Every Aging Domain",
+      "desc": "Top-quintile NOVA UPF consumption cut overall healthy aging odds by 32% (95% CI 27–37%), independently impairing physical, cognitive, and mental health."
+    }
+  ],
+  "limitations": [
+    {
+      "title": "Observational Design & Residual Confounding Despite 6-Year Lag",
+      "detail": "Although repeated FFQs (1986–2010), a 6-year exposure-outcome lag, extensive multivariable adjustment, and E-values mitigate bias, observational cohorts cannot fully rule out reverse causation or unmeasured environmental and behavioral confounders."
+    },
+    {
+      "title": "Self-Reported Cognitive, Physical & Dietary Instruments",
+      "detail": "Dietary intake came from self-reported food frequency questionnaires, and cognitive (Subjective Cognitive Decline) and physical (SF-36) domains relied on validated questionnaires rather than objective neuropsychological testing, gait speed, or grip-strength measurements."
+    },
+    {
+      "title": "US Health-Professional Cohort Generalizability (~94–95% European Ancestry)",
+      "detail": "Participants in NHS and HPFS were predominantly European-ancestry US nurses and health professionals with relatively high health literacy and socioeconomic status. While ancestry interaction tests were null, replication in racially and socioeconomically diverse global populations remains essential."
+    },
+    {
+      "title": "Exclusion of 34,321 Participants Missing Healthy Aging Assessment",
+      "detail": "After excluding baseline disease, implausible energy intakes, and missing outcome assessments (n = 34,321), selective non-response could influence absolute prevalence estimates (9.3%), though deceased individuals were rigorously retained as usual agers."
+    }
+  ],
+  "conclusions": [
+    {
+      "title": "One Universal Core Beats Dietary Tribalism",
+      "content": "Every top-performing pattern (AHEI, rEDIH, aMED, DASH, PHDI, MIND) shares a common nutritional backbone: abundant vegetables, fruits/berries, whole grains, legumes, nuts, and unsaturated fats paired with low trans fats, sodium, sugary drinks, UPFs, and red/processed meats."
+    },
+    {
+      "title": "Match Diet Priorities to Individual Aging Vulnerabilities",
+      "content": "While AHEI maximized overall healthy aging, physical mobility (OR 2.30), and mental health (OR 2.03), the insulin-minimizing rEDIH pattern led chronic-disease prevention (OR 1.75) and the plant-forward PHDI led cognitive preservation (OR 1.65) and survival to 70 (OR 2.17)."
+    },
+    {
+      "title": "Midlife Adherence Compounds Into Late-Life Resilience",
+      "content": "Measured from mean age 53 over 30 years, cumulative midlife diet quality produced even larger survival separation at age 75 (OR 2.24) than at age 70 (OR 1.86)—and conferred the greatest relative protection in adults with higher baseline risk (BMI > 25, smokers, lower activity)."
+    }
+  ],
+  "protocolImplications": "Translational takeaway: Structure daily nutrition around the AHEI/Mediterranean/PHDI core—emphasizing leafy greens, berries, whole grains, legumes, nuts, extra-virgin olive oil/PUFAs, fatty fish, and fermented/low-fat dairy—while cutting NOVA ultraprocessed foods, sugar-sweetened beverages, excess sodium, and processed red meats. Including moderate healthy animal protein (fish, low-fat dairy/yogurt) alongside predominantly plant foods outperformed strict animal-excluding scoring (hPDI) for preserving late-life physical and cognitive capacity."
+}

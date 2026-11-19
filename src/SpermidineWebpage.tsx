@@ -13,6 +13,7 @@ import { Header } from './components/Header';
 import { Footer } from './components/Footer';
 import { StudyScorecard } from './components/StudyScorecard';
 import { ConclusionsSection } from './components/ConclusionsSection';
+import { LimitationsDisclosure } from './components/LimitationsDisclosure';
 
 export const SpermidineWebpage: React.FC = () => {
   const [selectedSpeciesId, setSelectedSpeciesId] = useState<string>('humans');
@@ -251,6 +252,13 @@ export const SpermidineWebpage: React.FC = () => {
             ))}
           </div>
         </section>
+
+        {/* Critical Appraisal & Limitations */}
+        <LimitationsDisclosure
+          paperTitle="Hofer et al. (2024)"
+          limitations={spermidineData.limitations}
+          accentColor="teal"
+        />
 
         {/* Standardized Conclusions & Related Research */}
         <ConclusionsSection

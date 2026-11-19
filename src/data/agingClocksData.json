@@ -18,10 +18,22 @@
     "Researchers profiled 2,916 plasma proteins (Olink Explore 3072) to train LightGBM models for 1 organismal clock (240 proteins) and 10 organ-specific clocks across 48,393 participants in the UK Biobank (n = 43,616), China Kadoorie Biobank (n = 3,977), and US Nurses' Health Study (n = 800)."
   ],
   "studyOverview": [
-    { "label": "Objective", "value": "Develop and externally validate 10 organ-specific and 1 organismal proteomic aging clocks to predict incident chronic diseases, multimorbidity, and mortality." },
-    { "label": "Design", "value": "LightGBM + Boruta feature selection on 2,916 Olink plasma proteins (418 organ-enriched via GTEx)." },
-    { "label": "Participants", "value": "n = 48,393 total: UK Biobank (n = 43,616), China CKB (n = 3,977), and US NHS (n = 800)." },
-    { "label": "Assessments", "value": "Plasma proteomics, brain MRI structure, GWAS (29,629 participants), lifestyle factors, and 11–30 yr disease/mortality follow-up." }
+    {
+      "label": "Objective",
+      "value": "Develop and externally validate 10 organ-specific and 1 organismal proteomic aging clocks to predict incident chronic diseases, multimorbidity, and mortality."
+    },
+    {
+      "label": "Design",
+      "value": "LightGBM + Boruta feature selection on 2,916 Olink plasma proteins (418 organ-enriched via GTEx)."
+    },
+    {
+      "label": "Participants",
+      "value": "n = 48,393 total: UK Biobank (n = 43,616), China CKB (n = 3,977), and US NHS (n = 800)."
+    },
+    {
+      "label": "Assessments",
+      "value": "Plasma proteomics, brain MRI structure, GWAS (29,629 participants), lifestyle factors, and 11–30 yr disease/mortality follow-up."
+    }
   ],
   "scorecardOverview": [
     {
@@ -38,10 +50,22 @@
     }
   ],
   "keyFindings": [
-    { "title": "Predictive Power", "desc": "Organ-specific age gaps significantly predicted 121 of 187 organ-disease pairs (65% after FDR correction), outperforming whole-body organismal clocks and established clinical risk scores." },
-    { "title": "Brain Aging & APOE4 Resilience", "desc": "The brain aging clock had the strongest link to all-cause mortality (HR = 1.44 per 1-SD) and stratified Alzheimer's risk across APOE haplotypes—with a super-youthful brain conferring resilience even in APOE4 carriers." },
-    { "title": "Cross-Ancestry Robustness", "desc": "Validated across UK (n = 43,616), Chinese (n = 3,977), and US (n = 800) cohorts with cross-cohort correlation r = 0.93–0.98, plus parsimonious 5–20 protein panels for clinical translation." },
-    { "title": "Genetic & Lifestyle Modifiability", "desc": "GWAS mapped brain aging to 38 SNPs (including GABBR1 and ECM1), while healthy sleep, physical activity, oily fish, and non-smoking significantly decelerated brain, intestine, and pancreas aging." }
+    {
+      "title": "Predictive Power",
+      "desc": "Organ-specific age gaps significantly predicted 121 of 187 organ-disease pairs (65% after FDR correction), outperforming whole-body organismal clocks and established clinical risk scores."
+    },
+    {
+      "title": "Brain Aging & APOE4 Resilience",
+      "desc": "The brain aging clock had the strongest link to all-cause mortality (HR = 1.44 per 1-SD) and stratified Alzheimer's risk across APOE haplotypes—with a super-youthful brain conferring resilience even in APOE4 carriers."
+    },
+    {
+      "title": "Cross-Ancestry Robustness",
+      "desc": "Validated across UK (n = 43,616), Chinese (n = 3,977), and US (n = 800) cohorts with cross-cohort correlation r = 0.93–0.98, plus parsimonious 5–20 protein panels for clinical translation."
+    },
+    {
+      "title": "Genetic & Lifestyle Modifiability",
+      "desc": "GWAS mapped brain aging to 38 SNPs (including GABBR1 and ECM1), while healthy sleep, physical activity, oily fish, and non-smoking significantly decelerated brain, intestine, and pancreas aging."
+    }
   ],
   "organProfiles": [
     {
@@ -141,14 +165,33 @@
     "maxY": 8,
     "step": 2,
     "points": [
-      { "label": "0 Aged\nOrgans", "y": 1.0 },
-      { "label": "1-2\nOrgans", "y": 1.7, "asterisk": "***" },
-      { "label": "3-4\nOrgans", "y": 3.8, "asterisk": "***" },
-      { "label": "5+\nOrgans", "y": 7.8, "asterisk": "***" }
+      {
+        "label": "0 Aged\nOrgans",
+        "y": 1
+      },
+      {
+        "label": "1-2\nOrgans",
+        "y": 1.7,
+        "asterisk": "***"
+      },
+      {
+        "label": "3-4\nOrgans",
+        "y": 3.8,
+        "asterisk": "***"
+      },
+      {
+        "label": "5+\nOrgans",
+        "y": 7.8,
+        "asterisk": "***"
+      }
     ],
     "callout": {
-      "messages": ["Participants with 5+ extremely aged organs face a 7.8-fold higher all-cause mortality risk."],
-      "legend": ["*** q < 0.001"]
+      "messages": [
+        "Participants with 5+ extremely aged organs face a 7.8-fold higher all-cause mortality risk."
+      ],
+      "legend": [
+        "*** q < 0.001"
+      ]
     }
   },
   "dementiaLineChart": {
@@ -159,14 +202,33 @@
     "maxY": 5,
     "step": 1,
     "points": [
-      { "label": "0 Aged\nOrgans", "y": 1.0 },
-      { "label": "1-2\nOrgans", "y": 1.4, "asterisk": "***" },
-      { "label": "3-4\nOrgans", "y": 2.4, "asterisk": "***" },
-      { "label": "5+\nOrgans", "y": 4.1, "asterisk": "***" }
+      {
+        "label": "0 Aged\nOrgans",
+        "y": 1
+      },
+      {
+        "label": "1-2\nOrgans",
+        "y": 1.4,
+        "asterisk": "***"
+      },
+      {
+        "label": "3-4\nOrgans",
+        "y": 2.4,
+        "asterisk": "***"
+      },
+      {
+        "label": "5+\nOrgans",
+        "y": 4.1,
+        "asterisk": "***"
+      }
     ],
     "callout": {
-      "messages": ["Having 5+ extremely aged organs increases incident dementia risk by 4.1-fold."],
-      "legend": ["*** q < 0.001"]
+      "messages": [
+        "Having 5+ extremely aged organs increases incident dementia risk by 4.1-fold."
+      ],
+      "legend": [
+        "*** q < 0.001"
+      ]
     }
   },
   "youthfulMortalityLineChart": {
@@ -177,14 +239,33 @@
     "maxY": 1.2,
     "step": 0.3,
     "points": [
-      { "label": "0 Youthful\nOrgans", "y": 1.0 },
-      { "label": "1-2\nOrgans", "y": 0.75, "asterisk": "-25%" },
-      { "label": "3-4\nOrgans", "y": 0.60, "asterisk": "-40%" },
-      { "label": "5+\nOrgans", "y": 0.40, "asterisk": "-60%" }
+      {
+        "label": "0 Youthful\nOrgans",
+        "y": 1
+      },
+      {
+        "label": "1-2\nOrgans",
+        "y": 0.75,
+        "asterisk": "-25%"
+      },
+      {
+        "label": "3-4\nOrgans",
+        "y": 0.6,
+        "asterisk": "-40%"
+      },
+      {
+        "label": "5+\nOrgans",
+        "y": 0.4,
+        "asterisk": "-60%"
+      }
     ],
     "callout": {
-      "messages": ["Participants with 5+ super-youthful organs experience a 60% reduction in all-cause mortality (HR = 0.40)."],
-      "legend": ["q < 0.001"]
+      "messages": [
+        "Participants with 5+ super-youthful organs experience a 60% reduction in all-cause mortality (HR = 0.40)."
+      ],
+      "legend": [
+        "q < 0.001"
+      ]
     }
   },
   "youthfulDementiaLineChart": {
@@ -195,14 +276,33 @@
     "maxY": 1.2,
     "step": 0.3,
     "points": [
-      { "label": "0 Youthful\nOrgans", "y": 1.0 },
-      { "label": "1-2\nOrgans", "y": 0.81, "asterisk": "-19%" },
-      { "label": "3-4\nOrgans", "y": 0.51, "asterisk": "-49%" },
-      { "label": "5+\nOrgans", "y": 0.25, "asterisk": "-75%" }
+      {
+        "label": "0 Youthful\nOrgans",
+        "y": 1
+      },
+      {
+        "label": "1-2\nOrgans",
+        "y": 0.81,
+        "asterisk": "-19%"
+      },
+      {
+        "label": "3-4\nOrgans",
+        "y": 0.51,
+        "asterisk": "-49%"
+      },
+      {
+        "label": "5+\nOrgans",
+        "y": 0.25,
+        "asterisk": "-75%"
+      }
     ],
     "callout": {
-      "messages": ["Having 5+ super-youthful organs reduces incident dementia risk by 75% (HR = 0.25)."],
-      "legend": ["q < 0.001"]
+      "messages": [
+        "Having 5+ super-youthful organs reduces incident dementia risk by 75% (HR = 0.25)."
+      ],
+      "legend": [
+        "q < 0.001"
+      ]
     }
   },
   "conclusions": [
@@ -222,6 +322,20 @@
     {
       "title": "Dose-Dependent Risk vs. Youthful Resilience",
       "content": "Accumulating 1–2, 3–4, or 5+ extremely aged organs raises mortality risk 1.7x, 3.8x, and 7.8x; conversely, having 1–2, 3–4, or 5+ super-youthful organs lowers mortality by 25%, 40%, and 60% and dementia by 19%, 49%, and 75%."
+    }
+  ],
+  "limitations": [
+    {
+      "title": "Observational Biobank Architecture & Residual Confounding",
+      "detail": "While externally validated across UK Biobank, China Kadoorie Biobank, and US Nurses’ Health Study (n = 48,393), associations between organ age gaps, lifestyle factors, and incident disease/mortality remain observational; Mendelian randomization and interventional RCTs are needed to confirm whether shifting specific plasma proteins causally extends organ survival."
+    },
+    {
+      "title": "Plasma Olink Proteome Is an Indirect Proxy for Organ Parenchyma",
+      "detail": "Organ-specific clocks rely on circulating proteins classified as organ-enriched via GTEx bulk tissue RNA expression. Plasma abundance can be influenced by renal clearance, vascular permeability, liver synthesis, or acute subclinical inflammation rather than true parenchymal cellular aging."
+    },
+    {
+      "title": "Assay Cost & Standardization Barriers to Routine Clinical Use",
+      "detail": "High-plex Olink Explore 3072 plasma proteomics is currently a research-grade platform with batch-normalization requirements; validating compact, clinically calibrated targeted protein panels will be necessary before widespread clinical deployment."
     }
   ]
 }

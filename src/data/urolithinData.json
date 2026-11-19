@@ -119,5 +119,19 @@
       "content": "Subsequent double-blind human RCTs at 500–1,000 mg/day confirmed that Urolithin A upregulates skeletal muscle mitochondrial gene signatures, decreases plasma acylcarnitines and C-reactive protein, and improves muscular strength and endurance."
     }
   ],
-  "protocolImplications": "In human randomized controlled trials, oral Urolithin A at 500 mg to 1,000 mg once daily for 4 months consistently reduced plasma acylcarnitines (biomarkers of mitochondrial beta-oxidation efficiency) and improved muscle endurance and leg strength, independent of baseline gut microbiome composition. Combining mitophagy activation with Zone 2 aerobic training and resistance exercise synergistically supports both mitochondrial clearance (mitophagy) and synthesis (biogenesis)."
+  "protocolImplications": "In human randomized controlled trials, oral Urolithin A at 500 mg to 1,000 mg once daily for 4 months consistently reduced plasma acylcarnitines (biomarkers of mitochondrial beta-oxidation efficiency) and improved muscle endurance and leg strength, independent of baseline gut microbiome composition. Combining mitophagy activation with Zone 2 aerobic training and resistance exercise synergistically supports both mitochondrial clearance (mitophagy) and synthesis (biogenesis).",
+  "limitations": [
+    {
+      "title": "Lifespan Extension Proven in C. elegans, Not Yet in Mammals",
+      "detail": "Ryu et al. (2016) demonstrated a +45.4% median lifespan extension in C. elegans and striking running-endurance (+42%) and grip-strength (+57%) gains in aged rodents, but mammalian median or maximum lifespan extension by Urolithin A has not been established in mice or NIA ITP trials."
+    },
+    {
+      "title": "Subsequent Human RCTs Show Modest Muscle & Biomarker Gains (Not Hard Survival)",
+      "detail": "Follow-up 4-month human Phase 2 RCTs (500–1,000 mg/day) confirmed improved mitochondrial gene signatures, lower plasma acylcarnitines, and ~10–12% improvements in leg strength or endurance in select subgroups, though several primary functional endpoints (e.g., 6-minute walk distance) did not reach statistical significance in every trial."
+    },
+    {
+      "title": "Industry Sponsorship & High Cost of Direct Postbiotic Supplementation",
+      "detail": "The foundational discovery and subsequent clinical trials were heavily supported by Amazentis (developer of Mitopure), warranting independent academic replication, and direct 500–1,000 mg/day supplementation remains relatively expensive compared with exercise-driven mitochondrial remodeling."
+    }
+  ]
 }

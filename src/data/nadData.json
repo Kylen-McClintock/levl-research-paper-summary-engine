@@ -107,5 +107,19 @@
       "content": "Replenishing intracellular NAD+ with NMN for just 7 days in 22-month-old mice extinguished pseudohypoxia and restored mitochondrial OXPHOS stoichiometry and bioenergetics in a SIRT1-dependent manner."
     }
   ],
-  "protocolImplications": "Oral intact NAD+ has poor direct cellular bioavailability because gut and endothelial ectoenzymes (CD38, CD73, ENPP) hydrolyze its pyrophosphate bond into nicotinamide (NAM), Nicotinamide Riboside (NR), and Nicotinamide Mononucleotide (NMN). Translational protocols therefore utilize bioavailable precursors (NR or NMN, typically 250–1,000 mg/day in human clinical trials) alongside NAMPT-activating stimuli—high-intensity interval training (HIIT), endurance exercise, and circadian fasting—while minimizing chronic CD38-driven NAD+ consumption caused by systemic inflammation."
+  "protocolImplications": "Oral intact NAD+ has poor direct cellular bioavailability because gut and endothelial ectoenzymes (CD38, CD73, ENPP) hydrolyze its pyrophosphate bond into nicotinamide (NAM), Nicotinamide Riboside (NR), and Nicotinamide Mononucleotide (NMN). Translational protocols therefore utilize bioavailable precursors (NR or NMN, typically 250–1,000 mg/day in human clinical trials) alongside NAMPT-activating stimuli—high-intensity interval training (HIIT), endurance exercise, and circadian fasting—while minimizing chronic CD38-driven NAD+ consumption caused by systemic inflammation.",
+  "limitations": [
+    {
+      "title": "Acute 7-Day Intraperitoneal NMN in Male Mice Only—No Lifespan Data",
+      "detail": "Gomes et al. (2013) administered 500 mg/kg/day NMN via intraperitoneal injection for 7 days in 22-month-old male C57BL/6J mice to establish the SIRT1–VHL–HIF-1α–c-Myc molecular axis. No survival/lifespan curves or female cohorts were tested, and later NIA ITP testing of oral nicotinamide riboside (NR) failed to extend mouse lifespan."
+    },
+    {
+      "title": "Translational Discrepancy Between Murine Muscle Rescue & Human Precursor RCTs",
+      "detail": "While oral NR and NMN reliably raise human whole-blood NAD+ by 40–140%, randomized clinical trials in older humans have yielded inconsistent or null results for skeletal muscle mitochondrial respiration, insulin sensitivity, and physical performance compared with the dramatic 7-day mouse reversal."
+    },
+    {
+      "title": "Downstream CD38 Consumption & Methyl-Donor Depletion Not Addressed by Precursors Alone",
+      "detail": "In inflamed aged tissues, upregulated CD38 ectoenzyme rapidly degrades NAD+ and NMN into nicotinamide, which must be methylated for excretion via NNMT—suggesting precursor dosing without curbing chronic inflammaging/CD38 activity may face a physiological ceiling."
+    }
+  ]
 }

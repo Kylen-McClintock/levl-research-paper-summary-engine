@@ -123,5 +123,19 @@
       "content": "Directly explains the prospective Bruneck cohort finding (Kiechl et al., Am J Clin Nutr 2018) that humans in the highest tertile of dietary spermidine intake experience a ~5.7-year survival advantage and lower cardiovascular mortality."
     }
   ],
-  "protocolImplications": "Translational takeaway: To maximize autophagic flux and cardiovascular rejuvenation, pair intermittent fasting or time-restricted feeding (14–16 hr overnight fasts or periodic 24 hr fasts) with spermidine-rich whole foods—wheat germ, natto (fermented soybeans), aged cheeses, shiitake/maitake mushrooms, green peas, and legumes—targeting ≥15–20 mg/day of dietary spermidine."
+  "protocolImplications": "Translational takeaway: To maximize autophagic flux and cardiovascular rejuvenation, pair intermittent fasting or time-restricted feeding (14–16 hr overnight fasts or periodic 24 hr fasts) with spermidine-rich whole foods—wheat germ, natto (fermented soybeans), aged cheeses, shiitake/maitake mushrooms, green peas, and legumes—targeting ≥15–20 mg/day of dietary spermidine.",
+  "limitations": [
+    {
+      "title": "Human Data Measure Endogenous Polyamine Surges, Not Lifespan",
+      "detail": "Across the 4 human fasting cohorts (Buchinger, 16:8 IF, alternate-day fasting, and broth/juice fasting), Hofer et al. demonstrated reproducible +40–50% surges in endogenous spermidine and correlation with autophagy signatures, but causal lifespan proof via DFMO/GC7 blockade was strictly established in yeast, worms, flies, and mice."
+    },
+    {
+      "title": "Exogenous Oral Spermidine Bioavailability vs. Endogenous Synthesis",
+      "detail": "Recent human pharmacokinetic trials show that oral low-dose spermidine supplements are largely converted to spermine or catabolized in enterocytes before reaching systemic circulation; raising endogenous polyamine flux via fasting or higher dietary wheat-germ/fermented-food intake may differ materially from low-dose capsules."
+    },
+    {
+      "title": "Context-Dependent Polyamine Role in Proliferating Tumors",
+      "detail": "Because polyamines and eIF5A hypusination support cellular proliferation as well as autophagy, chronically elevating systemic polyamines requires careful evaluation in individuals with active or high-risk malignancies, where ornithine decarboxylase (ODC1) is frequently upregulated."
+    }
+  ]
 }

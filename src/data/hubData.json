@@ -1,5 +1,323 @@
 [
   {
+    "id": "transcriptomic-clocks",
+    "path": "/universal-transcriptomic-mortality-clocks",
+    "title": "Universal Transcriptomic Mortality Clocks",
+    "subtitle": "11,165 Mammalian Transcriptomes & 20 NIA ITP Interventions Reveal Modular Aging Clocks & Human Mortality Proteins",
+    "summary": "Integrating 11,165 transcriptomes across 4 mammals (mouse, rat, macaque, human) and 20 newly sequenced NIA ITP drug regimens, Tyshkovskiy, Gladyshev et al. build universal chronological (r = 0.952) and Gompertz mortality clocks (r ≥ 0.91) decomposed into 23 rodent and 14 universal pathway modules—matching 2nd-generation DNAm clocks for human time-to-death in Framingham (n = 3,698) and validating plasma CDKN1A, LGALS3, and GPNMB across >50,000 UK Biobank adults.",
+    "journal": "Nature",
+    "year": "2026",
+    "authors": "Tyshkovskiy, A. et al. (Gladyshev Lab, Harvard)",
+    "doi": "10.1038/s41586-026-10542-3",
+    "pmid": "42203874",
+    "url": "https://doi.org/10.1038/s41586-026-10542-3",
+    "tag": "Multi-Species RNA Mortality Clocks",
+    "category": "Biomarkers & Multi-Omics",
+    "evidenceTier": "Tier 1: Human RCT / Biobank",
+    "modelSystem": "4 Mammals (Mouse, Rat, Macaque, Human) + 20 ITP Regimens + FHS & UKB",
+    "sampleSize": "11,165 Transcriptomes + n = 3,698 FHS + n > 50,000 UKB",
+    "heroMetric": {
+      "value": "r = 0.952",
+      "label": "4-Species Universal Clock (Padj < 3×10⁻⁶ ITP)"
+    },
+    "accentColor": "teal",
+    "relatedIds": ["aging-clocks", "exposome-genetics", "canagliflozin-itp"],
+    "hallmarks": ["Epigenetic & Clocks", "Inflammaging", "Mitochondrial & Redox"],
+    "sexSpecificity": "Sex-concordant mortality signatures across males & females",
+    "translationalStatus": "Prospective human FHS/UKB validated + open TACO tool",
+    "verifiedDate": "Nov 2026"
+  },
+  {
+    "id": "diet-patterns-aging",
+    "path": "/optimal-dietary-patterns-aging",
+    "title": "Optimal Dietary Patterns for Healthy Aging",
+    "subtitle": "30-Year Comparison of 8 Healthy Diets & Ultraprocessed Foods Across 105,015 US Women and Men",
+    "summary": "Across 30 years of follow-up in 105,015 health professionals (NHS & HPFS), only 9.3% (9,771) achieved multidimensional healthy aging to age 70 free of 11 chronic diseases with intact cognitive, physical, and mental health. All 8 healthy patterns raised healthy aging odds (Q5 vs. Q1 OR 1.45–1.86), led by AHEI (OR 1.86 at 70; OR 2.24 at 75), while plant-only hPDI ranked lowest and top-quintile ultraprocessed food intake cut healthy aging odds by 32%.",
+    "journal": "Nature Medicine",
+    "year": "2025",
+    "authors": "Tessier, A.-J. et al. (Hu & Guasch-Ferré Labs, Harvard)",
+    "doi": "10.1038/s41591-025-03570-5",
+    "pmid": "40128348",
+    "url": "https://doi.org/10.1038/s41591-025-03570-5",
+    "tag": "30-Year Human Nutrition Cohort",
+    "category": "Nutrient Sensing & Autophagy",
+    "evidenceTier": "Tier 1: Human RCT / Biobank",
+    "modelSystem": "Prospective US Cohorts (NHS Women & HPFS Men, 30-Yr Follow-Up)",
+    "sampleSize": "N = 105,015 Adults (9,771 Healthy Agers)",
+    "heroMetric": {
+      "value": "OR 1.86",
+      "label": "Healthy Aging at 70 (OR 2.24 at 75, AHEI)"
+    },
+    "accentColor": "emerald",
+    "relatedIds": ["exposome-genetics", "calerie-pace", "cr-ex"],
+    "hallmarks": ["Nutrient Sensing", "Inflammaging", "Systemic & Vascular"],
+    "sexSpecificity": "Significant in both sexes (stronger in women for 6/8 diets)",
+    "translationalStatus": "Actionable clinical nutrition benchmark (30-yr prospective)",
+    "verifiedDate": "Nov 2026"
+  },
+  {
+    "id": "exposome-genetics",
+    "path": "/exposome-vs-genetics-aging",
+    "title": "Exposome vs. Genetics of Aging & Mortality",
+    "subtitle": "Environment Explains +17 pp of Premature Mortality Variance vs. <2 pp for Polygenic Risk in 492,567 UK Biobank Adults",
+    "summary": "Integrating a 164-factor exposome-wide mortality study (N = 492,567 UKB adults; 31,716 deaths), exposure-PheWAS de-confounding, a 204-protein plasma aging clock (n = 45,441), and 22 disease polygenic risk scores, Argentieri et al. isolate 25 independent aging exposures (23 modifiable). Adding the exposome to age and sex boosted mortality R² by +17 pp (full model 66%) vs. <2 pp for PRS—while separating environment-driven organ diseases (lung, heart, liver) from genome-driven dementia and selected cancers.",
+    "journal": "Nature Medicine",
+    "year": "2025",
+    "authors": "Argentieri, M.A. et al. (van Duijn Lab, Oxford)",
+    "doi": "10.1038/s41591-024-03483-9",
+    "pmid": "39972219",
+    "url": "https://doi.org/10.1038/s41591-024-03483-9",
+    "tag": "Exposome vs. Polygenic Risk",
+    "category": "Biomarkers & Multi-Omics",
+    "evidenceTier": "Tier 1: Human RCT / Biobank",
+    "modelSystem": "UK Biobank England Discovery/Replication + Scotland/Wales Validation",
+    "sampleSize": "N = 492,567 Adults (n = 45,441 Proteomic Clock)",
+    "heroMetric": {
+      "value": "+17 pp",
+      "label": "Mortality Variance: Exposome vs. <2 pp PRS"
+    },
+    "accentColor": "blue",
+    "relatedIds": ["aging-clocks", "diet-patterns-aging", "transcriptomic-clocks"],
+    "hallmarks": ["Epigenetic & Clocks", "Inflammaging", "Systemic & Vascular"],
+    "sexSpecificity": "Highly concordant across women (5.4% deaths) & men (9.4%)",
+    "translationalStatus": "Population-scale human biobank blueprint (23 modifiable factors)",
+    "verifiedDate": "Nov 2026"
+  },
+  {
+    "id": "cgas-sting-aging",
+    "path": "/cgas-sting-inflammaging",
+    "title": "cGAS–STING & Microglial Inflammaging",
+    "subtitle": "Cytosolic mtDNA Leakage Activates cGAS–STING to Drive Systemic Inflammaging, Hippocampal Neuron Loss & Cognitive Decline",
+    "summary": "Gulen et al. show that cytosolic mitochondrial DNA escaping damaged aged microglial mitochondria via VDAC1/3 pores triggers cGAS (2′3′-cGAMP) and STING–TBK1 signaling, driving reactive IFN-MG/DAM-2 microglial states and soluble TNF-mediated CA1 neuronal death. Brain-penetrant STING blockade (H-151) suppressed human senescent adipose SASP and rescued grip strength, endurance, hippocampal neurons, and spatial/associative memory in 26-month-old mice (P = 3×10⁻⁵).",
+    "journal": "Nature",
+    "year": "2023",
+    "authors": "Gulen, M.F. et al. (Ablasser Lab, EPFL)",
+    "doi": "10.1038/s41586-023-06373-1",
+    "pmid": "37532932",
+    "url": "https://doi.org/10.1038/s41586-023-06373-1",
+    "tag": "Innate DNA Sensing & Neuro-Inflammaging",
+    "category": "Cellular Clearance & Senolytics",
+    "evidenceTier": "Tier 3: Preclinical / Mechanistic",
+    "modelSystem": "26-Mo C57BL/6J & mg-CgasR241E Mice + Human Adipose Explants",
+    "sampleSize": "Human Explants (n = 11) + Aged Mice + 26,860 snRNA-seq Nuclei",
+    "heroMetric": {
+      "value": "mtDNA→STING",
+      "label": "Microglial TNF Neurodegeneration Axis"
+    },
+    "accentColor": "fuchsia",
+    "relatedIds": ["il11", "senolytics", "pf4"],
+    "hallmarks": ["Inflammaging", "Mitochondrial & Redox", "Cellular Senescence"],
+    "sexSpecificity": "Aged C57BL/6J mice + 8F/3M human bariatric adipose explants",
+    "translationalStatus": "Preclinical chemical probe (Phase 1/2 STING drugs emerging)",
+    "verifiedDate": "Nov 2026"
+  },
+  {
+    "id": "resistance-mortality",
+    "path": "/muscle-strengthening-mortality",
+    "title": "Muscle-Strengthening & Mortality Meta-Analysis",
+    "subtitle": "30–60 Min/Week of Resistance Training Peaks Standalone Survival Gains & Cuts All-Cause Death by 40% With Aerobic Exercise",
+    "summary": "Pooling 16 prospective cohort studies (adults 18–97.8 yr; up to 585,930 participants) independent of aerobic activity, Momma et al. show muscle-strengthening activities lower all-cause mortality by 15% (RR 0.85), CVD by 17% (RR 0.83), total cancer by 12% (RR 0.88), and diabetes by 17% (RR 0.83). Non-linear splines revealed J-shaped optima at 30–60 min/week for mortality/CVD/cancer and an L-shaped curve for diabetes, while combining strength + aerobic activity lowered all-cause death by 40% (RR 0.60) and CVD mortality by 46% (RR 0.54).",
+    "journal": "Br J Sports Med",
+    "year": "2022",
+    "authors": "Momma, H., Kawakami, R., Honda, T. & Sawada, S.S.",
+    "doi": "10.1136/bjsports-2021-105061",
+    "pmid": "35228201",
+    "url": "https://doi.org/10.1136/bjsports-2021-105061",
+    "tag": "Resistance Training Dose–Response",
+    "category": "Metabolic & Mitochondrial",
+    "evidenceTier": "Tier 1: Human RCT / Biobank",
+    "modelSystem": "Systematic Review & Meta-Analysis of 16 Human Cohorts (Up to 25.2 Yr)",
+    "sampleSize": "16 Cohorts (n = 202,486 to 585,930 Adults)",
+    "heroMetric": {
+      "value": "-40%",
+      "label": "All-Cause Mortality (Strength + Aerobic)"
+    },
+    "accentColor": "orange",
+    "relatedIds": ["vo2max-mortality", "do-health", "cr-ex"],
+    "hallmarks": ["Mitochondrial & Redox", "Nutrient Sensing", "Systemic & Vascular"],
+    "sexSpecificity": "12 mixed-sex, 2 male-only & 3 female-only cohorts (consistent)",
+    "translationalStatus": "Actionable public-health guideline (WHO ≥2 days/wk)",
+    "verifiedDate": "Nov 2026"
+  },
+  {
+    "id": "semaglutide-lifespan",
+    "path": "/semaglutide-lifespan-mice",
+    "title": "Semaglutide & Mammalian Lifespan",
+    "subtitle": "Late-Life GLP-1R Activation Slows Aging, Extends Lifespan, and Surpasses Matched Calorie Restriction on Cognition & Glycemia",
+    "summary": "Initiated at 20 months of age in female C57BL/6 mice, daily subcutaneous semaglutide (10 nmol/kg) extended median lifespan by +12.4% (742 to 834 days, p = 5.7×10⁻⁶), rejuvenated HSCs and hippocampal neurogenesis, restored NAD+/sirtuins and FOXO target Oser1, and surpassed matched 24% caloric restriction on spatial memory, exploratory drive, and glucose tolerance.",
+    "journal": "Nature",
+    "year": "2026",
+    "authors": "Feng, Y. et al. (Chen Lab, UC Berkeley)",
+    "doi": "10.1038/s41586-026-10940-7",
+    "pmid": "42686906",
+    "url": "https://doi.org/10.1038/s41586-026-10940-7",
+    "tag": "GLP-1R Agonist & CR Mimetic",
+    "category": "Nutrient Sensing & Autophagy",
+    "evidenceTier": "Tier 2: Mammalian Lifespan",
+    "modelSystem": "Aged Female C57BL/6 Mice (20 Mo Onset vs. 24% CR)",
+    "sampleSize": "n = 79 Lifespan + Longitudinal & 3-Mo Multi-Organ Cohorts",
+    "heroMetric": {
+      "value": "+12.4%",
+      "label": "Median Lifespan (742 → 834 Days)"
+    },
+    "accentColor": "emerald",
+    "relatedIds": [
+      "canagliflozin-itp",
+      "genetics-diet-dr",
+      "calerie-pace"
+    ],
+    "hallmarks": [
+      "Nutrient Sensing",
+      "Stem Cell & Neurogenesis",
+      "Mitochondrial & Redox"
+    ],
+    "sexSpecificity": "Female mice only (males untested)",
+    "translationalStatus": "FDA-approved Rx (human longevity RCT pending)",
+    "verifiedDate": "Nov 2026"
+  },
+  {
+    "id": "zoster-dementia",
+    "path": "/shingles-vaccine-dementia",
+    "title": "Shingles Vaccine & Dementia Risk",
+    "subtitle": "Causal Natural Experiment Across 282,541 Welsh Adults Shows Herpes Zoster Vaccination Cuts 7-Year Dementia Incidence by 20%",
+    "summary": "Exploiting Wales's strict 2 September 1933 date-of-birth eligibility threshold for live-attenuated herpes zoster vaccination (Zostavax; jumping uptake from 0.01% to 47.2% across 1 week), a regression discontinuity natural experiment proves vaccination reduced 7-year dementia risk by 3.5 percentage points (p = 0.019; 20.0% relative reduction), confirmed by DID-IV and England & Wales death certificates.",
+    "journal": "Nature",
+    "year": "2025",
+    "authors": "Eyting, M. et al. (Geldsetzer Lab, Stanford)",
+    "doi": "10.1038/s41586-025-08800-x",
+    "pmid": "40175543",
+    "url": "https://doi.org/10.1038/s41586-025-08800-x",
+    "tag": "Neuro-Immune Causal Natural Experiment",
+    "category": "Systemic & Epigenetic Rejuvenation",
+    "evidenceTier": "Tier 1: Human RCT / Biobank",
+    "modelSystem": "Welsh NHS SAIL EHR Cohort (Born 1925–1942, 7-Yr Follow-Up)",
+    "sampleSize": "N = 282,541 Dementia-Free Older Adults",
+    "heroMetric": {
+      "value": "-20.0%",
+      "label": "Relative Dementia Risk (-3.5 pp, 7 Yr)"
+    },
+    "accentColor": "indigo",
+    "relatedIds": [
+      "pf4",
+      "klotho-primate",
+      "tpe-ivig-rct"
+    ],
+    "hallmarks": [
+      "Inflammaging",
+      "Systemic & Vascular",
+      "Stem Cell & Neurogenesis"
+    ],
+    "sexSpecificity": "Stronger protection in women (-5.6 pp vs. -0.1 pp men)",
+    "translationalStatus": "Approved human vaccine (quasi-RCT evidence)",
+    "verifiedDate": "Nov 2026"
+  },
+  {
+    "id": "tpe-ivig-rct",
+    "path": "/tpe-ivig-biological-age-rct",
+    "title": "Therapeutic Plasma Exchange + IVIG RCT",
+    "subtitle": "Single-Blinded Placebo-Controlled Multi-Omics Trial of Plasma Exchange Regimens on Epigenetic & Organ Biological Age",
+    "summary": "In 42 healthy older adults completing a 4-arm sham-controlled trial (NCT06534450; 240 procedures, 0.42% mild albumin reaction), 3 sessions of bi-weekly TPE + 2 g IVIG lowered biological age across 35–36 clocks by -2.61 years vs. sham (FDR = 6.22×10⁻⁵; Immune -9.77 yr, Inflammation -7.18 yr) and monthly TPE alone by -1.32 years, though effects attenuated by session 6.",
+    "journal": "Aging Cell",
+    "year": "2025",
+    "authors": "Fuentealba, M., Kiprov, D. et al. (Buck Institute)",
+    "doi": "10.1111/acel.70103",
+    "pmid": "40424097",
+    "url": "https://doi.org/10.1111/acel.70103",
+    "tag": "Human Plasma Dilution & Multi-Omics",
+    "category": "Systemic & Epigenetic Rejuvenation",
+    "evidenceTier": "Tier 1: Human RCT / Biobank",
+    "modelSystem": "Single-Blinded Sham-Controlled Human RCT (Ages >50)",
+    "sampleSize": "n = 42 Completers (44 Enrolled, 240 TPE Procedures)",
+    "heroMetric": {
+      "value": "-2.61 yr",
+      "label": "Mean Epigenetic Age Shift (TPE + IVIG)"
+    },
+    "accentColor": "cyan",
+    "relatedIds": [
+      "aging-clocks",
+      "do-health",
+      "pf4"
+    ],
+    "hallmarks": [
+      "Epigenetic & Clocks",
+      "Inflammaging",
+      "Systemic & Vascular"
+    ],
+    "sexSpecificity": "Both sexes (n = 42 healthy adults >50 yr)",
+    "translationalStatus": "Phase 1/2 sham-controlled human RCT",
+    "verifiedDate": "Nov 2026"
+  },
+  {
+    "id": "klotho-primate",
+    "path": "/klotho-nonhuman-primate-cognition",
+    "title": "Klotho in Aged Nonhuman Primates",
+    "subtitle": "Single Low-Dose Peripheral α-Klotho Injection Enhances Working Memory for ≥2 Weeks in Aged Rhesus Macaques",
+    "summary": "A single low-dose subcutaneous injection (10 μg/kg) of rhesus α-klotho (96% homologous to human KL) raised serum klotho ~5-fold and rapidly enhanced prefrontal-hippocampal spatial working memory in aged rhesus macaques (~65 human years) from 4 hours (p = 0.0077) through 14–23 days (p = 0.0035), whereas higher doses (20–30 μg/kg) lost efficacy.",
+    "journal": "Nature Aging",
+    "year": "2023",
+    "authors": "Castner, S.A. et al. (Dubal & Williams Labs)",
+    "doi": "10.1038/s43587-023-00441-x",
+    "pmid": "37400721",
+    "url": "https://doi.org/10.1038/s43587-023-00441-x",
+    "tag": "Nonhuman Primate Neuro-Longevity",
+    "category": "Systemic & Epigenetic Rejuvenation",
+    "evidenceTier": "Tier 3: Preclinical / Mechanistic",
+    "modelSystem": "Aged Rhesus Macaques (Mean 21.8 yr ≈ 65 Human yr)",
+    "sampleSize": "n = 18 Aged Macaques (13F, 5M) + Mouse Validation",
+    "heroMetric": {
+      "value": "≥2 Weeks",
+      "label": "Memory Rescue From 1 Low Dose (10 μg/kg)"
+    },
+    "accentColor": "amber",
+    "relatedIds": [
+      "pf4",
+      "zoster-dementia",
+      "epigenetic"
+    ],
+    "hallmarks": [
+      "Stem Cell & Neurogenesis",
+      "Systemic & Vascular"
+    ],
+    "sexSpecificity": "Both sexes (13F, 5M aged macaques)",
+    "translationalStatus": "Preclinical nonhuman primate (human trials pending)",
+    "verifiedDate": "Nov 2026"
+  },
+  {
+    "id": "canagliflozin-itp",
+    "path": "/canagliflozin-sglt2-itp-lifespan",
+    "title": "Canagliflozin (SGLT2i) & NIA ITP Lifespan",
+    "subtitle": "Multi-Site NIA ITP Proof That SGLT2 Inhibition Extends Male Median & Maximal Lifespan While Highlighting Sex-Dimorphic PK",
+    "summary": "Across all three NIA Interventions Testing Program sites in genetically heterogeneous UM-HET3 mice, dietary canagliflozin (180 ppm from 7 months) extended male median lifespan by +14% (p < 0.001) and 90th-percentile survival by +9% (p < 0.001), whereas females showed no survival gain (+1% n.s.) despite 3.7-fold higher plasma drug levels and 41% fat loss.",
+    "journal": "JCI Insight",
+    "year": "2020",
+    "authors": "Miller, R.A., Harrison, D.E., Strong, R. et al. (NIA ITP)",
+    "doi": "10.1172/jci.insight.140019",
+    "pmid": "32990681",
+    "url": "https://doi.org/10.1172/jci.insight.140019",
+    "tag": "SGLT2 Inhibitor & Glucose Peaks",
+    "category": "Metabolic & Mitochondrial",
+    "evidenceTier": "Tier 2: Mammalian Lifespan",
+    "modelSystem": "Genetically Heterogeneous UM-HET3 Mice (3 NIA ITP Sites)",
+    "sampleSize": "~900 Mice Across TJL, UM & UT (180 ppm From 7 Mo)",
+    "heroMetric": {
+      "value": "+14% ♂",
+      "label": "Male Median Lifespan (+9% 90th Pct)"
+    },
+    "accentColor": "rose",
+    "relatedIds": [
+      "semaglutide-lifespan",
+      "rapamycin",
+      "metformin"
+    ],
+    "hallmarks": [
+      "Nutrient Sensing",
+      "Systemic & Vascular"
+    ],
+    "sexSpecificity": "Male-specific (+14% ♂ vs. +1% n.s. ♀)",
+    "translationalStatus": "FDA-approved SGLT2i (NIA ITP replicated)",
+    "verifiedDate": "Nov 2026"
+  },
+  {
     "id": "taurine-aging",
     "path": "/taurine-deficiency-aging",
     "title": "Taurine Deficiency & Longevity",
@@ -21,7 +339,19 @@
       "label": "Median Mouse Lifespan (+18–25% at 28 mo)"
     },
     "accentColor": "rose",
-    "relatedIds": ["metabolites", "glynac-rct", "urolithin"]
+    "relatedIds": [
+      "metabolites",
+      "glynac-rct",
+      "urolithin"
+    ],
+    "hallmarks": [
+      "Cellular Senescence",
+      "Mitochondrial & Redox",
+      "Inflammaging"
+    ],
+    "sexSpecificity": "Both sexes (+10% ♂, +12% ♀ median lifespan)",
+    "translationalStatus": "Primate trial + human cohort (human longevity RCT pending)",
+    "verifiedDate": "Nov 2026"
   },
   {
     "id": "genetics-diet-dr",
@@ -45,7 +375,19 @@
       "label": "40% CR Lifespan (Genetics = 3x Diet Effect)"
     },
     "accentColor": "amber",
-    "relatedIds": ["calerie-pace", "spermidine-fasting", "cr-ex"]
+    "relatedIds": [
+      "calerie-pace",
+      "spermidine-fasting",
+      "cr-ex"
+    ],
+    "hallmarks": [
+      "Nutrient Sensing",
+      "Inflammaging",
+      "Systemic & Vascular"
+    ],
+    "sexSpecificity": "Female Diversity Outbred mice only (n = 960)",
+    "translationalStatus": "Mammalian lifespan benchmark (genetically diverse)",
+    "verifiedDate": "Nov 2026"
   },
   {
     "id": "vo2max-mortality",
@@ -69,7 +411,18 @@
       "label": "Mortality Risk (Low vs. Elite VO2max)"
     },
     "accentColor": "blue",
-    "relatedIds": ["cr-ex", "do-health", "aging-clocks"]
+    "relatedIds": [
+      "cr-ex",
+      "do-health",
+      "aging-clocks"
+    ],
+    "hallmarks": [
+      "Mitochondrial & Redox",
+      "Systemic & Vascular"
+    ],
+    "sexSpecificity": "Both sexes (59.2% M, 40.8% F; consistent benefit)",
+    "translationalStatus": "Actionable clinical biomarker (N = 122,007 cohort)",
+    "verifiedDate": "Nov 2026"
   },
   {
     "id": "spermidine-fasting",
@@ -93,7 +446,18 @@
       "label": "Master Polyamine Switch for Fasting"
     },
     "accentColor": "teal",
-    "relatedIds": ["genetics-diet-dr", "metabolites", "calerie-pace"]
+    "relatedIds": [
+      "genetics-diet-dr",
+      "metabolites",
+      "calerie-pace"
+    ],
+    "hallmarks": [
+      "Proteostasis & Autophagy",
+      "Nutrient Sensing"
+    ],
+    "sexSpecificity": "Both sexes across 4 human fasting cohorts & mice",
+    "translationalStatus": "Human fasting biomarker + preclinical causal proof",
+    "verifiedDate": "Nov 2026"
   },
   {
     "id": "glynac-rct",
@@ -117,7 +481,19 @@
       "label": "Muscle Glutathione (+225% RBC tGSH)"
     },
     "accentColor": "emerald",
-    "relatedIds": ["taurine-aging", "urolithin", "nad"]
+    "relatedIds": [
+      "taurine-aging",
+      "urolithin",
+      "nad"
+    ],
+    "hallmarks": [
+      "Mitochondrial & Redox",
+      "Inflammaging",
+      "Cellular Senescence"
+    ],
+    "sexSpecificity": "Both sexes (n = 24 older adults, ages 61–80)",
+    "translationalStatus": "Phase 2 double-blind human RCT (16 weeks)",
+    "verifiedDate": "Nov 2026"
   },
   {
     "id": "do-health",
@@ -141,7 +517,19 @@
       "label": "Additive Bio-Age Slowing (3 Years)"
     },
     "accentColor": "cyan",
-    "relatedIds": ["calerie-pace", "vo2max-mortality", "aging-clocks"]
+    "relatedIds": [
+      "calerie-pace",
+      "vo2max-mortality",
+      "aging-clocks"
+    ],
+    "hallmarks": [
+      "Epigenetic & Clocks",
+      "Inflammaging",
+      "Systemic & Vascular"
+    ],
+    "sexSpecificity": "Both sexes (59% women; consistent clock slowing)",
+    "translationalStatus": "Multicenter 3-year human factorial RCT",
+    "verifiedDate": "Nov 2026"
   },
   {
     "id": "rapamycin-trametinib",
@@ -165,7 +553,19 @@
       "label": "Median Lifespan Extension (Combined ♀)"
     },
     "accentColor": "orange",
-    "relatedIds": ["rapamycin", "il11", "metformin"]
+    "relatedIds": [
+      "rapamycin",
+      "il11",
+      "metformin"
+    ],
+    "hallmarks": [
+      "Nutrient Sensing",
+      "Inflammaging",
+      "Proteostasis & Autophagy"
+    ],
+    "sexSpecificity": "Both sexes (+34.9% ♀, +27.4% ♂ median lifespan)",
+    "translationalStatus": "FDA-approved oncology drugs (geroprotective combo preclinical)",
+    "verifiedDate": "Nov 2026"
   },
   {
     "id": "nonlinear-aging",
@@ -189,7 +589,19 @@
       "label": "Critical Molecular Transition Ages"
     },
     "accentColor": "indigo",
-    "relatedIds": ["aging-clocks", "do-health", "cr-ex"]
+    "relatedIds": [
+      "aging-clocks",
+      "do-health",
+      "cr-ex"
+    ],
+    "hallmarks": [
+      "Epigenetic & Clocks",
+      "Inflammaging",
+      "Systemic & Vascular"
+    ],
+    "sexSpecificity": "Both sexes (51.9% F; age-44 wave independent of menopause)",
+    "translationalStatus": "Longitudinal human multi-omics atlas (n = 108)",
+    "verifiedDate": "Nov 2026"
   },
   {
     "id": "calerie-pace",
@@ -213,7 +625,18 @@
       "label": "DunedinPACE Aging Rate (10–15% Mortality ↓)"
     },
     "accentColor": "emerald",
-    "relatedIds": ["do-health", "cr-ex", "rapamycin"]
+    "relatedIds": [
+      "do-health",
+      "cr-ex",
+      "rapamycin"
+    ],
+    "hallmarks": [
+      "Nutrient Sensing",
+      "Epigenetic & Clocks"
+    ],
+    "sexSpecificity": "Both sexes (non-obese men 21–50 & women 21–47)",
+    "translationalStatus": "Phase 2 multicenter human RCT (24 months)",
+    "verifiedDate": "Nov 2026"
   },
   {
     "id": "aging-clocks",
@@ -237,7 +660,18 @@
       "label": "Mortality Risk (5+ Aged Organs)"
     },
     "accentColor": "blue",
-    "relatedIds": ["nonlinear-aging", "do-health", "cr-ex"]
+    "relatedIds": [
+      "nonlinear-aging",
+      "do-health",
+      "cr-ex"
+    ],
+    "hallmarks": [
+      "Epigenetic & Clocks",
+      "Systemic & Vascular"
+    ],
+    "sexSpecificity": "Both sexes across UK, China & US biobanks",
+    "translationalStatus": "Externally validated human proteomic clocks",
+    "verifiedDate": "Nov 2026"
   },
   {
     "id": "cr-ex",
@@ -261,7 +695,19 @@
       "label": "Colon Epigenetic Mutation Load (EX)"
     },
     "accentColor": "fuchsia",
-    "relatedIds": ["calerie-pace", "do-health", "aging-clocks"]
+    "relatedIds": [
+      "calerie-pace",
+      "do-health",
+      "aging-clocks"
+    ],
+    "hallmarks": [
+      "Epigenetic & Clocks",
+      "Nutrient Sensing",
+      "Mitochondrial & Redox"
+    ],
+    "sexSpecificity": "Predominantly male long-term practitioners",
+    "translationalStatus": "Human cross-sectional 6-omic study (n = 117 / 41)",
+    "verifiedDate": "Nov 2026"
   },
   {
     "id": "il11",
@@ -285,7 +731,19 @@
       "label": "Median Lifespan Extension (Female)"
     },
     "accentColor": "emerald",
-    "relatedIds": ["rapamycin-trametinib", "senolytics", "rapamycin"]
+    "relatedIds": [
+      "rapamycin-trametinib",
+      "senolytics",
+      "rapamycin"
+    ],
+    "hallmarks": [
+      "Inflammaging",
+      "Nutrient Sensing",
+      "Cellular Senescence"
+    ],
+    "sexSpecificity": "Both sexes (+25.0% ♀, +22.5% ♂ median lifespan)",
+    "translationalStatus": "Phase 1 anti-IL-11 human mAb safety trials underway",
+    "verifiedDate": "Nov 2026"
   },
   {
     "id": "metabolites",
@@ -309,7 +767,19 @@
       "label": "Core Endogenous Longevity Metabolites"
     },
     "accentColor": "rose",
-    "relatedIds": ["nad", "urolithin", "aging-clocks"]
+    "relatedIds": [
+      "nad",
+      "urolithin",
+      "aging-clocks"
+    ],
+    "hallmarks": [
+      "Mitochondrial & Redox",
+      "Nutrient Sensing",
+      "Proteostasis & Autophagy"
+    ],
+    "sexSpecificity": "Cross-species synthesis (sex effects vary by compound)",
+    "translationalStatus": "Mixed (human RCTs for UA/NR/NMN; preclinical for AKG/taurine)",
+    "verifiedDate": "Nov 2026"
   },
   {
     "id": "car-t",
@@ -333,7 +803,18 @@
       "label": "Lifelong Prophylactic Senolysis"
     },
     "accentColor": "amber",
-    "relatedIds": ["senolytics", "il11", "pf4"]
+    "relatedIds": [
+      "senolytics",
+      "il11",
+      "pf4"
+    ],
+    "hallmarks": [
+      "Cellular Senescence",
+      "Inflammaging"
+    ],
+    "sexSpecificity": "Male & female mice across aged and HFD cohorts",
+    "translationalStatus": "Preclinical cell therapy (human clinical translation early)",
+    "verifiedDate": "Nov 2026"
   },
   {
     "id": "pf4",
@@ -357,7 +838,19 @@
       "label": "Convergence Messenger (Blood/Klotho/Ex)"
     },
     "accentColor": "red",
-    "relatedIds": ["epigenetic", "cr-ex", "car-t"]
+    "relatedIds": [
+      "epigenetic",
+      "cr-ex",
+      "car-t"
+    ],
+    "hallmarks": [
+      "Inflammaging",
+      "Stem Cell & Neurogenesis",
+      "Systemic & Vascular"
+    ],
+    "sexSpecificity": "Aged male & female mice across 3 independent labs",
+    "translationalStatus": "Preclinical mechanistic triad (human trials pending)",
+    "verifiedDate": "Nov 2026"
   },
   {
     "id": "epigenetic",
@@ -381,7 +874,18 @@
       "label": "Epigenetic Age Reversal via OSK"
     },
     "accentColor": "indigo",
-    "relatedIds": ["aging-clocks", "pf4", "nad"]
+    "relatedIds": [
+      "aging-clocks",
+      "pf4",
+      "nad"
+    ],
+    "hallmarks": [
+      "Epigenetic & Clocks",
+      "Stem Cell & Neurogenesis"
+    ],
+    "sexSpecificity": "Male & female ICE mice (primate ocular follow-up)",
+    "translationalStatus": "Preclinical gene therapy (ocular clinical trials advancing)",
+    "verifiedDate": "Nov 2026"
   },
   {
     "id": "rapamycin",
@@ -405,7 +909,18 @@
       "label": "Remaining Life Expectancy (Females)"
     },
     "accentColor": "orange",
-    "relatedIds": ["rapamycin-trametinib", "metformin", "calerie-pace"]
+    "relatedIds": [
+      "rapamycin-trametinib",
+      "metformin",
+      "calerie-pace"
+    ],
+    "hallmarks": [
+      "Nutrient Sensing",
+      "Proteostasis & Autophagy"
+    ],
+    "sexSpecificity": "Both sexes (+14% ♀, +9% ♂ max; +38% ♀, +28% ♂ remaining)",
+    "translationalStatus": "FDA-approved Rx (human PEARL & dog TRIAD trials ongoing)",
+    "verifiedDate": "Nov 2026"
   },
   {
     "id": "urolithin",
@@ -429,7 +944,18 @@
       "label": "Running Endurance in Aged Mice"
     },
     "accentColor": "cyan",
-    "relatedIds": ["nad", "metabolites", "rapamycin"]
+    "relatedIds": [
+      "nad",
+      "metabolites",
+      "rapamycin"
+    ],
+    "hallmarks": [
+      "Mitochondrial & Redox",
+      "Proteostasis & Autophagy"
+    ],
+    "sexSpecificity": "Validated in both sexes across subsequent human RCTs",
+    "translationalStatus": "Commercial postbiotic (multiple Phase 2 human RCTs)",
+    "verifiedDate": "Nov 2026"
   },
   {
     "id": "nad",
@@ -453,7 +979,18 @@
       "label": "To Restore Youthful Muscle OXPHOS"
     },
     "accentColor": "yellow",
-    "relatedIds": ["metabolites", "urolithin", "epigenetic"]
+    "relatedIds": [
+      "metabolites",
+      "urolithin",
+      "epigenetic"
+    ],
+    "hallmarks": [
+      "Mitochondrial & Redox",
+      "Epigenetic & Clocks"
+    ],
+    "sexSpecificity": "Male C57BL/6J mice (human precursor trials mixed)",
+    "translationalStatus": "Preclinical mechanism (human NR/NMN outcomes mixed)",
+    "verifiedDate": "Nov 2026"
   },
   {
     "id": "senolytics",
@@ -477,7 +1014,18 @@
       "label": "Post-Treatment Lifespan Extension"
     },
     "accentColor": "slate",
-    "relatedIds": ["car-t", "il11", "rapamycin"]
+    "relatedIds": [
+      "car-t",
+      "il11",
+      "rapamycin"
+    ],
+    "hallmarks": [
+      "Cellular Senescence",
+      "Inflammaging"
+    ],
+    "sexSpecificity": "Both sexes (24–27 mo C57BL/6 mice, +36% remaining)",
+    "translationalStatus": "20+ Phase 1/2 human D+Q pilot trials (Rx toxicity limits OTC)",
+    "verifiedDate": "Nov 2026"
   },
   {
     "id": "metformin",
@@ -501,6 +1049,17 @@
       "label": "Mean Lifespan (0.1% w/w Dose)"
     },
     "accentColor": "teal",
-    "relatedIds": ["rapamycin", "cr-ex", "nad"]
+    "relatedIds": [
+      "rapamycin",
+      "cr-ex",
+      "nad"
+    ],
+    "hallmarks": [
+      "Nutrient Sensing",
+      "Mitochondrial & Redox"
+    ],
+    "sexSpecificity": "Male C57BL/6 & B6C3F1 mice (NIA ITP monotherapy null)",
+    "translationalStatus": "FDA-approved T2D Rx (TAME non-diabetic trial planned)",
+    "verifiedDate": "Nov 2026"
   }
 ]

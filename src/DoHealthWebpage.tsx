@@ -15,6 +15,7 @@ import { Header } from './components/Header';
 import { Footer } from './components/Footer';
 import { StudyScorecard } from './components/StudyScorecard';
 import { ConclusionsSection } from './components/ConclusionsSection';
+import { LimitationsDisclosure } from './components/LimitationsDisclosure';
 
 export const DoHealthWebpage: React.FC = () => {
   const [selectedArmId, setSelectedArmId] = useState<string>('triple_combo');
@@ -335,6 +336,13 @@ export const DoHealthWebpage: React.FC = () => {
             ))}
           </div>
         </section>
+
+        {/* Critical Appraisal & Limitations */}
+        <LimitationsDisclosure
+          paperTitle="Bischoff-Ferrari, Horvath et al. (2025)"
+          limitations={doHealthData.limitations}
+          accentColor="cyan"
+        />
 
         {/* Standardized Conclusions & Related Research */}
         <ConclusionsSection

@@ -14,6 +14,7 @@ import {
 import { Footer } from './components/Footer';
 import { StudyScorecard } from './components/StudyScorecard';
 import { ConclusionsSection } from './components/ConclusionsSection';
+import { LimitationsDisclosure } from './components/LimitationsDisclosure';
 
 export const EpigeneticWebpage = () => {
   const schemaData = {
@@ -280,6 +281,15 @@ export const EpigeneticWebpage = () => {
           </div>
         </div>
       </section>
+
+      {/* Critical Appraisal & Limitations */}
+      <div className="relative z-10 max-w-7xl mx-auto px-6 py-12 border-t border-white/10">
+        <LimitationsDisclosure
+          paperTitle="Yang et al. (2023)"
+          limitations={data.limitations}
+          accentColor="indigo"
+        />
+      </div>
 
       {/* Standardized Conclusions & Related Research */}
       <div className="relative z-10">

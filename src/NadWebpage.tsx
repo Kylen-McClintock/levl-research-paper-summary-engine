@@ -1,6 +1,7 @@
 import { Header } from './components/Header';
 import { StudyScorecard } from './components/StudyScorecard';
 import { ConclusionsSection } from './components/ConclusionsSection';
+import { LimitationsDisclosure } from './components/LimitationsDisclosure';
 import data from './data/nadData.json';
 import { ShieldCheck, Activity, CheckCircle, Database, BatteryCharging, Zap, MessageSquareOff, MessageSquare, ZapOff, ArrowRight } from 'lucide-react';
 import { Footer } from './components/Footer';
@@ -285,6 +286,15 @@ export const NadWebpage = () => {
           ))}
         </div>
       </section>
+
+      {/* Critical Appraisal & Limitations */}
+      <div className="relative z-10 max-w-7xl mx-auto px-6 py-12 border-t border-white/10">
+        <LimitationsDisclosure
+          paperTitle="Gomes et al. (2013)"
+          limitations={data.limitations}
+          accentColor="yellow"
+        />
+      </div>
 
       {/* 6. Standardized Conclusions & Cross-Navigation */}
       <ConclusionsSection

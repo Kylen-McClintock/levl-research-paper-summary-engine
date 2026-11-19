@@ -31,9 +31,30 @@
       "badge": "+164% Muscle GSH / +225% RBC tGSH",
       "summary": "At baseline, older adults had 63% lower skeletal muscle GSH, 70% lower RBC total GSH, and 494% higher plasma TBARS lipid peroxidation than young adults. GlyNAC restored de novo GSH synthesis enzymes (GCLC, GCLM, GSS) and normalized tissue and RBC redox balance by Week 16.",
       "metrics": [
-        { "label": "Skeletal Muscle Total Glutathione (Muscle-GSH; RBC tGSH +225%)", "baselineOA": "0.78 mmol/kg (RBC: 0.4 mmol/g Hb)", "week16GlyNAC": "2.06 mmol/kg (+164%; RBC: 1.3 [+225%])", "youngControl": "2.08 mmol/kg (RBC: 1.2)", "changePct": 164, "direction": "up" },
-        { "label": "Plasma Lipid Peroxidation (TBARS)", "baselineOA": "22.6 µM", "week16GlyNAC": "6.2 µM (-72%)", "youngControl": "3.8 µM", "changePct": -72, "direction": "down" },
-        { "label": "Plasma 8-Iso-Prostaglandin F2α (F2-Isoprostanes)", "baselineOA": "121.4 pg/mL", "week16GlyNAC": "34.1 pg/mL (-72%)", "youngControl": "30.2 pg/mL", "changePct": -72, "direction": "down" }
+        {
+          "label": "Skeletal Muscle Total Glutathione (Muscle-GSH; RBC tGSH +225%)",
+          "baselineOA": "0.78 mmol/kg (RBC: 0.4 mmol/g Hb)",
+          "week16GlyNAC": "2.06 mmol/kg (+164%; RBC: 1.3 [+225%])",
+          "youngControl": "2.08 mmol/kg (RBC: 1.2)",
+          "changePct": 164,
+          "direction": "up"
+        },
+        {
+          "label": "Plasma Lipid Peroxidation (TBARS)",
+          "baselineOA": "22.6 µM",
+          "week16GlyNAC": "6.2 µM (-72%)",
+          "youngControl": "3.8 µM",
+          "changePct": -72,
+          "direction": "down"
+        },
+        {
+          "label": "Plasma 8-Iso-Prostaglandin F2α (F2-Isoprostanes)",
+          "baselineOA": "121.4 pg/mL",
+          "week16GlyNAC": "34.1 pg/mL (-72%)",
+          "youngControl": "30.2 pg/mL",
+          "changePct": -72,
+          "direction": "down"
+        }
       ]
     },
     {
@@ -42,9 +63,30 @@
       "badge": "+78% Fat Oxidation",
       "summary": "Aged mitochondria suffer from impaired fatty-acid entry and oxidation, forcing reliance on inefficient glucose oxidation. Muscle biopsies showed GlyNAC restored PGC-1α, CPT1b, Complex I–V subunits, and PINK1-mediated mitophagy.",
       "metrics": [
-        { "label": "Fasting Mitochondrial Fatty-Acid Oxidation (MFO)", "baselineOA": "46.8 mg/min", "week16GlyNAC": "83.3 mg/min (+78%)", "youngControl": "89.5 mg/min", "changePct": 78, "direction": "up" },
-        { "label": "Fasting Abnormal Mitochondrial Glucose Oxidation (MGO)", "baselineOA": "168.4 mg/min", "week16GlyNAC": "104.2 mg/min (-38%)", "youngControl": "96.0 mg/min", "changePct": -38, "direction": "down" },
-        { "label": "Muscle PGC-1α & PINK1 Mitophagy Protein Expression", "baselineOA": "Depleted (-55% vs YA)", "week16GlyNAC": "Restored (+110% vs Baseline)", "youngControl": "100% Reference", "changePct": 110, "direction": "up" }
+        {
+          "label": "Fasting Mitochondrial Fatty-Acid Oxidation (MFO)",
+          "baselineOA": "46.8 mg/min",
+          "week16GlyNAC": "83.3 mg/min (+78%)",
+          "youngControl": "89.5 mg/min",
+          "changePct": 78,
+          "direction": "up"
+        },
+        {
+          "label": "Fasting Abnormal Mitochondrial Glucose Oxidation (MGO)",
+          "baselineOA": "168.4 mg/min",
+          "week16GlyNAC": "104.2 mg/min (-38%)",
+          "youngControl": "96.0 mg/min",
+          "changePct": -38,
+          "direction": "down"
+        },
+        {
+          "label": "Muscle PGC-1α & PINK1 Mitophagy Protein Expression",
+          "baselineOA": "Depleted (-55% vs YA)",
+          "week16GlyNAC": "Restored (+110% vs Baseline)",
+          "youngControl": "100% Reference",
+          "changePct": 110,
+          "direction": "up"
+        }
       ]
     },
     {
@@ -53,9 +95,30 @@
       "badge": "-64% HOMA-IR / -78% IL-6",
       "summary": "By quenching intracellular reactive oxygen species and restoring mitochondrial beta-oxidation, GlyNAC profoundly suppressed systemic pro-inflammatory cytokines, improved endothelial function (sICAM-1/sVCAM-1), and upregulated muscle GLUT4 to reverse insulin resistance.",
       "metrics": [
-        { "label": "Insulin Resistance (HOMA-IR)", "baselineOA": "4.2", "week16GlyNAC": "1.5 (-64%)", "youngControl": "1.2", "changePct": -64, "direction": "down" },
-        { "label": "Plasma Interleukin-6 (IL-6)", "baselineOA": "4.6 pg/mL", "week16GlyNAC": "1.0 pg/mL (-78%)", "youngControl": "0.7 pg/mL", "changePct": -78, "direction": "down" },
-        { "label": "High-Sensitivity C-Reactive Protein (hs-CRP)", "baselineOA": "4.1 mg/L", "week16GlyNAC": "1.4 mg/L (-65%)", "youngControl": "1.1 mg/L", "changePct": -65, "direction": "down" }
+        {
+          "label": "Insulin Resistance (HOMA-IR)",
+          "baselineOA": "4.2",
+          "week16GlyNAC": "1.5 (-64%)",
+          "youngControl": "1.2",
+          "changePct": -64,
+          "direction": "down"
+        },
+        {
+          "label": "Plasma Interleukin-6 (IL-6)",
+          "baselineOA": "4.6 pg/mL",
+          "week16GlyNAC": "1.0 pg/mL (-78%)",
+          "youngControl": "0.7 pg/mL",
+          "changePct": -78,
+          "direction": "down"
+        },
+        {
+          "label": "High-Sensitivity C-Reactive Protein (hs-CRP)",
+          "baselineOA": "4.1 mg/L",
+          "week16GlyNAC": "1.4 mg/L (-65%)",
+          "youngControl": "1.1 mg/L",
+          "changePct": -65,
+          "direction": "down"
+        }
       ]
     },
     {
@@ -64,9 +127,30 @@
       "badge": "+18% Gait Speed (Normalized)",
       "summary": "Skeletal muscle biopsies and functional assessments confirmed that GlyNAC reduced muscle p16INK4a senescence, γH2AX DNA damage, and plasma 8-OHdG while significantly restoring walking speed (p < 0.01) and grip strength (p < 0.05), with a positive trend in 6-minute walk distance.",
       "metrics": [
-        { "label": "Habitual Gait Speed (m/s, p < 0.01)", "baselineOA": "1.17 m/s", "week16GlyNAC": "1.38 m/s (+18%)", "youngControl": "1.37 m/s", "changePct": 18, "direction": "up" },
-        { "label": "6-Minute Walk Test Distance (6MWT, Positive Trend)", "baselineOA": "466 meters", "week16GlyNAC": "565 meters (+21% trend)", "youngControl": "589 meters", "changePct": 21, "direction": "up" },
-        { "label": "Plasma Genomic DNA Damage (8-OHdG)", "baselineOA": "Elevated (+310% vs YA)", "week16GlyNAC": "Reduced (-67% vs Baseline)", "youngControl": "Baseline Reference", "changePct": -67, "direction": "down" }
+        {
+          "label": "Habitual Gait Speed (m/s, p < 0.01)",
+          "baselineOA": "1.17 m/s",
+          "week16GlyNAC": "1.38 m/s (+18%)",
+          "youngControl": "1.37 m/s",
+          "changePct": 18,
+          "direction": "up"
+        },
+        {
+          "label": "6-Minute Walk Test Distance (6MWT, Positive Trend)",
+          "baselineOA": "466 meters",
+          "week16GlyNAC": "565 meters (+21% trend)",
+          "youngControl": "589 meters",
+          "changePct": 21,
+          "direction": "up"
+        },
+        {
+          "label": "Plasma Genomic DNA Damage (8-OHdG)",
+          "baselineOA": "Elevated (+310% vs YA)",
+          "week16GlyNAC": "Reduced (-67% vs Baseline)",
+          "youngControl": "Baseline Reference",
+          "changePct": -67,
+          "direction": "down"
+        }
       ]
     }
   ],
@@ -103,5 +187,19 @@
       "content": "Significant improvements in muscle GSH (+121% at Week 2; +164% at Week 16), RBC total GSH (+225% at Week 16), TBARS (-42% at Week 2; -72% at Week 16), and HOMA-IR (-31% at Week 2; -64% at Week 16) reached young-adult equivalence by Week 16."
     }
   ],
-  "protocolImplications": "Translational takeaway: The Baylor RCT used weight-adjusted dosing of 100 mg/kg/day Glycine + 100 mg/kg/day N-Acetylcysteine (roughly 7 g/day of each for a 70 kg adult, split into morning and evening doses), while real-world clinical protocols commonly titrate from 1.8–3.6 g/day up to 6–7 g/day in adults aged 55+ or those with verified low RBC glutathione, elevated hs-CRP, or elevated HOMA-IR. Because young adults with normal GSH showed no change, testing baseline RBC Glutathione, GGT, hs-CRP, and HOMA-IR helps identify responders."
+  "protocolImplications": "Translational takeaway: The Baylor RCT used weight-adjusted dosing of 100 mg/kg/day Glycine + 100 mg/kg/day N-Acetylcysteine (roughly 7 g/day of each for a 70 kg adult, split into morning and evening doses), while real-world clinical protocols commonly titrate from 1.8–3.6 g/day up to 6–7 g/day in adults aged 55+ or those with verified low RBC glutathione, elevated hs-CRP, or elevated HOMA-IR. Because young adults with normal GSH showed no change, testing baseline RBC Glutathione, GGT, hs-CRP, and HOMA-IR helps identify responders.",
+  "limitations": [
+    {
+      "title": "Small Single-Center Sample Size (n = 24 Older Adults)",
+      "detail": "Kumar et al. randomized 12 older adults to GlyNAC and 12 to isonitrogenous alanine placebo over 16 weeks at a single center (Baylor College of Medicine). Larger multicenter Phase 3 RCTs with clinical hard endpoints (falls, hospitalizations, cognitive decline) are required to confirm effect magnitudes."
+    },
+    {
+      "title": "High Weight-Adjusted Daily Pill/Powder Burden (~14 g/day)",
+      "detail": "The trial administered 100 mg/kg/day of glycine plus 100 mg/kg/day of N-acetylcysteine (~7 g of each, or ~14 g/day total for a 70 kg adult). Adherence, gastrointestinal tolerability, and whether lower doses (2–4 g/day) achieve comparable muscle glutathione restoration remain untested in head-to-head RCTs."
+    },
+    {
+      "title": "Reversibility Upon Cessation & Long-Term Redox Nuance",
+      "detail": "In the group’s earlier open-label pilot, glutathione and mitochondrial benefits regressed within 12 weeks of stopping GlyNAC, indicating ongoing supplementation is needed. Furthermore, chronic high-dose antioxidant supplementation in young or glutathione-replete individuals showed no benefit and should be balanced against exercise redox signaling."
+    }
+  ]
 }

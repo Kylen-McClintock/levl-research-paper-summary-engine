@@ -96,3 +96,103 @@ h1, h2, h3, h4, h5, h6 {
 p, blockquote, li {
   text-wrap: pretty;
 }
+
+/* Accessible Focus Indicators (WCAG 2.4.7 / 1.4.11) */
+:where(a:any-link, button, summary, [tabindex="0"]):focus-visible {
+  outline: 2px solid var(--levl-cyan);
+  outline-offset: 2px;
+}
+
+/* Accessible Tabs: Shape-based active underline indicator (survives Forced Colors Mode) */
+.levl-tablist {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: inline proximity;
+  scrollbar-width: thin;
+}
+
+.levl-tab {
+  position: relative;
+  flex: none;
+  scroll-snap-align: start;
+  min-block-size: 44px;
+}
+
+.levl-tab[aria-selected="true"]::after {
+  content: "";
+  position: absolute;
+  inset: auto 0.75rem 0;
+  border-block-end: 3px solid currentColor;
+  border-radius: 2px;
+}
+
+/* Accessible Responsive Data Table Region */
+.levl-table-region {
+  overflow-x: auto;
+  max-inline-size: 100%;
+  container-type: inline-size;
+}
+
+.levl-table-region table {
+  border-collapse: separate;
+  border-spacing: 0;
+  inline-size: 100%;
+}
+
+.levl-table-region thead {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 1;
+}
+
+/* Native <details> disclosure chevron animation */
+details.levl-disclosure > summary {
+  list-style: none;
+  cursor: pointer;
+}
+
+details.levl-disclosure > summary::-webkit-details-marker {
+  display: none;
+}
+
+details.levl-disclosure[open] .levl-disclosure-chevron {
+  transform: rotate(180deg);
+}
+
+/* Native <dialog> modal scroll containment (dialog guide) */
+dialog.levl-compare-dialog:modal {
+  overscroll-behavior: contain;
+  margin: auto;
+  max-inline-size: min(1120px, calc(100vw - 2rem));
+  max-block-size: min(88vh, 860px);
+  inline-size: 100%;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  color: inherit;
+}
+
+dialog.levl-compare-dialog::backdrop {
+  background: rgba(3, 6, 15, 0.8);
+  backdrop-filter: blur(8px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* Visually hidden utility for single live-region announcements (dynamic-sort / accessibility guides) */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none;
+  }
+}

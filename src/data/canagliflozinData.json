@@ -1,0 +1,137 @@
+{
+  "titleBlock": {
+    "headline": "Canagliflozin extends life span in genetically heterogeneous male but not female mice",
+    "authors": "Miller, R.A., Harrison, D.E., Allison, D.B., Bogue, M., Debarba, L., Diaz, V., Fernandez, E., Galecki, A., Garvey, W.T., Jayarathne, H., Kumar, N., Javors, M.A., Ladiges, W.C., Macchiarini, F., Nelson, J., Reifsnyder, P., Rosenthal, N.A., Sadagurski, M., Salmon, A.B., Smith, D.L., Snyder, J.M., Lombard, D.B. & Strong, R.",
+    "journal": "JCI Insight",
+    "year": 2020,
+    "doi": "10.1172/jci.insight.140019",
+    "pmid": "32990681",
+    "pmcid": "PMC7710304",
+    "summary": "In the multi-site NIA Interventions Testing Program (UM-HET3 genetically heterogeneous mice across TJL, UM, and UT), the FDA-approved SGLT2 inhibitor canagliflozin (180 ppm in chow starting at 7 months) extended male median lifespan by +14% (p < 0.001) and 90th-percentile maximum survival by +9% (Wang-Allison p < 0.001)—yet extended female lifespan by only +1% (n.s.) despite females achieving 3.7-fold higher plasma drug levels and losing 41% fat mass."
+  },
+  "studyOverview": [
+    {
+      "title": "The Question",
+      "content": "The NIA ITP previously proved that acarbose—which blunts postprandial blood glucose spikes in the gut—significantly extends lifespan in male UM-HET3 mice. Would canagliflozin, an FDA-approved SGLT2 inhibitor that lowers postprandial glucose peaks via renal excretion and partial intestinal SGLT1 inhibition while reducing human cardiovascular/renal death, similarly extend mammalian lifespan?"
+    },
+    {
+      "title": "What They Did",
+      "content": "Across all three independent NIA ITP sites (The Jackson Laboratory [TJL], University of Michigan [UM], and UT Health San Antonio [UT]), genetically heterogeneous UM-HET3 mice (~50M & ~50F Cana plus ~100M & ~100F controls per site; C2016 cohort) received 180 ppm canagliflozin in chow (~30 mg/kg/day mouse; human-scaled ~6 mg/kg/day) from 7 months until death, alongside tissue LC-MS/MS pharmacokinetics, HbA1c, NMR body composition, i.p. GTT, and blinded end-of-life histopathology (n = 120 necropsies)."
+    },
+    {
+      "title": "What They Found",
+      "content": "Canagliflozin robustly extended male median lifespan by +14% (log-rank p < 0.001 across pooled sites; p < 0.001 at TJL & UM, p = 0.06 at UT) and 90th-percentile survival by +9% (Wang-Allison p < 0.001), delaying lethal neoplasia/degenerative disease without altering cause-of-death distributions. Strikingly, females showed zero lifespan benefit (+1% median & +1% 90th percentile, n.s.) even though they had 3.7× higher plasma Cana levels (13.2 vs. 3.6 μg/mL), 41% fat-mass reduction, and improved fasting glucose and GTT."
+    }
+  ],
+  "sexSiteExplorer": [
+    {
+      "id": "males_pooled",
+      "label": "Males — Pooled 3 Sites",
+      "badge": "+14% Median / +9% Max",
+      "sublabel": "Log-rank p < 0.001; WA p < 0.001",
+      "medianDeltaPct": 14,
+      "max90DeltaPct": 9,
+      "pVal": "Log-rank p < 0.001 | Wang-Allison 90th p < 0.001",
+      "siteBreakdown": [
+        { "site": "The Jackson Laboratory (TJL)", "max90Delta": "+15%", "logRankP": "p < 0.001", "waSig": "Significant" },
+        { "site": "University of Michigan (UM)", "max90Delta": "+9%", "logRankP": "p < 0.001", "waSig": "Significant" },
+        { "site": "UT Health San Antonio (UT)", "max90Delta": "+3%", "logRankP": "p = 0.06", "waSig": "Trend (n.s.)" }
+      ],
+      "pkAndMetabolic": "22-month plasma Cana: 3.6 ± 0.6 μg/mL (n = 8); midlife body weight 5–8% lighter at 12–18 mo (p < 0.0002), with blunted late-life weight loss between 18–24 mo; NMR at 20–22 mo showed preserved lean & fat mass; lower 3–4 h fasting glucose and improved i.p. GTT; unchanged HbA1c (3.7% vs. 3.8% ctrl).",
+      "interpretation": "Canagliflozin joins rapamycin, acarbose, and 17α-estradiol as one of the four highest-magnitude NIA ITP lifespan extenders—increasing both median (+14%) and 90th-percentile maximum survival (+9%) across genetically heterogeneous males."
+    },
+    {
+      "id": "females_pooled",
+      "label": "Females — Pooled 3 Sites",
+      "badge": "+1% Median (n.s.)",
+      "sublabel": "3.7× Higher Plasma Drug & -41% Fat",
+      "medianDeltaPct": 1,
+      "max90DeltaPct": 1,
+      "pVal": "Log-rank n.s. | Wang-Allison 90th n.s.",
+      "siteBreakdown": [
+        { "site": "The Jackson Laboratory (TJL)", "max90Delta": "Median +3%", "logRankP": "n.s.", "waSig": "Not significant" },
+        { "site": "University of Michigan (UM)", "max90Delta": "Median +4%", "logRankP": "n.s.", "waSig": "Not significant" },
+        { "site": "UT Health San Antonio (UT)", "max90Delta": "Median -4%", "logRankP": "n.s.", "waSig": "Not significant" }
+      ],
+      "pkAndMetabolic": "22-month plasma Cana: 13.2 ± 0.9 μg/mL (n = 5)—3.7× higher than males (p < 0.001), with significantly higher kidney & brain drug levels too! Dramatic 17–19% weight reduction (p < 0.0001) and 41% fat-mass decline at 20–22 mo, plus improved fasting glucose and i.p. GTT; unchanged HbA1c (3.5% vs. 3.5% ctrl).",
+      "interpretation": "Proves that lack of female longevity was NOT caused by under-dosing or failed glycemic action. Instead, females may have experienced over-exposure at 180 ppm or sex-hormone-dependent metabolic differences (mirroring acarbose and 17α-estradiol)."
+    },
+    {
+      "id": "itp_context",
+      "label": "Peak-Glucose Hypothesis",
+      "badge": "Cana vs. Acarbose",
+      "sublabel": "Two distinct routes to peak blunting",
+      "medianDeltaPct": 14,
+      "max90DeltaPct": 9,
+      "pVal": "Convergent male longevity across drug classes",
+      "siteBreakdown": [
+        { "site": "Canagliflozin (SGLT2 + SGLT1)", "max90Delta": "+14% M med / +9% 90th", "logRankP": "p < 0.001", "waSig": "Renal glucose excretion + slowed gut uptake" },
+        { "site": "Acarbose (α-Glucosidase Inhib.)", "max90Delta": "+22% M / +5% F med", "logRankP": "p < 0.001", "waSig": "Blocks intestinal starch breakdown" },
+        { "site": "17α-Estradiol (Non-Feminizing E2)", "max90Delta": "Male-only extension", "logRankP": "p < 0.001", "waSig": "Blocked by early male castration" }
+      ],
+      "pkAndMetabolic": "Neither canagliflozin nor acarbose lowered average integrated HbA1c in non-diabetic UM-HET3 mice, yet BOTH blunted postprandial peak glucose surges and extended male lifespan—highlighting peak glycemic excursions as a key aging driver alongside hepatic mTORC1 suppression, AMPK activation, ketogenesis, and FGF21 elevation.",
+      "interpretation": "Blunting daily postprandial glucose spikes—rather than merely lowering average HbA1c—may postpone late-life neoplastic (76% vs 82% of deaths, p = 0.12) and degenerative pathologies."
+    }
+  ],
+  "pkComparisonTable": [
+    { "metric": "Median Lifespan Change (Pooled 3 Sites)", "males": "+14% (p < 0.001)", "females": "+1% (n.s.)", "implication": "Strong male-specific survival extension across TJL, UM & UT" },
+    { "metric": "90th Percentile ('Max') Survival (Pooled)", "males": "+9% (WA p < 0.001)", "females": "+1% (n.s.)", "implication": "Site-specific male gains: +15% TJL, +9% UM, +3% UT" },
+    { "metric": "Plasma Canagliflozin at 22 Months", "males": "3.6 ± 0.6 μg/mL (n = 8)", "females": "13.2 ± 0.9 μg/mL (n = 5)", "implication": "3.7× higher in females (p < 0.001); brain & kidney also higher" },
+    { "metric": "Plasma Canagliflozin (Young, 8 Wks)", "males": "0.36–0.86 μg/mL (n = 3)", "females": "2.12–3.53 μg/mL (n = 4)", "implication": "Sex-dimorphic PK present early (p = 0.003); matches human therapeutic range" },
+    { "metric": "Midlife Body Weight vs. Controls", "males": "-5% to -8% (12–18 mo)", "females": "-17% to -19% (12–24 mo)", "implication": "Greater weight reduction in females did not translate to longer lifespan" },
+    { "metric": "NMR Fat Mass at 20–22 Months", "males": "Unchanged vs. controls", "females": "-41% fat mass (-18% total)", "implication": "Fat loss alone cannot explain male longevity gain" },
+    { "metric": "Whole-Blood HbA1c (After 7–8 Mo)", "males": "3.7% vs. 3.8% ctrl (n.s.)", "females": "3.5% vs. 3.5% ctrl (n.s.)", "implication": "Peak glucose blunting—not mean HbA1c—tracks lifespan gain" },
+    { "metric": "Neoplasia as Inferred Cause of Death", "males": "76% Cana vs. 82% ctrl (pooled sexes, p = 0.12)", "females": "Included in pooled necropsy (n = 120)", "implication": "Same lethal spectrum delayed to older age (mean necropsy age 873 d M / 892 d F vs 845 / 857 d)" }
+  ],
+  "keyFindings": [
+    {
+      "title": "Reproducible 3-Site NIA ITP Male Lifespan Extension",
+      "desc": "In genetically heterogeneous UM-HET3 mice tested independently at TJL, UM, and UT, 180 ppm canagliflozin from 7 months increased pooled male median lifespan by +14% (p < 0.001) and 90th-percentile maximal lifespan by +9% (Wang-Allison p < 0.001)."
+    },
+    {
+      "title": "The Female Pharmacokinetic & Fat-Loss Paradox",
+      "desc": "Female mice showed no lifespan increase (+1% median, n.s.) despite accumulating 3.7-fold higher plasma canagliflozin (13.2 vs. 3.6 μg/mL, p < 0.001), losing 41% of fat mass, and achieving lower fasting glucose and better glucose tolerance."
+    },
+    {
+      "title": "Peak Postprandial Glucose Blunting Over Mean HbA1c",
+      "desc": "Like acarbose, canagliflozin did not alter HbA1c in non-diabetic mice (3.7% vs. 3.8% M; 3.5% vs. 3.5% F), pointing toward daily peak glucose excursions—alongside hepatic mTORC1 inhibition, AMPK activation, mild ketogenesis, and FGF21—as key geroprotective levers."
+    },
+    {
+      "title": "Broad Delay of Age-Related Neoplasia & Pathology",
+      "desc": "Blinded end-of-life geropathology (n = 120 mice dying >600 days) found unchanged proportions of lethal neoplasia (76% Cana vs. 82% control, p = 0.12) and incidental lesions occurring at significantly older ages—consistent with slowed biological aging rather than single-disease prevention."
+    }
+  ],
+  "limitations": [
+    {
+      "title": "Unexplained Sexual Dimorphism & Possible Female Over-Exposure",
+      "detail": "Because females accumulated ~3.7× higher plasma, brain, and kidney canagliflozin at 180 ppm, this single-dose design could not distinguish whether females are biologically unresponsive to SGLT2 inhibition or simply suffered dose-related toxicity/excess fat depletion at 180 ppm (motivating follow-up lower-dose ITP testing)."
+    },
+    {
+      "title": "Early-Adult Initiation (7 Months) vs. Late-Life Start",
+      "detail": "Canagliflozin started at 7 months of age (young adult equivalent) rather than late middle age (16–20 months). Later ITP follow-up studies were launched specifically to evaluate whether late-life initiation retains lifespan benefits."
+    },
+    {
+      "title": "End-of-Life Necropsy Power & Lack of Cross-Sectional Healthspan Metrics",
+      "detail": "Only 120 mice (20 per site per arm) underwent full histopathology, limiting statistical power for rare causes of death; moreover, this initial ITP survival report did not measure longitudinal frailty, cognition, or muscle strength (subsequently explored in follow-up Wayne State neuroprotection studies)."
+    },
+    {
+      "title": "Translational Safety Considerations in Non-Diabetic Humans",
+      "detail": "While SGLT2 inhibitors dramatically reduce cardiovascular death, heart failure hospitalization, and kidney progression in human clinical trials (without major sex-specific differences), clinical risks—including genital mycotic infections, volume depletion/orthostasis, and rare euglycemic ketoacidosis—must be weighed in healthy non-diabetic adults."
+    }
+  ],
+  "conclusions": [
+    {
+      "title": "FDA-Approved SGLT2 Inhibitor Validated by the Gold-Standard NIA ITP",
+      "content": "Canagliflozin joins rapamycin, acarbose, and 17α-estradiol in the top tier of multi-site NIA ITP interventions—extending both median (+14%) and 90th-percentile (+9%) lifespan in genetically diverse male mice."
+    },
+    {
+      "title": "Glycemic Peaks & Fuel-Switching as Core Aging Mechanisms",
+      "content": "Convergent longevity from canagliflozin and acarbose without HbA1c changes highlights postprandial glucose peaks, mild ketogenesis, AMPK activation, and hepatic mTORC1 restraint as potent druggable axes of aging."
+    },
+    {
+      "title": "Sex-Specific Pharmacokinetics Matter Critically in Geroscience",
+      "content": "Females had 3.7-fold higher circulating drug exposure and lost 41% fat mass without living longer—underscoring that geroprotector dosing cannot assume sex-invariant pharmacokinetics or body-composition effects."
+    }
+  ],
+  "protocolImplications": "SGLT2 inhibitors (canagliflozin, empagliflozin, dapagliflozin) are prescription medications with proven human mortality benefits in type 2 diabetes, heart failure, and chronic kidney disease, and now gold-standard NIA ITP male lifespan validation. For healthy individuals without a clinical indication, the mechanistic lesson from both canagliflozin and acarbose is immediately actionable: blunting large postprandial glucose spikes via meal sequencing (fiber/protein before carbohydrates), post-meal Zone 1–2 walking, and preserving muscle insulin sensitivity targets the exact glycemic-excursion pathway linked to mammalian longevity."
+}

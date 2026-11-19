@@ -14,6 +14,7 @@ import { Header } from './components/Header';
 import { Footer } from './components/Footer';
 import { StudyScorecard } from './components/StudyScorecard';
 import { ConclusionsSection } from './components/ConclusionsSection';
+import { LimitationsDisclosure } from './components/LimitationsDisclosure';
 
 export const NonlinearAgingWebpage: React.FC = () => {
   const [selectedWaveId, setSelectedWaveId] = useState<string>('wave_44');
@@ -406,6 +407,13 @@ export const NonlinearAgingWebpage: React.FC = () => {
             ))}
           </div>
         </section>
+
+        {/* Critical Appraisal & Limitations */}
+        <LimitationsDisclosure
+          paperTitle="Shen et al. (2024)"
+          limitations={nonlinearData.limitations}
+          accentColor="indigo"
+        />
 
         {/* Standardized Conclusions & Related Research */}
         <ConclusionsSection

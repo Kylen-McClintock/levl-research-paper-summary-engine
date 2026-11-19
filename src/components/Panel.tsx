@@ -8,6 +8,20 @@ interface PanelProps {
   icon?: React.ReactNode;
 }
 
+const PANEL_BORDER_CLASSES: Record<'cyan' | 'green' | 'magenta' | 'none', string> = {
+  cyan: 'border-cyan',
+  green: 'border-green',
+  magenta: 'border-magenta',
+  none: '',
+};
+
+const PANEL_TEXT_CLASSES: Record<'cyan' | 'green' | 'magenta' | 'none', string> = {
+  cyan: 'text-cyan',
+  green: 'text-green',
+  magenta: 'text-magenta',
+  none: 'text-primary',
+};
+
 export const Panel: React.FC<PanelProps> = ({
   children,
   title,
@@ -15,8 +29,8 @@ export const Panel: React.FC<PanelProps> = ({
   borderColor = 'none',
   icon
 }) => {
-  const borderClass = borderColor !== 'none' ? `border-${borderColor}` : '';
-  const textClass = borderColor !== 'none' ? `text-${borderColor}` : 'text-primary';
+  const borderClass = PANEL_BORDER_CLASSES[borderColor];
+  const textClass = PANEL_TEXT_CLASSES[borderColor];
 
   return (
     <div className={`panel ${borderClass} ${className} flex flex-col gap-3 relative`}>

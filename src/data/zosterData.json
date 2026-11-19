@@ -1,0 +1,168 @@
+{
+  "titleBlock": {
+    "headline": "A natural experiment on the effect of herpes zoster vaccination on dementia",
+    "authors": "Eyting, M., Xie, M., Michalik, F., Heß, S., Chung, S. & Geldsetzer, P.",
+    "journal": "Nature",
+    "year": 2025,
+    "doi": "10.1038/s41586-025-08800-x",
+    "pmid": "40175543",
+    "pmcid": "PMC12058522",
+    "summary": "Exploiting Wales's strict 2 September 1933 date-of-birth eligibility threshold for live-attenuated herpes zoster vaccination (Zostavax) across 282,541 dementia-free older adults, a regression discontinuity natural experiment proves that receiving the shingles vaccine causally reduced new 7-year dementia diagnoses by 3.5 percentage points (95% CI 0.6–7.1, p = 0.019)—a 20.0% relative reduction (95% CI 6.5–33.4), with stronger protection in women and independent confirmation in England & Wales death certificates."
+  },
+  "studyOverview": [
+    {
+      "title": "The Question",
+      "content": "Prior observational EHR studies suggested lower dementia rates among shingles-vaccinated adults, but could not rule out healthy-vaccinee confounding (differences in health literacy, lifestyle, or preventive care). Does herpes zoster vaccination truly exert a causal protective effect against dementia?"
+    },
+    {
+      "title": "What They Did",
+      "content": "Using Welsh NHS SAIL Databank electronic health records (n = 282,541 adults born 1925–1942 without prior dementia; 7-year follow-up from 1 Sept 2013 to 31 Aug 2020), researchers exploited the strict rollout cutoff: adults born before 2 Sept 1933 were permanently ineligible for Zostavax, whereas those born on or after 2 Sept 1933 became eligible. They applied fuzzy regression discontinuity (RD), difference-in-differences instrumental variables (DID-IV, n = 96,767), and England & Wales death certificate validation."
+    },
+    {
+      "title": "What They Found",
+      "content": "Crossing the 1-week birthdate threshold jumped vaccine receipt from 0.01% to 47.2% (p < 0.001) with zero discontinuities in other preventive behaviors, prior diseases, or education. Receiving the vaccine cut 7-year new dementia risk by 3.5 percentage points (p = 0.019; 20.0% relative reduction), replicated by DID-IV (-3.1 pp, p = 0.024) and national death certificates (~1 in 20 dementia deaths averted over 9 years), with markedly stronger effects in women."
+    }
+  ],
+  "discontinuityStats": [
+    {
+      "metric": "Zoster Vaccine Uptake Jump (1 Week Across Cutoff)",
+      "ineligible": "0.01%",
+      "eligible": "47.2%",
+      "effect": "+47.2 percentage points (p < 0.001)",
+      "ci": "Sharp quasi-randomization at 2 Sept 1933"
+    },
+    {
+      "metric": "Shingles Validation (CACE — Actually Vaccinated)",
+      "ineligible": "Baseline risk",
+      "eligible": "Vaccinated compliers",
+      "effect": "-2.3 pp absolute (-37.2% relative)",
+      "ci": "95% CI 0.5–3.9 pp (p = 0.011); matches Zostavax RCTs"
+    },
+    {
+      "metric": "Dementia — Eligible (Intent-to-Treat RD)",
+      "ineligible": "Born just before cutoff",
+      "eligible": "Born just after cutoff",
+      "effect": "-1.3 pp absolute (-8.5% relative)",
+      "ci": "95% CI 0.2–2.7 pp (p = 0.022; n = 83,167 in BW)"
+    },
+    {
+      "metric": "Dementia — Vaccinated (Fuzzy RD CACE, Primary)",
+      "ineligible": "Unvaccinated compliers",
+      "eligible": "Vaccinated compliers",
+      "effect": "-3.5 pp absolute (-20.0% relative)",
+      "ci": "95% CI 0.6–7.1 pp (p = 0.019; 95% CI 6.5–33.4% rel)"
+    },
+    {
+      "metric": "Dementia — DID-IV Cross-Method Replication",
+      "ineligible": "Pre-Sept cohorts",
+      "eligible": "1933/34 Post-Sept cohort",
+      "effect": "-3.1 pp absolute",
+      "ci": "95% CI -5.8 to -0.4 pp (p = 0.024; n = 96,767)"
+    }
+  ],
+  "explorerTabs": [
+    {
+      "id": "natural_experiment",
+      "label": "The 1933 Natural Experiment",
+      "badge": "Quasi-Randomization",
+      "sublabel": "0.01% → 47.2% uptake jump",
+      "headline": "Why a 1-Week Birthdate Cutoff Solves Healthy-Vaccinee Confounding",
+      "summary": "On 1 September 2013, Wales launched live-attenuated Zostavax with a rigid eligibility wall: adults born before 2 September 1933 (aged ≥80) were permanently barred, while those born on or after 2 September 1933 became eligible for at least 1 year.",
+      "highlights": [
+        "Across 282,541 dementia-free Welsh adults (35,307 new dementia cases over 7 years), vaccine uptake leaped abruptly from 0.01% to 47.2% across a 1-week age gap.",
+        "Empirical covariate balance checks confirmed zero jump across the cutoff in prior flu vaccination, pneumococcal vaccine, statin use, antihypertensives, breast cancer screening, past shingles, predicted dementia risk score, or 2011 Census educational attainment.",
+        "Because confounding can occur ONLY if another health policy used the exact same 2 September 1933 birthdate cutoff, the design achieves clinical-trial-like exchangeability around the threshold."
+      ]
+    },
+    {
+      "id": "causal_outcomes",
+      "label": "Causal Dementia Reduction",
+      "badge": "-20.0% Relative Risk",
+      "sublabel": "-3.5 pp over 7 years",
+      "headline": "Consistent Causal Protection Across RD, DID-IV, Prescriptions & Death Certificates",
+      "summary": "After first validating that their regression discontinuity model accurately reproduced Zostavax's known RCT efficacy against shingles (-37.2% relative, p = 0.011), researchers quantified its causal impact on incident dementia.",
+      "highlights": [
+        "Primary Fuzzy RD (CACE, bandwidth 90.6 weeks, n = 56,098): receiving Zostavax cut 7-year dementia probability by 3.5 percentage points (95% CI 0.6–7.1, p = 0.019), a 20.0% relative reduction (95% CI 6.5–33.4).",
+        "Difference-in-Differences Instrumental Variable (DID-IV, n = 96,767) relaxed RD continuity assumptions and yielded a nearly identical -3.1 percentage point reduction (95% CI -5.8 to -0.4, p = 0.024).",
+        "Effects held when defining dementia strictly by new Alzheimer's medication prescriptions (donepezil, galantamine, rivastigmine, memantine), and replicated independently on England & Wales national death certificates (~1 in 20 dementia-cause deaths averted over 9 years)."
+      ]
+    },
+    {
+      "id": "mechanisms",
+      "label": "Dual Neuro-Immune Mechanisms",
+      "badge": "VZV + Trained Immunity",
+      "sublabel": "Stronger effect in women",
+      "headline": "Both Viral Reactivation Suppression & Off-Target Immunomodulation",
+      "summary": "Five dedicated tests ruled out healthcare-utilization or ascertainment bias after averted shingles episodes—leaving two non-mutually exclusive biological mechanisms supported by exploratory data.",
+      "highlights": [
+        "VZV Reactivation Suppression: Dementia divergence emerged >1 year post-vaccination (lagging rapid anti-VZV immunity); patients with recurrent shingles episodes had higher dementia risk, and antiviral treatment during shingles was associated with lower subsequent dementia incidence. VZV reactivation can trigger cerebral vasculopathy, amyloid/tau aggregation, neuroinflammation, and secondary HSV-1 reactivation.",
+        "Pathogen-Independent Immunomodulation: Protection was markedly stronger in women than men despite identical vaccine uptake and shingles efficacy—a hallmark of live-attenuated vaccine trained/heterologous immunity.",
+        "Effect Heterogeneity: Dementia protection appeared larger in adults without recent influenza vaccination and without baseline autoimmune/allergic conditions, consistent with generalized immune-reprogramming pathways."
+      ]
+    },
+    {
+      "id": "falsification",
+      "label": "Falsification & Robustness",
+      "badge": "Zero Other Diseases",
+      "sublabel": "Placebo cutoffs & frequent users",
+      "headline": "Specificity to Shingles & Dementia Across Six Stress Tests",
+      "summary": "To eliminate any lingering bias from competing policies or diagnostic drift, the team ran exhaustive negative-control and sensitivity analyses.",
+      "highlights": [
+        "Negative-Control Outcomes: Zoster eligibility showed no effect on the 10 leading causes of DALYs/mortality in Wales (age 70+) or Charlson Comorbidity Index conditions—nor on uptake of other preventive services.",
+        "Placebo Cutoff Dates: Shifting the 2 September threshold to the 3 years before/after 1933 (and 6 preceding years with full 7-year follow-up) produced a significant dementia drop ONLY at the true 2 September 1933 cutoff.",
+        "Healthcare Contact Control: Restricting to 247,784 frequent GP visitors (87.6% of cohort) or adjusting for primary-care visits, hospitalizations, and grace periods (0–12 months) left the -3.5 pp effect intact."
+      ]
+    }
+  ],
+  "keyFindings": [
+    {
+      "title": "Quasi-Randomized Causal Proof in 282,541 Older Adults",
+      "desc": "Wales's rigid 2 September 1933 birthdate cutoff created a 47.2-percentage-point discontinuity in zoster vaccination across a 1-week age boundary while keeping prior health, education, and preventive care completely balanced."
+    },
+    {
+      "title": "One-Fifth Relative Reduction in 7-Year Dementia Risk",
+      "desc": "Actually receiving the live-attenuated zoster vaccine lowered absolute 7-year dementia risk by 3.5 percentage points (95% CI 0.6–7.1, p = 0.019), corresponding to a 20.0% relative reduction (95% CI 6.5–33.4) and confirmed via DID-IV (-3.1 pp, p = 0.024)."
+    },
+    {
+      "title": "Independent National Mortality Replication",
+      "desc": "Applying the identical natural-experiment design to death certificate records across England and Wales (where England accounts for ~95% of combined population) confirmed ~1 in 20 underlying dementia deaths averted over 9 years from eligibility alone."
+    },
+    {
+      "title": "Markedly Stronger Protection in Women",
+      "desc": "Despite slightly larger vaccine uptake jumps in men and equal shingles efficacy across sexes, dementia risk reduction was substantially stronger in women—supporting a synergy between VZV suppression and sex-dimorphic live-vaccine immunomodulation."
+    }
+  ],
+  "limitations": [
+    {
+      "title": "Live-Attenuated Zostavax vs. Modern Recombinant Shingrix",
+      "detail": "Because the newer adjuvanted recombinant subunit vaccine (Shingrix) only replaced Zostavax in the UK in September 2023—after the 2013–2021 follow-up ended—this study's causal estimates apply directly to live-attenuated Zostavax. Whether Shingrix produces equal or larger dementia protection (especially if live-vaccine off-target immunity plays a major role) requires separate evaluation."
+    },
+    {
+      "title": "Local Average Treatment Effect Around Ages 79–80",
+      "detail": "Regression discontinuity weights observations most heavily right around the 2 September 1933 eligibility cutoff (adults turning 79–80 at rollout). While biologically plausible across older adulthood, the exact magnitude of dementia risk reduction when vaccinated at ages 50–70 cannot be directly estimated from this cutoff alone."
+    },
+    {
+      "title": "Electronic Health Record Under-Detection & 8-Year Follow-Up Cap",
+      "detail": "Routine NHS primary/secondary care EHRs under-detect or delay dementia diagnoses, though non-differential misclassification across the birthdate cutoff biases absolute effect estimates conservatively toward zero. Maximum follow-up was 8 years (7 years primary, ending pre-COVID-19 disruptions), leaving longer-term durability beyond 8 years open."
+    },
+    {
+      "title": "Wide Confidence Intervals in Men & Dementia Subtype Aggregation",
+      "detail": "Because clinical subtypes overlap heavily in routine records, the primary endpoint combined all-cause dementia rather than biomarker-confirmed Alzheimer's vs. vascular dementia. Lower baseline dementia incidence among older men yielded wider confidence intervals, so substantial benefit in men cannot be excluded despite the stronger point estimate in women."
+    }
+  ],
+  "conclusions": [
+    {
+      "title": "Strongest Causal Human Evidence Linking Neurotropic Viruses & Dementia",
+      "content": "By overcoming healthy-vaccinee confounding via a strict birthdate cutoff in 282,541 adults, Eyting et al. establish that herpes zoster vaccination prevents or substantially delays roughly 1 in 5 new dementia diagnoses over 7 years."
+    },
+    {
+      "title": "Neuro-Immunosenescence Is a Modifiable Longevity Target",
+      "content": "Preventing clinical and subclinical varicella-zoster reactivation—combined with vaccine-induced immune remodeling—outperforms current anti-amyloid pharmaceuticals in cost-effectiveness and safety profile."
+    },
+    {
+      "title": "Actionable Preventive Medicine Already Available Globally",
+      "content": "Because zoster vaccination is already standard preventive care for adults aged ≥50 to prevent shingles and postherpetic neuralgia, potential cognitive protection represents a high-value secondary healthspan benefit while randomized trials clarify optimal vaccine formulations."
+    }
+  ],
+  "protocolImplications": "Adult herpes zoster vaccination is already widely recommended by clinical guidelines (typically starting at age 50 with the recombinant Shingrix vaccine in the US/UK) to prevent painful shingles and postherpetic neuralgia. This landmark Nature natural experiment provides compelling causal evidence that keeping adult immunizations current—particularly against neurotropic herpesviruses—may also deliver a ~20% relative reduction in late-life dementia risk, making guideline-concordant zoster vaccination one of the highest-ROI, lowest-risk neuro-longevity interventions available today."
+}

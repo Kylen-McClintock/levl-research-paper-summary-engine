@@ -13,6 +13,7 @@ import { Header } from './components/Header';
 import { Footer } from './components/Footer';
 import { StudyScorecard } from './components/StudyScorecard';
 import { ConclusionsSection } from './components/ConclusionsSection';
+import { LimitationsDisclosure } from './components/LimitationsDisclosure';
 
 export const RapaTramWebpage: React.FC = () => {
   const [selectedArmId, setSelectedArmId] = useState<string>('combination');
@@ -304,6 +305,13 @@ export const RapaTramWebpage: React.FC = () => {
             ))}
           </div>
         </section>
+
+        {/* Critical Appraisal & Limitations */}
+        <LimitationsDisclosure
+          paperTitle="Gkioni et al. (2025)"
+          limitations={rapaTramData.limitations}
+          accentColor="orange"
+        />
 
         {/* Standardized Conclusions & Related Research */}
         <ConclusionsSection

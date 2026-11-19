@@ -18,6 +18,7 @@ import {
 import { Footer } from './components/Footer';
 import { StudyScorecard } from './components/StudyScorecard';
 import { ConclusionsSection } from './components/ConclusionsSection';
+import { LimitationsDisclosure } from './components/LimitationsDisclosure';
 
 export const CrExWebpage = () => {
   const [selectedClockId, setSelectedClockId] = useState<string>('eml');
@@ -472,6 +473,15 @@ export const CrExWebpage = () => {
           ))}
         </div>
       </section>
+
+      {/* Critical Appraisal & Limitations */}
+      <div className="relative z-10 max-w-7xl mx-auto px-6 py-12 border-t border-white/10">
+        <LimitationsDisclosure
+          paperTitle="Fiorito et al. (2025)"
+          limitations={data.limitations}
+          accentColor="fuchsia"
+        />
+      </div>
 
       {/* Standardized Conclusions & Related Research */}
       <ConclusionsSection

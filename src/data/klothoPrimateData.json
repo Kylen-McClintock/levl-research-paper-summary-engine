@@ -1,0 +1,149 @@
+{
+  "titleBlock": {
+    "headline": "Longevity factor klotho enhances cognition in aged nonhuman primates",
+    "authors": "Castner, S.A., Gupta, S., Wang, D., Moreno, A.J., Park, C., Chen, C., Poon, Y., Groen, A., Greenberg, K., David, N., Boone, T., Baxter, M.G., Williams, G.V. & Dubal, D.B.",
+    "journal": "Nature Aging",
+    "year": 2023,
+    "doi": "10.1038/s43587-023-00441-x",
+    "pmid": "37400721",
+    "pmcid": "PMC10432271",
+    "summary": "A single low-dose peripheral subcutaneous injection (10 μg/kg) of secreted rhesus α-klotho protein (96% homologous to human klotho) raised serum klotho ~5-fold and rapidly enhanced spatial and working memory in aged rhesus macaques (mean age 21.8 years, ~65 human years)—manifesting within 4 hours (HML p = 0.0077) and persisting for at least 14–23 days (HML p = 0.0035; NML p = 0.0006), whereas higher doses (20 and 30 μg/kg) failed to improve cognition."
+  },
+  "studyOverview": [
+    {
+      "title": "The Question",
+      "content": "Systemic administration of the longevity hormone α-klotho boosts synaptic plasticity and memory in mice, but rodent brains lack the structural and prefrontal network complexity of primates. Can peripheral klotho enhance cognition in aged nonhuman primates—and what therapeutic dose window is required?"
+    },
+    {
+      "title": "What They Did",
+      "content": "Researchers produced recombinant secreted rhesus α-klotho (96% identical to human KL), validated its biological activity in C57BL/6J mice (CA1 hippocampal LTP & Y-maze), established dose-dependent serum pharmacokinetics in aged rhesus macaques (0.4–30 μg/kg s.c.), and tested spatial/working memory in 18 aged macaques (13F, 5M; mean 21.78 ± 3.80 yr, equivalent to ~65 human years) using the prefrontal-hippocampal Spatial Delayed Response (SDR) task across Normal (NML) and High Memory Load (HML) paradigms."
+    },
+    {
+      "title": "What They Found",
+      "content": "A single 10 μg/kg s.c. injection increased aged macaque serum klotho ~5-fold (matching human cord-blood physiological levels) and significantly improved both HML memory (at 4 h p = 0.0077 and 14–23 days p = 0.0035) and NML memory across Weeks 1–2 (p = 0.0006 overall)—outlasting its ~29.5-hour serum half-life by over a week. Strikingly, higher doses (20 and 30 μg/kg) showed no significant benefit, revealing a sharp physiological inverted-U dose window in primates."
+    }
+  ],
+  "doseWindows": [
+    {
+      "id": "dose_10",
+      "label": "10 μg/kg s.c. (Optimal)",
+      "badge": "Physiological Window (~5×)",
+      "sublabel": "Rapid & ≥2-week memory boost",
+      "serumRise": "~5-fold above aged macaque baseline at 4 h (matching human neonatal cord blood vs. adult levels and the 3.5–6× effective range in mice)",
+      "monkeysTested": "n = 9 aged macaques (6F, 3M; 11 HML sessions & 46 NML sessions)",
+      "hmlOutcome": "Significantly enhanced High Memory Load (6–9 wells, 0–15 s delay) within 4 hours (p = 0.0077 vs. Vehicle) AND remained significantly elevated 14–23 days post-injection (p = 0.0035).",
+      "nmlOutcome": "Significantly improved Normal Memory Load (4–7 wells, 0–32 s delay) across 1–14 days (p = 0.0006 vs. Vehicle + Baseline), including both Week 1 (Days 1–7, p = 0.0080) and Week 2 (Days 8–14, p = 0.0021), independent of sex.",
+      "barPct": 100,
+      "verdict": "Statistically significant, durable cognitive rescue lasting ≥2 weeks from a single injection."
+    },
+    {
+      "id": "dose_20",
+      "label": "20 μg/kg s.c. (Mid-High)",
+      "badge": "Supraphysiological",
+      "sublabel": "No significant cognitive gain",
+      "serumRise": "Significantly higher serum KL than 10 μg/kg (p = 0.0479 vs. 10 μg/kg; supra-physiological elevation above natural lifespan range)",
+      "monkeysTested": "n = 7 aged macaques (5F, 2M; 7 HML sessions & 31 NML sessions)",
+      "hmlOutcome": "No statistically significant cognitive enhancement on the High Memory Load task compared to Vehicle (non-significant 2–5% shift; did not impair cognition).",
+      "nmlOutcome": "No statistically significant cognitive enhancement on the Normal Memory Load task across the 2-week testing window.",
+      "barPct": 22,
+      "verdict": "Lost efficacy in primates despite working at high doses in mice—demonstrating a narrow inverted-U window."
+    },
+    {
+      "id": "dose_30",
+      "label": "30 μg/kg s.c. (High)",
+      "badge": "Supraphysiological",
+      "sublabel": "No significant cognitive gain",
+      "serumRise": "Highest tested serum KL elevation (p = 0.0508 vs. 10 μg/kg; well above human cord-blood physiological range)",
+      "monkeysTested": "n = 13 aged macaques (9F, 4M; 13 HML sessions & 40 NML sessions)",
+      "hmlOutcome": "No statistically significant improvement in High Memory Load working memory accuracy vs. Vehicle (non-significant 2–5% shift; no cognitive impairment detected).",
+      "nmlOutcome": "No statistically significant improvement in Normal Memory Load accuracy over 1–14 days.",
+      "barPct": 18,
+      "verdict": "Confirms that excessive systemic KL disrupts balanced multimodal signaling in complex primate prefrontal networks."
+    },
+    {
+      "id": "mouse_val",
+      "label": "Mouse Biological Validation",
+      "badge": "10 μg/kg Rhesus KL",
+      "sublabel": "CA1 LTP & Y-maze proof",
+      "serumRise": "~6-fold serum KL increase at 4 h in mice (vs. 3.5-fold in lifelong KL transgenic overexpressing mice)",
+      "monkeysTested": "C57BL/6J mice: CA1 LTP (n = 10 KL vs 8 Veh slices, 3 mice/group) & Y-maze (n = 29 KL vs 28 Veh)",
+      "hmlOutcome": "Hippocampal CA1 theta-burst LTP (final 10 min fEPSP slope) increased robustly 4 hours post-injection (p < 0.0001 by slice; p = 0.0039 by mouse).",
+      "nmlOutcome": "Spontaneous alternation working memory in the small Y-maze increased significantly at 4 hours (p = 0.0243) without altering total locomotor movements.",
+      "barPct": 90,
+      "verdict": "Confirmed rhesus secreted α-klotho is fully bioactive before primate trials; unlike monkeys, mice tolerated higher doses without losing efficacy."
+    }
+  ],
+  "pkDurabilityTimeline": [
+    {
+      "timepoint": "0 Hours (Baseline)",
+      "serumState": "Aged baseline KL (declines with age in humans & macaques)",
+      "cognitionState": "Stable SDR working memory baseline (~70 ± 2.5% correct on titrated NML); baseline vs. Vehicle showed no difference."
+    },
+    {
+      "timepoint": "4 Hours Post-10 μg/kg s.c.",
+      "serumState": "~5-fold physiological serum KL surge (matching human cord blood)",
+      "cognitionState": "Rapid onset of High Memory Load (HML) working memory improvement (p = 0.0077 vs. Vehicle)."
+    },
+    {
+      "timepoint": "~29.5 Hours Post-Injection",
+      "serumState": "Estimated serum half-life in aging rhesus macaques (~29.5 h vs. 7 min in rodents)",
+      "cognitionState": "Circulating exogenous KL begins clearing—yet Week 1 NML accuracy remains significantly elevated (Days 1–7, p = 0.0080)."
+    },
+    {
+      "timepoint": "Days 8–23 Post-Injection",
+      "serumState": "Exogenous KL fully cleared from systemic circulation",
+      "cognitionState": "Enduring synaptic remodeling: Week 2 NML (p = 0.0021) and Day 14–23 HML (p = 0.0035) remain significantly enhanced ≥2 weeks after a single dose!"
+    }
+  ],
+  "keyFindings": [
+    {
+      "title": "First Nonhuman Primate Cognitive Rescue via Systemic Klotho",
+      "desc": "In 18 aged rhesus macaques (mean age 21.8 years, ~65 human years; 93% phylogenetic similarity to humans), a single 10 μg/kg subcutaneous injection of rhesus α-klotho enhanced both High Memory Load (p = 0.0077) and Normal Memory Load (p = 0.0006) prefrontal-hippocampal memory."
+    },
+    {
+      "title": "Single-Dose Durability Outlasts Hormone Half-Life by >10×",
+      "desc": "Despite an estimated ~29.5-hour serum half-life in aged macaques, a single injection produced memory improvements starting within 4 hours and persisting through Weeks 1–2 (NML Days 8–14 p = 0.0021; HML Days 14–23 p = 0.0035)—pointing to durable synaptic reorganization."
+    },
+    {
+      "title": "Primate-Specific Inverted-U Therapeutic Dose Window",
+      "desc": "While mice continue to benefit from much higher klotho doses, aged macaques responded ONLY to the physiological 10 μg/kg dose (~5× serum rise matching human cord blood), whereas 20 μg/kg and 30 μg/kg produced no significant cognitive benefit."
+    },
+    {
+      "title": "Peripheral-to-Brain Signaling Without Crossing the BBB",
+      "desc": "Because peripherally injected α-klotho does not cross the blood-brain barrier (as established by autoradiography and His-tagged studies), cognitive rescue relies on peripheral intermediary messengers—which the Dubal lab identified one month later (Park et al., Nature Aging 2023) as platelet-derived PF4/CXCL4."
+    }
+  ],
+  "limitations": [
+    {
+      "title": "Single Behavioral Paradigm & Non-Drug-Naive Monkeys",
+      "detail": "Aged rhesus macaques were evaluated solely on the Spatial Delayed Response (SDR) working-memory task (chosen because each trial is unique without practice effects) and had prior cognitive/drug testing histories, though every animal returned to stable baseline performance before dosing."
+    },
+    {
+      "title": "Small Per-Dose Primate Sample Sizes & Partial Blinding",
+      "detail": "Nine macaques received the optimal 10 μg/kg dose (7 at 20 μg/kg, 13 at 30 μg/kg), without formal randomization to dosing arms. Blinding was maintained across all mouse experiments and >50% of primate test sessions (authors noted unblinded sessions did not differ appreciably from blinded ones)."
+    },
+    {
+      "title": "Lower Bound (<10 μg/kg) & Chronic Repeat Dosing Unexplored",
+      "detail": "While 0.4 and 2 μg/kg were tested for serum ELISA kinetics, only 10, 20, and 30 μg/kg underwent cognitive testing. Whether doses lower than 10 μg/kg are effective, how long benefits persist beyond 23 days, and whether repeated bi-weekly dosing maintains efficacy without tachyphylaxis or FGF23/phosphate perturbations remain to be tested."
+    },
+    {
+      "title": "Preclinical Translational Stage (No Approved Human KL Drug)",
+      "detail": "Recombinant human α-klotho is not yet an FDA-approved therapeutic; human clinical trials are needed to establish dosing precision (given the sharp primate inverted-U curve), immunogenicity, and efficacy in Alzheimer's disease or normal human cognitive aging."
+    }
+  ],
+  "conclusions": [
+    {
+      "title": "Bridging Mouse Longevity Biology to Primate Cognition",
+      "content": "Demonstrating rapid, ≥2-week working-memory rescue in aged rhesus macaques (~65 human years) de-risks α-klotho replenishment across the critical evolutionary leap from rodents to complex primate prefrontal-hippocampal circuits."
+    },
+    {
+      "title": "Physiological Replenishment Beats Supraphysiological Dosing",
+      "content": "Only the low 10 μg/kg dose restoring serum klotho ~5-fold (to human neonatal levels) enhanced primate cognition, whereas 20–30 μg/kg lost efficacy—highlighting why human klotho trials must target physiological dose ranges."
+    },
+    {
+      "title": "Unifies Peripheral Longevity Hormones with the PF4 Brain Axis",
+      "content": "Together with the companion August 2023 PF4 Triad (Park et al., Nature Aging), this study shows how peripheral systemic factors that cannot cross the BBB can durably remodel brain synapses via platelet and neuro-immune signaling."
+    }
+  ],
+  "protocolImplications": "Recombinant α-klotho is currently an investigational biologic moving toward clinical translation rather than an available human supplement (oral klotho proteins are degraded in the GI tract). In humans, however, endogenous circulating α-klotho levels are measurably modulated by lifestyle: regular aerobic exercise (which acutely elevates both circulating klotho and platelet PF4), adequate vitamin D status (vitamin D receptor directly regulates KL gene transcription), renal protection, and avoiding excess dietary phosphate/chronic stress all support endogenous klotho signaling."
+}
