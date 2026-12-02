@@ -20,6 +20,7 @@ import {
 } from 'lucide-react';
 import hubDataRaw from './data/hubData.json';
 import { Footer } from './components/Footer';
+import { NewsletterCtaCard } from './components/NewsletterCtaCard';
 import {
   ACCENT_STYLES,
   AGING_HALLMARKS,
@@ -618,6 +619,16 @@ export const ResearchHub = () => {
               })}
             </div>
           )}
+        </section>
+
+        {/* Outpace Aging Newsletter CTA */}
+        <section className="max-w-7xl mx-auto px-6 pt-12 pb-4">
+          <NewsletterCtaCard
+            source="research_hub_cta"
+            headingLevel="h2"
+            heading="Get New Longevity Studies Decoded Every Thursday"
+            description="Every week, Outpace Aging breaks down the 5 most consequential peer-reviewed aging studies alongside 1 evidence-backed protocol and 1 actionable modality."
+          />
         </section>
       </main>
 

@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { CheckCircle2, Compass, ArrowRight, ExternalLink } from 'lucide-react';
 import hubDataRaw from '../data/hubData.json';
 import { ACCENT_STYLES, type ConclusionItem, type HubPaper } from '../types/paper';
+import { NewsletterCtaCard } from './NewsletterCtaCard';
 
 const hubData = hubDataRaw as HubPaper[];
 
@@ -153,6 +154,16 @@ export const ConclusionsSection: React.FC<ConclusionsSectionProps> = ({
           </div>
         </div>
       )}
+
+      {/* Outpace Aging Newsletter CTA */}
+      <div className="mt-14">
+        <NewsletterCtaCard
+          source={`research_paper_${paperId}`}
+          headingLevel="h3"
+          heading="Want Briefings Like This Every Thursday?"
+          description="Outpace Aging distills the week's 5 highest-signal peer-reviewed longevity studies—plus 1 evidence-backed protocol and 1 actionable modality—into a 5-minute weekly read."
+        />
+      </div>
     </section>
   );
 };

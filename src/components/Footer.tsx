@@ -8,6 +8,7 @@ const navLinks = [
     { name: "LEV Trajectory", href: "https://www.levlhealth.com/LEVTrajectory/" },
     { name: "About", href: "https://www.levlhealth.com/about" },
     { name: "Learn", href: "https://www.levlhealth.com/learn/" },
+    { name: "Newsletter", href: "https://www.levlhealth.com/newsletter/" },
 ];
 
 export function Footer() {
