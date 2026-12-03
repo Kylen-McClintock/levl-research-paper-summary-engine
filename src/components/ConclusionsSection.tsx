@@ -92,6 +92,16 @@ export const ConclusionsSection: React.FC<ConclusionsSectionProps> = ({
         </div>
       )}
 
+      {/* Outpace Aging Newsletter CTA (right after takeaways & protocol context, before Related Research) */}
+      <div className="mb-14">
+        <NewsletterCtaCard
+          source={`research_paper_${paperId}`}
+          headingLevel="h3"
+          heading="Want Briefings Like This Every Thursday?"
+          description="Outpace Aging distills the week's 5 highest-signal peer-reviewed longevity studies—plus 1 evidence-backed protocol and 1 actionable modality—into a 5-minute weekly read."
+        />
+      </div>
+
       {/* Related Papers Cross-Navigation */}
       {relatedPapers.length > 0 && (
         <div>
@@ -154,16 +164,6 @@ export const ConclusionsSection: React.FC<ConclusionsSectionProps> = ({
           </div>
         </div>
       )}
-
-      {/* Outpace Aging Newsletter CTA */}
-      <div className="mt-14">
-        <NewsletterCtaCard
-          source={`research_paper_${paperId}`}
-          headingLevel="h3"
-          heading="Want Briefings Like This Every Thursday?"
-          description="Outpace Aging distills the week's 5 highest-signal peer-reviewed longevity studies—plus 1 evidence-backed protocol and 1 actionable modality—into a 5-minute weekly read."
-        />
-      </div>
     </section>
   );
 };

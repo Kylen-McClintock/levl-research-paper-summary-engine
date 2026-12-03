@@ -284,8 +284,19 @@ export const ResearchHub = () => {
       </header>
 
       <main>
+        {/* Compact Outpace Aging Newsletter Bar (top of library, right below Hero stats) */}
+        <section className="max-w-7xl mx-auto px-6 pt-8 pb-0">
+          <NewsletterCtaCard
+            variant="compact"
+            source="research_hub_cta"
+            headingLevel="h2"
+            heading="Get New Longevity Studies Decoded Every Thursday"
+            description="5 peer-reviewed breakthroughs, 1 protocol, and 1 modality—distilled weekly by LEVL."
+          />
+        </section>
+
         {/* Interactive Filter, Hallmark, Sort & Quick-Compare Controls */}
-        <section className="max-w-7xl mx-auto px-6 pt-12 pb-4" aria-label="Filter and compare studies">
+        <section className="max-w-7xl mx-auto px-6 pt-6 pb-4" aria-label="Filter and compare studies">
           <div className="bg-white/[0.02] border border-white/10 rounded-2xl p-5 flex flex-col gap-5">
             {/* Row 1: Search Input + Evidence Tier Filter */}
             <div className="flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4">
@@ -619,16 +630,6 @@ export const ResearchHub = () => {
               })}
             </div>
           )}
-        </section>
-
-        {/* Outpace Aging Newsletter CTA */}
-        <section className="max-w-7xl mx-auto px-6 pt-12 pb-4">
-          <NewsletterCtaCard
-            source="research_hub_cta"
-            headingLevel="h2"
-            heading="Get New Longevity Studies Decoded Every Thursday"
-            description="Every week, Outpace Aging breaks down the 5 most consequential peer-reviewed aging studies alongside 1 evidence-backed protocol and 1 actionable modality."
-          />
         </section>
       </main>
 

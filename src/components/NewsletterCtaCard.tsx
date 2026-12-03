@@ -15,6 +15,7 @@ const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 interface NewsletterCtaCardProps {
   source?: string;
   headingLevel?: 'h2' | 'h3';
+  variant?: 'default' | 'compact';
   eyebrow?: string;
   heading?: string;
   description?: string;
@@ -33,6 +34,7 @@ function getSubscribeEndpoint(): string {
 export const NewsletterCtaCard: React.FC<NewsletterCtaCardProps> = ({
   source = 'research_hub_cta',
   headingLevel = 'h2',
+  variant = 'default',
   eyebrow = 'Outpace Aging • Free Weekly Briefing',
   heading = 'Get New Longevity Studies Decoded Every Thursday',
   description = 'Join readers getting the 5 most consequential peer-reviewed aging papers, 1 evidence-backed protocol, and 1 actionable modality—distilled by the LEVL science team.',
@@ -142,31 +144,42 @@ export const NewsletterCtaCard: React.FC<NewsletterCtaCardProps> = ({
   };
 
   const isSubscribed = Boolean(subscribedEmail) || status === 'success';
+  const isCompact = variant === 'compact';
 
   return (
     <article
       aria-labelledby={headingId}
-      className="newsletter-cta-card relative overflow-hidden rounded-3xl border border-emerald-400/25 bg-gradient-to-br from-emerald-950/35 via-[#0B1220]/95 to-cyan-950/30 p-6 sm:p-8 md:p-10 shadow-2xl"
+      className={`newsletter-cta-card relative overflow-hidden border border-emerald-400/25 bg-gradient-to-br from-emerald-950/35 via-[#0B1220]/95 to-cyan-950/30 shadow-2xl ${
+        isCompact
+          ? 'rounded-2xl p-4 sm:px-6 sm:py-5'
+          : 'rounded-3xl p-6 sm:p-8 md:p-10'
+      }`}
     >
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -top-24 -right-24 h-64 w-64 rounded-full bg-cyan-500/15 blur-3xl"
       />
 
-      <header className="relative z-10 space-y-3">
-        <div className="inline-flex items-center gap-2 rounded-full border border-emerald-400/30 bg-emerald-500/10 px-3 py-1 text-xs font-bold uppercase tracking-wider text-emerald-300">
-          <Sparkles className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+      <header className={`relative z-10 ${isCompact ? 'space-y-1.5' : 'space-y-3'}`}>
+        <div className="inline-flex items-center gap-2 rounded-full border border-emerald-400/30 bg-emerald-500/10 px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider text-emerald-300">
+          <Sparkles className="h-3 w-3 shrink-0" aria-hidden="true" />
           <span>{eyebrow}</span>
         </div>
         <HeadingTag
           id={headingId}
-          className="text-2xl sm:text-3xl font-bold tracking-tight text-white leading-tight mb-0"
+          className={`font-bold tracking-tight text-white leading-tight mb-0 ${
+            isCompact ? 'text-lg sm:text-xl' : 'text-2xl sm:text-3xl'
+          }`}
         >
           {heading}
         </HeadingTag>
       </header>
 
-      <p className="relative z-10 text-sm sm:text-base text-gray-300 leading-relaxed max-w-[65ch]">
+      <p
+        className={`relative z-10 text-gray-300 leading-relaxed max-w-[65ch] ${
+          isCompact ? 'text-xs sm:text-sm' : 'text-sm sm:text-base'
+        }`}
+      >
         {description}
       </p>
 
