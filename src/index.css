@@ -203,50 +203,66 @@ dialog.levl-compare-dialog::backdrop {
   container-name: newsletter-cta;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: 1.5rem;
+  gap: 1rem;
+}
+
+.newsletter-cta-card--compact {
+  gap: 0.75rem;
 }
 
 .newsletter-cta-card__actions {
   display: flex;
   flex-direction: column;
-  gap: 0.75rem;
+  gap: 0.5rem;
 }
 
 .newsletter-cta-card__input {
   font: inherit;
   font-size: max(1rem, 1em);
-  min-block-size: 48px;
+  min-block-size: 44px;
 }
 
 .newsletter-cta-card__btn {
-  min-block-size: 48px;
+  min-block-size: 44px;
 }
 
 @media (pointer: coarse) {
   .newsletter-cta-card__input,
   .newsletter-cta-card__btn {
-    min-block-size: 52px;
+    min-block-size: 48px;
   }
 }
 
 @container newsletter-cta (min-width: 44rem) {
   .newsletter-cta-card {
-    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
-    align-items: center;
-    column-gap: 2.5rem;
-    row-gap: 0.75rem;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    grid-template-rows: auto auto;
+    align-content: center;
+    column-gap: 2rem;
+    row-gap: 0.35rem;
+  }
+
+  .newsletter-cta-card--compact {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+    column-gap: 1.5rem;
+    row-gap: 0.2rem;
   }
 
   .newsletter-cta-card > header {
     grid-column: 1;
+    grid-row: 1;
+    align-self: end;
   }
 
   .newsletter-cta-card > p {
     grid-column: 1;
+    grid-row: 2;
+    align-self: start;
   }
 
   .newsletter-cta-card > footer {
     grid-column: 2;
     grid-row: 1 / span 2;
+    align-self: center;
   }
 }

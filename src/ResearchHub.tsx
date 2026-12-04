@@ -6,6 +6,7 @@ import {
   ArrowUpDown,
   BookOpen,
   Check,
+  ChevronDown,
   Database,
   ExternalLink,
   FlaskConical,
@@ -14,6 +15,7 @@ import {
   Plus,
   Search,
   ShieldCheck,
+  SlidersHorizontal,
   Sparkles,
   X,
   Zap,
@@ -90,6 +92,7 @@ export const ResearchHub = () => {
   const [searchQuery, setSearchQuery] = useState('');
   const [compareIds, setCompareIds] = useState<string[]>([]);
   const [sortAnnouncement, setSortAnnouncement] = useState('');
+  const [isFiltersOpen, setIsFiltersOpen] = useState(false);
 
   const dialogRef = useRef<HTMLDialogElement | null>(null);
   const pointerDownOutsideRef = useRef(false);
@@ -226,11 +229,12 @@ export const ResearchHub = () => {
     return <Microscope className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />;
   };
 
-  const hasActiveFilters =
-    selectedCategory !== 'All' ||
-    selectedTier !== 'All' ||
-    selectedHallmark !== 'All' ||
-    Boolean(searchQuery);
+  const activeFilterCount =
+    (selectedTier !== 'All' ? 1 : 0) +
+    (selectedCategory !== 'All' ? 1 : 0) +
+    (selectedHallmark !== 'All' ? 1 : 0);
+
+  const hasActiveFilters = activeFilterCount > 0 || Boolean(searchQuery);
 
   return (
     <div className="min-h-screen bg-[var(--levl-bg)] text-white font-inter selection:bg-cyan-500 selection:text-white pb-28">
@@ -285,7 +289,7 @@ export const ResearchHub = () => {
 
       <main>
         {/* Compact Outpace Aging Newsletter Bar (top of library, right below Hero stats) */}
-        <section className="max-w-7xl mx-auto px-6 pt-8 pb-0">
+        <section className="max-w-7xl mx-auto px-6 pt-6 pb-0">
           <NewsletterCtaCard
             variant="compact"
             source="research_hub_cta"
@@ -295,199 +299,235 @@ export const ResearchHub = () => {
           />
         </section>
 
-        {/* Interactive Filter, Hallmark, Sort & Quick-Compare Controls */}
-        <section className="max-w-7xl mx-auto px-6 pt-6 pb-4" aria-label="Filter and compare studies">
-          <div className="bg-white/[0.02] border border-white/10 rounded-2xl p-5 flex flex-col gap-5">
-            {/* Row 1: Search Input + Evidence Tier Filter */}
-            <div className="flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4">
-              <div className="relative flex-1">
-                <Search
-                  className="w-4 h-4 text-gray-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"
-                  aria-hidden="true"
-                />
-                <label htmlFor="hub-search-input" className="visually-hidden">
-                  Search research papers
-                </label>
-                <input
-                  id="hub-search-input"
-                  type="search"
-                  value={searchQuery}
-                  onChange={(e) => setSearchQuery(e.target.value)}
-                  placeholder="Search by molecule, hallmark, author, journal, or model (e.g., 'Semaglutide', 'Inflammaging', 'UK Biobank')..."
-                  className="w-full pl-10 pr-9 py-2.5 rounded-xl bg-black/50 border border-white/15 focus:border-cyan-400 text-sm text-white placeholder:text-gray-500 transition-colors"
-                />
-                {searchQuery && (
-                  <button
-                    type="button"
-                    onClick={() => setSearchQuery('')}
-                    aria-label="Clear search query"
-                    className="absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-white cursor-pointer"
-                  >
-                    <X className="w-4 h-4" />
-                  </button>
-                )}
-              </div>
-
-              <div className="flex items-center gap-2 flex-wrap">
-                <span className="text-xs font-mono uppercase tracking-wider text-gray-400 mr-1">
-                  Tier:
-                </span>
-                {EVIDENCE_TIERS.map((tier) => {
-                  const isActive = selectedTier === tier;
-                  return (
+        {/* Single-Line Search, Sort & Collapsible Filters Bar */}
+        <section className="max-w-7xl mx-auto px-6 pt-4 pb-2" aria-label="Filter and compare studies">
+          <search>
+            <div className="bg-white/[0.02] border border-white/10 rounded-2xl p-2.5 sm:px-3.5 sm:py-2.5">
+              {/* Always-visible single-line toolbar */}
+              <div className="flex flex-wrap lg:flex-nowrap items-center gap-2.5">
+                <div className="relative flex-1 min-w-[200px]">
+                  <Search
+                    className="w-4 h-4 text-gray-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none"
+                    aria-hidden="true"
+                  />
+                  <label htmlFor="hub-search-input" className="visually-hidden">
+                    Search research papers
+                  </label>
+                  <input
+                    id="hub-search-input"
+                    type="search"
+                    value={searchQuery}
+                    onChange={(e) => setSearchQuery(e.target.value)}
+                    placeholder={`Search ${hubData.length} studies by molecule, hallmark, author, or journal...`}
+                    className="w-full min-h-[40px] pl-9 pr-8 py-1.5 rounded-xl bg-black/50 border border-white/15 focus:border-cyan-400 text-sm text-white placeholder:text-gray-500 transition-colors"
+                  />
+                  {searchQuery && (
                     <button
                       type="button"
-                      key={tier}
-                      aria-pressed={isActive}
-                      onClick={() => setSelectedTier(tier)}
-                      className={`inline-flex items-center gap-1.5 px-3 py-1.5 min-h-[34px] rounded-lg text-xs font-medium border transition-all cursor-pointer ${
-                        isActive
-                          ? 'bg-cyan-500/20 border-cyan-400 text-cyan-200'
+                      onClick={() => setSearchQuery('')}
+                      aria-label="Clear search query"
+                      className="absolute right-2.5 top-1/2 -translate-y-1/2 text-gray-400 hover:text-white cursor-pointer"
+                    >
+                      <X className="w-4 h-4" />
+                    </button>
+                  )}
+                </div>
+
+                {/* Filters & Quick-Compare Drawer Toggle */}
+                <button
+                  type="button"
+                  aria-expanded={isFiltersOpen}
+                  aria-controls="hub-filters-drawer"
+                  onClick={() => setIsFiltersOpen((prev) => !prev)}
+                  className={`inline-flex items-center gap-2 px-3.5 py-1.5 min-h-[40px] rounded-xl text-xs font-semibold border transition-colors cursor-pointer whitespace-nowrap shrink-0 ${
+                    isFiltersOpen || activeFilterCount > 0
+                      ? 'bg-cyan-500/15 border-cyan-400/60 text-cyan-200 hover:bg-cyan-500/25'
+                      : 'bg-white/5 border-white/15 text-gray-200 hover:bg-white/10 hover:border-white/30'
+                  }`}
+                >
+                  <SlidersHorizontal className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                  <span>Filters</span>
+                  {activeFilterCount > 0 && (
+                    <span className="inline-flex items-center justify-center min-w-[18px] h-[18px] px-1 rounded-full bg-cyan-400 text-slate-950 text-[10px] font-extrabold">
+                      {activeFilterCount}
+                    </span>
+                  )}
+                  <ChevronDown
+                    className={`w-3.5 h-3.5 shrink-0 transition-transform duration-200 ${
+                      isFiltersOpen ? 'rotate-180' : ''
+                    }`}
+                    aria-hidden="true"
+                  />
+                </button>
+
+                {/* Sort Select */}
+                <div className="flex items-center gap-1.5 shrink-0">
+                  <label
+                    htmlFor="hub-sort-select"
+                    className="inline-flex items-center gap-1 text-xs font-mono uppercase tracking-wider text-gray-400"
+                  >
+                    <ArrowUpDown className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                    <span className="sr-only sm:not-sr-only">Sort:</span>
+                  </label>
+                  <select
+                    id="hub-sort-select"
+                    value={sortBy}
+                    onChange={(e) => handleSortChange(e.target.value as SortOption)}
+                    className="px-2.5 py-1.5 min-h-[40px] rounded-xl bg-black/60 border border-white/15 text-xs text-white focus:border-cyan-400 cursor-pointer"
+                  >
+                    {(Object.keys(SORT_LABELS) as SortOption[]).map((key) => (
+                      <option key={key} value={key} className="bg-[#0B1220] text-white">
+                        {SORT_LABELS[key]}
+                      </option>
+                    ))}
+                  </select>
+                </div>
+
+                {/* Inline Study Count + Reset */}
+                <div className="flex items-center gap-2 text-xs text-gray-400 whitespace-nowrap shrink-0 pl-1">
+                  <span>
+                    <strong className="text-white">{filteredPapers.length}</strong>/{hubData.length}{' '}
+                    <span className="hidden xl:inline">studies</span>
+                  </span>
+                  {hasActiveFilters && (
+                    <button
+                      type="button"
+                      onClick={resetAllFilters}
+                      className="text-cyan-400 hover:text-cyan-300 font-semibold underline cursor-pointer"
+                    >
+                      Reset
+                    </button>
+                  )}
+                </div>
+              </div>
+
+              {/* Collapsible Filter & Quick-Compare Drawer (collapsed by default) */}
+              <div id="hub-filters-drawer" hidden={!isFiltersOpen}>
+                <div className="mt-3 pt-3 border-t border-white/10 flex flex-col gap-3.5">
+                  {/* Tier Pills */}
+                  <div className="flex items-center gap-2 flex-wrap">
+                    <span className="text-xs font-mono uppercase tracking-wider text-gray-400 mr-1">
+                      Tier:
+                    </span>
+                    {EVIDENCE_TIERS.map((tier) => {
+                      const isActive = selectedTier === tier;
+                      return (
+                        <button
+                          type="button"
+                          key={tier}
+                          aria-pressed={isActive}
+                          onClick={() => setSelectedTier(tier)}
+                          className={`inline-flex items-center gap-1.5 px-3 py-1.5 min-h-[34px] rounded-lg text-xs font-medium border transition-all cursor-pointer ${
+                            isActive
+                              ? 'bg-cyan-500/20 border-cyan-400 text-cyan-200'
+                              : 'bg-white/5 border-white/10 text-gray-400 hover:text-white hover:border-white/25'
+                          }`}
+                        >
+                          {tier !== 'All' && getTierIcon(tier)}
+                          <span>{tier === 'All' ? 'All Tiers' : tier.replace('Tier ', 'T')}</span>
+                        </button>
+                      );
+                    })}
+                  </div>
+
+                  {/* Biological Mechanism Category Pills */}
+                  <div className="flex items-center gap-2 flex-wrap pt-3 border-t border-white/10">
+                    <span className="text-xs font-mono uppercase tracking-wider text-gray-400 mr-1">
+                      Domain:
+                    </span>
+                    {CATEGORIES.map((category) => {
+                      const isActive = selectedCategory === category;
+                      const count =
+                        category === 'All'
+                          ? hubData.length
+                          : hubData.filter((p) => p.category === category).length;
+                      return (
+                        <button
+                          type="button"
+                          key={category}
+                          aria-pressed={isActive}
+                          onClick={() => setSelectedCategory(category)}
+                          className={`px-3 py-1.5 min-h-[34px] rounded-full text-xs font-medium border transition-all cursor-pointer ${
+                            isActive
+                              ? 'bg-white text-black border-white font-semibold'
+                              : 'bg-white/5 border-white/10 text-gray-300 hover:text-white hover:border-white/25'
+                          }`}
+                        >
+                          {category} <span className="opacity-60 ml-1">({count})</span>
+                        </button>
+                      );
+                    })}
+                  </div>
+
+                  {/* Hallmarks of Aging Filter Pills */}
+                  <div className="flex items-center gap-2 flex-wrap pt-3 border-t border-white/10">
+                    <span className="text-xs font-mono uppercase tracking-wider text-gray-400 mr-1">
+                      Hallmark:
+                    </span>
+                    <button
+                      type="button"
+                      aria-pressed={selectedHallmark === 'All'}
+                      onClick={() => setSelectedHallmark('All')}
+                      className={`px-2.5 py-1 min-h-[30px] rounded-lg text-xs font-medium border transition-all cursor-pointer ${
+                        selectedHallmark === 'All'
+                          ? 'bg-fuchsia-500/20 border-fuchsia-400 text-fuchsia-200'
                           : 'bg-white/5 border-white/10 text-gray-400 hover:text-white hover:border-white/25'
                       }`}
                     >
-                      {tier !== 'All' && getTierIcon(tier)}
-                      <span>{tier === 'All' ? 'All Tiers' : tier.replace('Tier ', 'T')}</span>
+                      All Hallmarks
                     </button>
-                  );
-                })}
+                    {AGING_HALLMARKS.map((hallmark) => {
+                      const isActive = selectedHallmark === hallmark;
+                      const count = hubData.filter((p) => p.hallmarks?.includes(hallmark)).length;
+                      if (count === 0) return null;
+                      return (
+                        <button
+                          type="button"
+                          key={hallmark}
+                          aria-pressed={isActive}
+                          onClick={() => setSelectedHallmark(hallmark)}
+                          className={`px-2.5 py-1 min-h-[30px] rounded-lg text-xs font-medium border transition-all cursor-pointer ${
+                            isActive
+                              ? 'bg-fuchsia-500/20 border-fuchsia-400 text-fuchsia-200'
+                              : 'bg-white/5 border-white/10 text-gray-400 hover:text-white hover:border-white/25'
+                          }`}
+                        >
+                          {hallmark} <span className="opacity-60">({count})</span>
+                        </button>
+                      );
+                    })}
+                  </div>
+
+                  {/* Quick-Compare Presets */}
+                  <div className="flex items-center gap-2 flex-wrap pt-3 border-t border-white/10">
+                    <span className="inline-flex items-center gap-1.5 text-xs font-mono uppercase tracking-wider text-cyan-400 mr-1">
+                      <GitCompareArrows className="w-3.5 h-3.5" aria-hidden="true" />
+                      <span>Quick Compare:</span>
+                    </span>
+                    {COMPARE_PRESETS.map((preset) => (
+                      <button
+                        type="button"
+                        key={preset.label}
+                        onClick={() => openComparisonModal(preset.ids)}
+                        className="inline-flex items-center gap-1.5 px-3 py-1.5 min-h-[32px] rounded-lg bg-cyan-500/10 hover:bg-cyan-500/20 border border-cyan-500/30 text-cyan-200 text-xs font-medium transition-colors cursor-pointer"
+                      >
+                        <Sparkles className="w-3 h-3" aria-hidden="true" />
+                        <span>{preset.label}</span>
+                      </button>
+                    ))}
+                    <span className="text-[11px] text-gray-400 ml-auto">
+                      Or select up to 3 cards below to compare side-by-side
+                    </span>
+                  </div>
+                </div>
               </div>
             </div>
-
-            {/* Row 2: Biological Mechanism Category Pills */}
-            <div className="flex items-center gap-2 flex-wrap pt-3 border-t border-white/10">
-              <span className="text-xs font-mono uppercase tracking-wider text-gray-400 mr-1">
-                Domain:
-              </span>
-              {CATEGORIES.map((category) => {
-                const isActive = selectedCategory === category;
-                const count =
-                  category === 'All'
-                    ? hubData.length
-                    : hubData.filter((p) => p.category === category).length;
-                return (
-                  <button
-                    type="button"
-                    key={category}
-                    aria-pressed={isActive}
-                    onClick={() => setSelectedCategory(category)}
-                    className={`px-3 py-1.5 min-h-[34px] rounded-full text-xs font-medium border transition-all cursor-pointer ${
-                      isActive
-                        ? 'bg-white text-black border-white font-semibold'
-                        : 'bg-white/5 border-white/10 text-gray-300 hover:text-white hover:border-white/25'
-                    }`}
-                  >
-                    {category} <span className="opacity-60 ml-1">({count})</span>
-                  </button>
-                );
-              })}
-            </div>
-
-            {/* Row 3: Hallmarks of Aging Filter Pills */}
-            <div className="flex items-center gap-2 flex-wrap pt-3 border-t border-white/10">
-              <span className="text-xs font-mono uppercase tracking-wider text-gray-400 mr-1">
-                Hallmark:
-              </span>
-              <button
-                type="button"
-                aria-pressed={selectedHallmark === 'All'}
-                onClick={() => setSelectedHallmark('All')}
-                className={`px-2.5 py-1 min-h-[30px] rounded-lg text-xs font-medium border transition-all cursor-pointer ${
-                  selectedHallmark === 'All'
-                    ? 'bg-fuchsia-500/20 border-fuchsia-400 text-fuchsia-200'
-                    : 'bg-white/5 border-white/10 text-gray-400 hover:text-white hover:border-white/25'
-                }`}
-              >
-                All Hallmarks
-              </button>
-              {AGING_HALLMARKS.map((hallmark) => {
-                const isActive = selectedHallmark === hallmark;
-                const count = hubData.filter((p) => p.hallmarks?.includes(hallmark)).length;
-                if (count === 0) return null;
-                return (
-                  <button
-                    type="button"
-                    key={hallmark}
-                    aria-pressed={isActive}
-                    onClick={() => setSelectedHallmark(hallmark)}
-                    className={`px-2.5 py-1 min-h-[30px] rounded-lg text-xs font-medium border transition-all cursor-pointer ${
-                      isActive
-                        ? 'bg-fuchsia-500/20 border-fuchsia-400 text-fuchsia-200'
-                        : 'bg-white/5 border-white/10 text-gray-400 hover:text-white hover:border-white/25'
-                    }`}
-                  >
-                    {hallmark} <span className="opacity-60">({count})</span>
-                  </button>
-                );
-              })}
-            </div>
-
-            {/* Row 4: Quick-Compare Presets + Sort Selector */}
-            <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 pt-3 border-t border-white/10">
-              <div className="flex items-center gap-2 flex-wrap">
-                <span className="inline-flex items-center gap-1.5 text-xs font-mono uppercase tracking-wider text-cyan-400 mr-1">
-                  <GitCompareArrows className="w-3.5 h-3.5" aria-hidden="true" />
-                  <span>Quick Compare:</span>
-                </span>
-                {COMPARE_PRESETS.map((preset) => (
-                  <button
-                    type="button"
-                    key={preset.label}
-                    onClick={() => openComparisonModal(preset.ids)}
-                    className="inline-flex items-center gap-1.5 px-3 py-1.5 min-h-[32px] rounded-lg bg-cyan-500/10 hover:bg-cyan-500/20 border border-cyan-500/30 text-cyan-200 text-xs font-medium transition-colors cursor-pointer"
-                  >
-                    <Sparkles className="w-3 h-3" aria-hidden="true" />
-                    <span>{preset.label}</span>
-                  </button>
-                ))}
-              </div>
-
-              <div className="flex items-center gap-2 shrink-0">
-                <label
-                  htmlFor="hub-sort-select"
-                  className="inline-flex items-center gap-1.5 text-xs font-mono uppercase tracking-wider text-gray-400"
-                >
-                  <ArrowUpDown className="w-3.5 h-3.5" aria-hidden="true" />
-                  <span>Sort:</span>
-                </label>
-                <select
-                  id="hub-sort-select"
-                  value={sortBy}
-                  onChange={(e) => handleSortChange(e.target.value as SortOption)}
-                  className="px-3 py-1.5 min-h-[34px] rounded-lg bg-black/60 border border-white/15 text-xs text-white focus:border-cyan-400 cursor-pointer"
-                >
-                  {(Object.keys(SORT_LABELS) as SortOption[]).map((key) => (
-                    <option key={key} value={key} className="bg-[#0B1220] text-white">
-                      {SORT_LABELS[key]}
-                    </option>
-                  ))}
-                </select>
-              </div>
-            </div>
-          </div>
+          </search>
 
           {/* Single live-region announcement for sort changes */}
           <p role="status" className="visually-hidden">
             {sortAnnouncement}
           </p>
-
-          {/* Result Count & Reset */}
-          <div className="flex flex-wrap items-center justify-between gap-2 mt-6 px-1 text-xs text-gray-400">
-            <span>
-              Showing <strong className="text-white">{filteredPapers.length}</strong> of{' '}
-              <strong className="text-white">{hubData.length}</strong> peer-reviewed studies •
-              Select up to 3 cards to compare side-by-side
-            </span>
-            {hasActiveFilters && (
-              <button
-                type="button"
-                onClick={resetAllFilters}
-                className="text-cyan-400 hover:text-cyan-300 font-medium underline cursor-pointer"
-              >
-                Reset all filters
-              </button>
-            )}
-          </div>
         </section>
 
         {/* Study Directory Grid */}
